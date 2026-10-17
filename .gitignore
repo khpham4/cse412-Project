@@ -1,0 +1,15 @@
+# Raw dataset — ACIMS Data Policy forbids redistribution
+data/raw/
+Two-Stage Dataset/
+*.xlsx
+
+# Generated load files
+data/clean/
+
+# Local planning notes
+PLAN.md
+
+# Python
+__pycache__/
+*.pyc
+.venv/
