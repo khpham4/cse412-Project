@@ -1,3 +1,4 @@
+------------------------------------------ PART 1------------------------------------------------------
 CREATE TABLE experiment (
     experiment_id      VARCHAR(20)      PRIMARY KEY,
     pa_count           INTEGER          NOT NULL CHECK (pa_count >= 0),
@@ -66,8 +67,22 @@ CREATE TABLE coordinator (
         REFERENCES component (component_id) ON DELETE CASCADE,
     step_a       SMALLINT   NOT NULL CHECK (step_a BETWEEN 1 AND 6),
     step_b       SMALLINT   NOT NULL CHECK (step_b BETWEEN 1 AND 6),
-    CHECK (step_a < step_b)
-	
+    CHECK (step_a < step_b)	
+);
+
+CREATE TABLE coordinator_observation (
+    simulation_time   DOUBLE PRECISION CHECK (simulation_time >= 0),
+    experiment_id     VARCHAR(20) REFERENCES experiment(experiment_id) ON DELETE CASCADE,
+    component_id      VARCHAR(5)  REFERENCES coordinator(component_id) ON DELETE CASCADE,
+    phase             VARCHAR(20) NOT NULL,
+    sigma             DOUBLE PRECISION CHECK (sigma >= 0),
+    PRIMARY KEY (simulation_time, experiment_id, component_id)
+);
+
+CREATE TABLE transducer (
+    component_id VARCHAR(5)  PRIMARY KEY
+        REFERENCES component (component_id) ON DELETE CASCADE,
+    scope        VARCHAR(10) NOT NULL CHECK (scope IN ('factory', 'segment'))
 );
 
 
@@ -80,13 +95,14 @@ CREATE TABLE transducer_measurement (
     PRIMARY KEY (experiment_id, transducer_id, machine_id)
 );
 
+--------------------------------------------PART 2 ------------------------------------------------------
 
 --LOAD THE SIMULATION DATA WITH COPY
-\copy experiment              FROM 'data/clean/experiment.csv'              WITH (FORMAT csv, HEADER true)
-\copy simulation_observation  FROM 'data/clean/simulation_observation.csv'  WITH (FORMAT csv, HEADER true)
-\copy machine_observation     FROM 'data/clean/machine_observation.csv'     WITH (FORMAT csv, HEADER true)
-\copy coordinator_observation FROM 'data/clean/coordinator_observation.csv' WITH (FORMAT csv, HEADER true)
-\copy transducer_measurement  FROM 'data/clean/transducer_measurement.csv'  WITH (FORMAT csv, HEADER true)
+COPY experiment              FROM 'C:\Users\namra\Downloads\CSE412_Project\data\clean\experiment.csv' WITH (FORMAT csv, HEADER true);
+COPY simulation_observation  FROM 'C:\Users\namra\Downloads\CSE412_Project\data\clean\simulation_observation.csv'  WITH (FORMAT csv, HEADER true);
+COPY machine_observation     FROM 'C:\Users\namra\Downloads\CSE412_Project\data\clean\machine_observation.csv'     WITH (FORMAT csv, HEADER true);
+COPY coordinator_observation FROM 'C:\Users\namra\Downloads\CSE412_Project\data\clean\coordinator_observation.csv' WITH (FORMAT csv, HEADER true);
+COPY transducer_measurement  FROM 'C:\Users\namra\Downloads\CSE412_Project\data\clean\transducer_measurement.csv'  WITH (FORMAT csv, HEADER true);
 
 ANALYZE;
 
@@ -125,5 +141,14 @@ ANALYZE;
 	    ('ab1', 1, 5), ('ab2', 1, 5),
 	    ('cd1', 2, 4), ('cd2', 2, 4),
 	    ('ee1', 3, 6), ('ee2', 3, 6);
-	
-	
+
+
+	INSERT INTO transducer (component_id, scope) VALUES
+    ('tr',   'factory'),
+    ('trd1', 'segment'), ('trd2', 'segment'),
+    ('tri1', 'segment'), ('tri2', 'segment'),
+    ('trl1', 'segment'), ('trl2', 'segment');
+
+
+-------------------------------------------------PART 3------------------------------------------------
+SELECT * FROM experiment LIMIT 10;
