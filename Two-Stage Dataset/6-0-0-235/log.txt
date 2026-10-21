@@ -1,0 +1,1618 @@
+Welcome to the DEVS-Suite Simulation Environment!
+To Begin, Select [Load Model...] From The [File] Menu
+----------------DIFFUSION TRANSDUCER STAGE 1--------------------
+arrived step 1 : 1
+sent step 1 : 0
+arrived step 5 : 0
+solved sent 5 : 0
+AVG TA machine A = 0.0
+AVG TA machine B = 0.0
+AVG TA machine Diffusion Coordinator Step 1 = 0.0
+AVG TA machine Diffusion Coordinator Step 5 = 0.0
+THRUPUT machine A = 0.0
+THRUPUT machine B = 0.0
+THRUPUT Diffusion Coordinator Step 1 = 0.0
+THRUPUT Diffusion Coordinator Step 5 = 0.0
+--------------------------------------------------------
+------------------MINIFAB TRANSDUCER--------------------
+Total Arrived Jobs:1
+Total Solved Jobs:0
+AVG TA = 0.0
+Total THRUPUT = 0.0
+--------------------------------------------------------
+----------------DIFFUSION TRANSDUCER STAGE 1--------------------
+arrived step 1 : 2
+sent step 1 : 0
+arrived step 5 : 0
+solved sent 5 : 0
+AVG TA machine A = 0.0
+AVG TA machine B = 0.0
+AVG TA machine Diffusion Coordinator Step 1 = 0.0
+AVG TA machine Diffusion Coordinator Step 5 = 0.0
+THRUPUT machine A = 0.0
+THRUPUT machine B = 0.0
+THRUPUT Diffusion Coordinator Step 1 = 0.0
+THRUPUT Diffusion Coordinator Step 5 = 0.0
+--------------------------------------------------------
+------------------MINIFAB TRANSDUCER--------------------
+Total Arrived Jobs:2
+Total Solved Jobs:0
+AVG TA = 0.0
+Total THRUPUT = 0.0
+--------------------------------------------------------
+----------------DIFFUSION TRANSDUCER STAGE 1--------------------
+arrived step 1 : 3
+sent step 1 : 0
+arrived step 5 : 0
+solved sent 5 : 0
+AVG TA machine A = 0.0
+AVG TA machine B = 0.0
+AVG TA machine Diffusion Coordinator Step 1 = 0.0
+AVG TA machine Diffusion Coordinator Step 5 = 0.0
+THRUPUT machine A = 0.0
+THRUPUT machine B = 0.0
+THRUPUT Diffusion Coordinator Step 1 = 0.0
+THRUPUT Diffusion Coordinator Step 5 = 0.0
+--------------------------------------------------------
+------------------MINIFAB TRANSDUCER--------------------
+Total Arrived Jobs:3
+Total Solved Jobs:0
+AVG TA = 0.0
+Total THRUPUT = 0.0
+--------------------------------------------------------
+----------------DIFFUSION TRANSDUCER STAGE 1--------------------
+arrived step 1 : 3
+sent step 1 : 3
+arrived step 5 : 0
+solved sent 5 : 0
+AVG TA machine A = 0.0
+AVG TA machine B = 0.0
+AVG TA machine Diffusion Coordinator Step 1 = 8.0
+AVG TA machine Diffusion Coordinator Step 5 = 0.0
+THRUPUT machine A = 0.0
+THRUPUT machine B = 0.0
+THRUPUT Diffusion Coordinator Step 1 = 0.1875
+THRUPUT Diffusion Coordinator Step 5 = 0.0
+--------------------------------------------------------
+----------------DIFFUSION TRANSDUCER STAGE 1--------------------
+arrived step 1 : 4
+sent step 1 : 3
+arrived step 5 : 0
+solved sent 5 : 0
+AVG TA machine A = 0.0
+AVG TA machine B = 0.0
+AVG TA machine Diffusion Coordinator Step 1 = 8.0
+AVG TA machine Diffusion Coordinator Step 5 = 0.0
+THRUPUT machine A = 0.0
+THRUPUT machine B = 0.0
+THRUPUT Diffusion Coordinator Step 1 = 0.125
+THRUPUT Diffusion Coordinator Step 5 = 0.0
+--------------------------------------------------------
+------------------MINIFAB TRANSDUCER--------------------
+Total Arrived Jobs:4
+Total Solved Jobs:0
+AVG TA = 0.0
+Total THRUPUT = 0.0
+--------------------------------------------------------
+----------------DIFFUSION TRANSDUCER STAGE 1--------------------
+arrived step 1 : 5
+sent step 1 : 3
+arrived step 5 : 0
+solved sent 5 : 0
+AVG TA machine A = 0.0
+AVG TA machine B = 0.0
+AVG TA machine Diffusion Coordinator Step 1 = 8.0
+AVG TA machine Diffusion Coordinator Step 5 = 0.0
+THRUPUT machine A = 0.0
+THRUPUT machine B = 0.0
+THRUPUT Diffusion Coordinator Step 1 = 0.09375
+THRUPUT Diffusion Coordinator Step 5 = 0.0
+--------------------------------------------------------
+------------------MINIFAB TRANSDUCER--------------------
+Total Arrived Jobs:5
+Total Solved Jobs:0
+AVG TA = 0.0
+Total THRUPUT = 0.0
+--------------------------------------------------------
+----------------DIFFUSION TRANSDUCER STAGE 1--------------------
+arrived step 1 : 6
+sent step 1 : 3
+arrived step 5 : 0
+solved sent 5 : 0
+AVG TA machine A = 0.0
+AVG TA machine B = 0.0
+AVG TA machine Diffusion Coordinator Step 1 = 8.0
+AVG TA machine Diffusion Coordinator Step 5 = 0.0
+THRUPUT machine A = 0.0
+THRUPUT machine B = 0.0
+THRUPUT Diffusion Coordinator Step 1 = 0.075
+THRUPUT Diffusion Coordinator Step 5 = 0.0
+--------------------------------------------------------
+------------------MINIFAB TRANSDUCER--------------------
+Total Arrived Jobs:6
+Total Solved Jobs:0
+AVG TA = 0.0
+Total THRUPUT = 0.0
+--------------------------------------------------------
+----------------DIFFUSION TRANSDUCER STAGE 1--------------------
+arrived step 1 : 6
+sent step 1 : 6
+arrived step 5 : 0
+solved sent 5 : 0
+AVG TA machine A = 0.0
+AVG TA machine B = 0.0
+AVG TA machine Diffusion Coordinator Step 1 = 8.0
+AVG TA machine Diffusion Coordinator Step 5 = 0.0
+THRUPUT machine A = 0.0
+THRUPUT machine B = 0.0
+THRUPUT Diffusion Coordinator Step 1 = 0.15
+THRUPUT Diffusion Coordinator Step 5 = 0.0
+--------------------------------------------------------
+----------------IMPLANTATION TRANSDUCER STAGE 1-----------------
+arrived step 2 : 3
+sent step 2: 0
+arrived step 4 : 0
+solved sent 4 : 0
+AVG TA machine C = 0.0
+AVG TA machine D = 0.0
+AVG TA machine Implantation Coordinator Step 2 = 0.0
+AVG TA machine Implantation Coordinator Step 4 = 0.0
+THRUPUT machine C = 0.0
+THRUPUT machine D = 0.0
+THRUPUT Implantation Coordinator Step 2 = 0.0
+THRUPUT Implantation Coordinator Step 4 = 0.0
+--------------------------------------------------------
+----------------DIFFUSION TRANSDUCER STAGE 1--------------------
+arrived step 1 : 6
+sent step 1 : 6
+arrived step 5 : 0
+solved sent 5 : 0
+AVG TA machine A = 301.50684760150955
+AVG TA machine B = 0.0
+AVG TA machine Diffusion Coordinator Step 1 = 8.0
+AVG TA machine Diffusion Coordinator Step 5 = 0.0
+THRUPUT machine A = 0.009448615117004289
+THRUPUT machine B = 0.0
+THRUPUT Diffusion Coordinator Step 1 = 0.018897230234008577
+THRUPUT Diffusion Coordinator Step 5 = 0.0
+--------------------------------------------------------
+----------------IMPLANTATION TRANSDUCER STAGE 1-----------------
+arrived step 2 : 3
+sent step 2: 3
+arrived step 4 : 0
+solved sent 4 : 0
+AVG TA machine C = 0.0
+AVG TA machine D = 0.0
+AVG TA machine Implantation Coordinator Step 2 = 0.0
+AVG TA machine Implantation Coordinator Step 4 = 0.0
+THRUPUT machine C = 0.0
+THRUPUT machine D = 0.0
+THRUPUT Implantation Coordinator Step 2 = 0.009448615117004289
+THRUPUT Implantation Coordinator Step 4 = 0.0
+--------------------------------------------------------
+----------------IMPLANTATION TRANSDUCER STAGE 1-----------------
+arrived step 2 : 6
+sent step 2: 3
+arrived step 4 : 0
+solved sent 4 : 0
+AVG TA machine C = 0.0
+AVG TA machine D = 0.0
+AVG TA machine Implantation Coordinator Step 2 = 0.0
+AVG TA machine Implantation Coordinator Step 4 = 0.0
+THRUPUT machine C = 0.0
+THRUPUT machine D = 0.0
+THRUPUT Implantation Coordinator Step 2 = 0.008784596915317428
+THRUPUT Implantation Coordinator Step 4 = 0.0
+--------------------------------------------------------
+----------------DIFFUSION TRANSDUCER STAGE 1--------------------
+arrived step 1 : 6
+sent step 1 : 6
+arrived step 5 : 0
+solved sent 5 : 0
+AVG TA machine A = 301.50684760150955
+AVG TA machine B = 301.50684760150955
+AVG TA machine Diffusion Coordinator Step 1 = 8.0
+AVG TA machine Diffusion Coordinator Step 5 = 0.0
+THRUPUT machine A = 0.008784596915317428
+THRUPUT machine B = 0.008784596915317428
+THRUPUT Diffusion Coordinator Step 1 = 0.017569193830634856
+THRUPUT Diffusion Coordinator Step 5 = 0.0
+--------------------------------------------------------
+----------------IMPLANTATION TRANSDUCER STAGE 1-----------------
+arrived step 2 : 6
+sent step 2: 6
+arrived step 4 : 0
+solved sent 4 : 0
+AVG TA machine C = 0.0
+AVG TA machine D = 0.0
+AVG TA machine Implantation Coordinator Step 2 = 0.0
+AVG TA machine Implantation Coordinator Step 4 = 0.0
+THRUPUT machine C = 0.0
+THRUPUT machine D = 0.0
+THRUPUT Implantation Coordinator Step 2 = 0.017569193830634856
+THRUPUT Implantation Coordinator Step 4 = 0.0
+--------------------------------------------------------
+----------------IMPLANTATION TRANSDUCER STAGE 1-----------------
+arrived step 2 : 6
+sent step 2: 6
+arrived step 4 : 0
+solved sent 4 : 0
+AVG TA machine C = 64.70467539368804
+AVG TA machine D = 0.0
+AVG TA machine Implantation Coordinator Step 2 = 0.0
+AVG TA machine Implantation Coordinator Step 4 = 0.0
+THRUPUT machine C = 0.007849056921388774
+THRUPUT machine D = 0.0
+THRUPUT Implantation Coordinator Step 2 = 0.01569811384277755
+THRUPUT Implantation Coordinator Step 4 = 0.0
+--------------------------------------------------------
+----------------LITHOGRAPHY TRANSDUCER STAGE 1-----------------
+arrived step 3 : 3
+sent step 3: 0
+arrived step 6 : 0
+solved sent 6 : 0
+AVG TA machine E = 0.0
+AVG TA machine F = 0.0
+AVG TA machine G = 0.0
+AVG TA machine Lithography Coordinator Step 3 = 0.0
+AVG TA machine Lithography Coordinator Step 6 = 0.0
+THRUPUT machine E = 0.0
+THRUPUT machine F = 0.0
+THRUPUT machine G = 0.0
+THRUPUT Lithography Coordinator Step 3 = 0.0
+THRUPUT Lithography Coordinator Step 6 = 0.0
+--------------------------------------------------------
+----------------LITHOGRAPHY TRANSDUCER STAGE 1-----------------
+arrived step 3 : 3
+sent step 3: 1
+arrived step 6 : 0
+solved sent 6 : 0
+AVG TA machine E = 0.0
+AVG TA machine F = 0.0
+AVG TA machine G = 0.0
+AVG TA machine Lithography Coordinator Step 3 = 0.0
+AVG TA machine Lithography Coordinator Step 6 = 0.0
+THRUPUT machine E = 0.0
+THRUPUT machine F = 0.0
+THRUPUT machine G = 0.0
+THRUPUT Lithography Coordinator Step 3 = 0.002616352307129591
+THRUPUT Lithography Coordinator Step 6 = 0.0
+--------------------------------------------------------
+----------------LITHOGRAPHY TRANSDUCER STAGE 1-----------------
+arrived step 3 : 3
+sent step 3: 2
+arrived step 6 : 0
+solved sent 6 : 0
+AVG TA machine E = 0.0
+AVG TA machine F = 0.0
+AVG TA machine G = 0.0
+AVG TA machine Lithography Coordinator Step 3 = 0.0
+AVG TA machine Lithography Coordinator Step 6 = 0.0
+THRUPUT machine E = 0.0
+THRUPUT machine F = 0.0
+THRUPUT machine G = 0.0
+THRUPUT Lithography Coordinator Step 3 = 0.005232704614259182
+THRUPUT Lithography Coordinator Step 6 = 0.0
+--------------------------------------------------------
+----------------LITHOGRAPHY TRANSDUCER STAGE 1-----------------
+arrived step 3 : 3
+sent step 3: 3
+arrived step 6 : 0
+solved sent 6 : 0
+AVG TA machine E = 0.0
+AVG TA machine F = 0.0
+AVG TA machine G = 0.0
+AVG TA machine Lithography Coordinator Step 3 = 0.0
+AVG TA machine Lithography Coordinator Step 6 = 0.0
+THRUPUT machine E = 0.0
+THRUPUT machine F = 0.0
+THRUPUT machine G = 0.0
+THRUPUT Lithography Coordinator Step 3 = 0.007849056921388774
+THRUPUT Lithography Coordinator Step 6 = 0.0
+--------------------------------------------------------
+----------------IMPLANTATION TRANSDUCER STAGE 1-----------------
+arrived step 2 : 6
+sent step 2: 6
+arrived step 4 : 0
+solved sent 4 : 0
+AVG TA machine C = 64.70467539368804
+AVG TA machine D = 64.70467539368804
+AVG TA machine Implantation Coordinator Step 2 = 0.0
+AVG TA machine Implantation Coordinator Step 4 = 0.0
+THRUPUT machine C = 0.007385314867189199
+THRUPUT machine D = 0.007385314867189199
+THRUPUT Implantation Coordinator Step 2 = 0.014770629734378399
+THRUPUT Implantation Coordinator Step 4 = 0.0
+--------------------------------------------------------
+----------------LITHOGRAPHY TRANSDUCER STAGE 1-----------------
+arrived step 3 : 6
+sent step 3: 3
+arrived step 6 : 0
+solved sent 6 : 0
+AVG TA machine E = 0.0
+AVG TA machine F = 0.0
+AVG TA machine G = 0.0
+AVG TA machine Lithography Coordinator Step 3 = 0.0
+AVG TA machine Lithography Coordinator Step 6 = 0.0
+THRUPUT machine E = 0.0
+THRUPUT machine F = 0.0
+THRUPUT machine G = 0.0
+THRUPUT Lithography Coordinator Step 3 = 0.007385314867189199
+THRUPUT Lithography Coordinator Step 6 = 0.0
+--------------------------------------------------------
+----------------IMPLANTATION TRANSDUCER STAGE 1-----------------
+arrived step 2 : 6
+sent step 2: 6
+arrived step 4 : 3
+solved sent 4 : 0
+AVG TA machine C = 64.70467539368804
+AVG TA machine D = 64.70467539368804
+AVG TA machine Implantation Coordinator Step 2 = 0.0
+AVG TA machine Implantation Coordinator Step 4 = 0.0
+THRUPUT machine C = 0.006214845316899778
+THRUPUT machine D = 0.006214845316899778
+THRUPUT Implantation Coordinator Step 2 = 0.012429690633799556
+THRUPUT Implantation Coordinator Step 4 = 0.0
+--------------------------------------------------------
+----------------LITHOGRAPHY TRANSDUCER STAGE 1-----------------
+arrived step 3 : 6
+sent step 3: 3
+arrived step 6 : 0
+solved sent 6 : 0
+AVG TA machine E = 100.50362871456758
+AVG TA machine F = 100.50362871456758
+AVG TA machine G = 100.50362871456758
+AVG TA machine Lithography Coordinator Step 3 = 0.0
+AVG TA machine Lithography Coordinator Step 6 = 0.0
+THRUPUT machine E = 0.0020716151056332593
+THRUPUT machine F = 0.0020716151056332593
+THRUPUT machine G = 0.0020716151056332593
+THRUPUT Lithography Coordinator Step 3 = 0.006214845316899778
+THRUPUT Lithography Coordinator Step 6 = 0.0
+--------------------------------------------------------
+----------------IMPLANTATION TRANSDUCER STAGE 1-----------------
+arrived step 2 : 6
+sent step 2: 6
+arrived step 4 : 3
+solved sent 4 : 3
+AVG TA machine C = 64.70467539368804
+AVG TA machine D = 64.70467539368804
+AVG TA machine Implantation Coordinator Step 2 = 0.0
+AVG TA machine Implantation Coordinator Step 4 = 0.0
+THRUPUT machine C = 0.006214845316899778
+THRUPUT machine D = 0.006214845316899778
+THRUPUT Implantation Coordinator Step 2 = 0.012429690633799556
+THRUPUT Implantation Coordinator Step 4 = 0.006214845316899778
+--------------------------------------------------------
+----------------LITHOGRAPHY TRANSDUCER STAGE 1-----------------
+arrived step 3 : 6
+sent step 3: 4
+arrived step 6 : 0
+solved sent 6 : 0
+AVG TA machine E = 100.50362871456758
+AVG TA machine F = 100.50362871456758
+AVG TA machine G = 100.50362871456758
+AVG TA machine Lithography Coordinator Step 3 = 19.125907178641896
+AVG TA machine Lithography Coordinator Step 6 = 0.0
+THRUPUT machine E = 0.0020716151056332593
+THRUPUT machine F = 0.0020716151056332593
+THRUPUT machine G = 0.0020716151056332593
+THRUPUT Lithography Coordinator Step 3 = 0.008286460422533037
+THRUPUT Lithography Coordinator Step 6 = 0.0
+--------------------------------------------------------
+----------------LITHOGRAPHY TRANSDUCER STAGE 1-----------------
+arrived step 3 : 6
+sent step 3: 5
+arrived step 6 : 0
+solved sent 6 : 0
+AVG TA machine E = 100.50362871456758
+AVG TA machine F = 100.50362871456758
+AVG TA machine G = 100.50362871456758
+AVG TA machine Lithography Coordinator Step 3 = 30.601451485827035
+AVG TA machine Lithography Coordinator Step 6 = 0.0
+THRUPUT machine E = 0.0020716151056332593
+THRUPUT machine F = 0.0020716151056332593
+THRUPUT machine G = 0.0020716151056332593
+THRUPUT Lithography Coordinator Step 3 = 0.010358075528166297
+THRUPUT Lithography Coordinator Step 6 = 0.0
+--------------------------------------------------------
+----------------LITHOGRAPHY TRANSDUCER STAGE 1-----------------
+arrived step 3 : 6
+sent step 3: 6
+arrived step 6 : 0
+solved sent 6 : 0
+AVG TA machine E = 100.50362871456758
+AVG TA machine F = 100.50362871456758
+AVG TA machine G = 100.50362871456758
+AVG TA machine Lithography Coordinator Step 3 = 38.25181435728379
+AVG TA machine Lithography Coordinator Step 6 = 0.0
+THRUPUT machine E = 0.0020716151056332593
+THRUPUT machine F = 0.0020716151056332593
+THRUPUT machine G = 0.0020716151056332593
+THRUPUT Lithography Coordinator Step 3 = 0.012429690633799556
+THRUPUT Lithography Coordinator Step 6 = 0.0
+--------------------------------------------------------
+----------------IMPLANTATION TRANSDUCER STAGE 1-----------------
+arrived step 2 : 6
+sent step 2: 6
+arrived step 4 : 3
+solved sent 4 : 3
+AVG TA machine C = 129.80819107791268
+AVG TA machine D = 64.70467539368804
+AVG TA machine Implantation Coordinator Step 2 = 0.0
+AVG TA machine Implantation Coordinator Step 4 = 0.0
+THRUPUT machine C = 0.005476264644779634
+THRUPUT machine D = 0.005476264644779634
+THRUPUT Implantation Coordinator Step 2 = 0.010952529289559268
+THRUPUT Implantation Coordinator Step 4 = 0.005476264644779634
+--------------------------------------------------------
+----------------DIFFUSION TRANSDUCER STAGE 1--------------------
+arrived step 1 : 6
+sent step 1 : 6
+arrived step 5 : 3
+solved sent 5 : 0
+AVG TA machine A = 301.50684760150955
+AVG TA machine B = 301.50684760150955
+AVG TA machine Diffusion Coordinator Step 1 = 8.0
+AVG TA machine Diffusion Coordinator Step 5 = 0.0
+THRUPUT machine A = 0.005476264644779634
+THRUPUT machine B = 0.005476264644779634
+THRUPUT Diffusion Coordinator Step 1 = 0.010952529289559268
+THRUPUT Diffusion Coordinator Step 5 = 0.0
+--------------------------------------------------------
+----------------DIFFUSION TRANSDUCER STAGE 1--------------------
+arrived step 1 : 6
+sent step 1 : 6
+arrived step 5 : 3
+solved sent 5 : 3
+AVG TA machine A = 301.50684760150955
+AVG TA machine B = 301.50684760150955
+AVG TA machine Diffusion Coordinator Step 1 = 8.0
+AVG TA machine Diffusion Coordinator Step 5 = 0.0
+THRUPUT machine A = 0.005476264644779634
+THRUPUT machine B = 0.005476264644779634
+THRUPUT Diffusion Coordinator Step 1 = 0.010952529289559268
+THRUPUT Diffusion Coordinator Step 5 = 0.005476264644779634
+--------------------------------------------------------
+----------------IMPLANTATION TRANSDUCER STAGE 1-----------------
+arrived step 2 : 6
+sent step 2: 6
+arrived step 4 : 6
+solved sent 4 : 3
+AVG TA machine C = 129.80819107791268
+AVG TA machine D = 64.70467539368804
+AVG TA machine Implantation Coordinator Step 2 = 0.0
+AVG TA machine Implantation Coordinator Step 4 = 0.0
+THRUPUT machine C = 0.0052107542243105195
+THRUPUT machine D = 0.0052107542243105195
+THRUPUT Implantation Coordinator Step 2 = 0.010421508448621039
+THRUPUT Implantation Coordinator Step 4 = 0.0052107542243105195
+--------------------------------------------------------
+----------------LITHOGRAPHY TRANSDUCER STAGE 1-----------------
+arrived step 3 : 6
+sent step 3: 6
+arrived step 6 : 0
+solved sent 6 : 0
+AVG TA machine E = 96.76043510822524
+AVG TA machine F = 96.76043510822524
+AVG TA machine G = 96.76043510822524
+AVG TA machine Lithography Coordinator Step 3 = 38.25181435728379
+AVG TA machine Lithography Coordinator Step 6 = 0.0
+THRUPUT machine E = 0.003473836149540346
+THRUPUT machine F = 0.003473836149540346
+THRUPUT machine G = 0.003473836149540346
+THRUPUT Lithography Coordinator Step 3 = 0.010421508448621039
+THRUPUT Lithography Coordinator Step 6 = 0.0
+--------------------------------------------------------
+----------------IMPLANTATION TRANSDUCER STAGE 1-----------------
+arrived step 2 : 6
+sent step 2: 6
+arrived step 4 : 6
+solved sent 4 : 6
+AVG TA machine C = 129.80819107791268
+AVG TA machine D = 64.70467539368804
+AVG TA machine Implantation Coordinator Step 2 = 0.0
+AVG TA machine Implantation Coordinator Step 4 = 0.0
+THRUPUT machine C = 0.0052107542243105195
+THRUPUT machine D = 0.0052107542243105195
+THRUPUT Implantation Coordinator Step 2 = 0.010421508448621039
+THRUPUT Implantation Coordinator Step 4 = 0.010421508448621039
+--------------------------------------------------------
+----------------IMPLANTATION TRANSDUCER STAGE 1-----------------
+arrived step 2 : 6
+sent step 2: 6
+arrived step 4 : 6
+solved sent 4 : 6
+AVG TA machine C = 98.35274751010654
+AVG TA machine D = 64.70467539368804
+AVG TA machine Implantation Coordinator Step 2 = 0.0
+AVG TA machine Implantation Coordinator Step 4 = 0.0
+THRUPUT machine C = 0.009336636676724635
+THRUPUT machine D = 0.004668318338362318
+THRUPUT Implantation Coordinator Step 2 = 0.009336636676724635
+THRUPUT Implantation Coordinator Step 4 = 0.009336636676724635
+--------------------------------------------------------
+----------------DIFFUSION TRANSDUCER STAGE 1--------------------
+arrived step 1 : 6
+sent step 1 : 6
+arrived step 5 : 6
+solved sent 5 : 3
+AVG TA machine A = 301.50684760150955
+AVG TA machine B = 301.50684760150955
+AVG TA machine Diffusion Coordinator Step 1 = 8.0
+AVG TA machine Diffusion Coordinator Step 5 = 0.0
+THRUPUT machine A = 0.004668318338362318
+THRUPUT machine B = 0.004668318338362318
+THRUPUT Diffusion Coordinator Step 1 = 0.009336636676724635
+THRUPUT Diffusion Coordinator Step 5 = 0.004668318338362318
+--------------------------------------------------------
+----------------DIFFUSION TRANSDUCER STAGE 1--------------------
+arrived step 1 : 6
+sent step 1 : 6
+arrived step 5 : 6
+solved sent 5 : 6
+AVG TA machine A = 301.50684760150955
+AVG TA machine B = 301.50684760150955
+AVG TA machine Diffusion Coordinator Step 1 = 8.0
+AVG TA machine Diffusion Coordinator Step 5 = 0.0
+THRUPUT machine A = 0.004668318338362318
+THRUPUT machine B = 0.004668318338362318
+THRUPUT Diffusion Coordinator Step 1 = 0.009336636676724635
+THRUPUT Diffusion Coordinator Step 5 = 0.009336636676724635
+--------------------------------------------------------
+----------------DIFFUSION TRANSDUCER STAGE 1--------------------
+arrived step 1 : 6
+sent step 1 : 6
+arrived step 5 : 6
+solved sent 5 : 6
+AVG TA machine A = 625.4012104507957
+AVG TA machine B = 301.50684760150955
+AVG TA machine Diffusion Coordinator Step 1 = 8.0
+AVG TA machine Diffusion Coordinator Step 5 = 0.0
+THRUPUT machine A = 0.003441499548495639
+THRUPUT machine B = 0.003441499548495639
+THRUPUT Diffusion Coordinator Step 1 = 0.006882999096991278
+THRUPUT Diffusion Coordinator Step 5 = 0.006882999096991278
+--------------------------------------------------------
+----------------LITHOGRAPHY TRANSDUCER STAGE 1-----------------
+arrived step 3 : 6
+sent step 3: 6
+arrived step 6 : 3
+solved sent 6 : 0
+AVG TA machine E = 96.76043510822524
+AVG TA machine F = 96.76043510822524
+AVG TA machine G = 96.76043510822524
+AVG TA machine Lithography Coordinator Step 3 = 38.25181435728379
+AVG TA machine Lithography Coordinator Step 6 = 0.0
+THRUPUT machine E = 0.002294333032330426
+THRUPUT machine F = 0.002294333032330426
+THRUPUT machine G = 0.002294333032330426
+THRUPUT Lithography Coordinator Step 3 = 0.006882999096991278
+THRUPUT Lithography Coordinator Step 6 = 0.0
+--------------------------------------------------------
+----------------LITHOGRAPHY TRANSDUCER STAGE 1-----------------
+arrived step 3 : 6
+sent step 3: 6
+arrived step 6 : 3
+solved sent 6 : 1
+AVG TA machine E = 96.76043510822524
+AVG TA machine F = 96.76043510822524
+AVG TA machine G = 96.76043510822524
+AVG TA machine Lithography Coordinator Step 3 = 38.25181435728379
+AVG TA machine Lithography Coordinator Step 6 = 0.0
+THRUPUT machine E = 0.002294333032330426
+THRUPUT machine F = 0.002294333032330426
+THRUPUT machine G = 0.002294333032330426
+THRUPUT Lithography Coordinator Step 3 = 0.006882999096991278
+THRUPUT Lithography Coordinator Step 6 = 0.001147166516165213
+--------------------------------------------------------
+----------------LITHOGRAPHY TRANSDUCER STAGE 1-----------------
+arrived step 3 : 6
+sent step 3: 6
+arrived step 6 : 3
+solved sent 6 : 2
+AVG TA machine E = 96.76043510822524
+AVG TA machine F = 96.76043510822524
+AVG TA machine G = 96.76043510822524
+AVG TA machine Lithography Coordinator Step 3 = 38.25181435728379
+AVG TA machine Lithography Coordinator Step 6 = 0.0
+THRUPUT machine E = 0.002294333032330426
+THRUPUT machine F = 0.002294333032330426
+THRUPUT machine G = 0.002294333032330426
+THRUPUT Lithography Coordinator Step 3 = 0.006882999096991278
+THRUPUT Lithography Coordinator Step 6 = 0.002294333032330426
+--------------------------------------------------------
+----------------LITHOGRAPHY TRANSDUCER STAGE 1-----------------
+arrived step 3 : 6
+sent step 3: 6
+arrived step 6 : 3
+solved sent 6 : 3
+AVG TA machine E = 96.76043510822524
+AVG TA machine F = 96.76043510822524
+AVG TA machine G = 96.76043510822524
+AVG TA machine Lithography Coordinator Step 3 = 38.25181435728379
+AVG TA machine Lithography Coordinator Step 6 = 0.0
+THRUPUT machine E = 0.002294333032330426
+THRUPUT machine F = 0.002294333032330426
+THRUPUT machine G = 0.002294333032330426
+THRUPUT Lithography Coordinator Step 3 = 0.006882999096991278
+THRUPUT Lithography Coordinator Step 6 = 0.003441499548495639
+--------------------------------------------------------
+----------------DIFFUSION TRANSDUCER STAGE 2--------------------
+arrived step 1 : 3
+sent step 1 : 0
+arrived step 5 : 0
+solved sent 5 : 0
+AVG TA machine A = 0.0
+AVG TA machine B = 0.0
+AVG TA machine Diffusion Coordinator Step 1 = 0.0
+AVG TA machine Diffusion Coordinator Step 5 = 0.0
+THRUPUT machine A = 0.0
+THRUPUT machine B = 0.0
+THRUPUT Diffusion Coordinator Step 1 = 0.0
+THRUPUT Diffusion Coordinator Step 5 = 0.0
+--------------------------------------------------------
+----------------LITHOGRAPHY TRANSDUCER STAGE 1-----------------
+arrived step 3 : 6
+sent step 3: 6
+arrived step 6 : 3
+solved sent 6 : 3
+AVG TA machine E = 81.85181062436523
+AVG TA machine F = 122.77771593654785
+AVG TA machine G = 81.85181062436523
+AVG TA machine Lithography Coordinator Step 3 = 38.25181435728379
+AVG TA machine Lithography Coordinator Step 6 = 0.0
+THRUPUT machine E = 0.0032476404012374625
+THRUPUT machine F = 0.0021650936008249747
+THRUPUT machine G = 0.0032476404012374625
+THRUPUT Lithography Coordinator Step 3 = 0.006495280802474925
+THRUPUT Lithography Coordinator Step 6 = 0.0032476404012374625
+--------------------------------------------------------
+----------------DIFFUSION TRANSDUCER STAGE 2--------------------
+arrived step 1 : 3
+sent step 1 : 3
+arrived step 5 : 0
+solved sent 5 : 0
+AVG TA machine A = 0.0
+AVG TA machine B = 0.0
+AVG TA machine Diffusion Coordinator Step 1 = 0.0
+AVG TA machine Diffusion Coordinator Step 5 = 0.0
+THRUPUT machine A = 0.0
+THRUPUT machine B = 0.0
+THRUPUT Diffusion Coordinator Step 1 = 0.0032476404012374625
+THRUPUT Diffusion Coordinator Step 5 = 0.0
+--------------------------------------------------------
+----------------DIFFUSION TRANSDUCER STAGE 1--------------------
+arrived step 1 : 6
+sent step 1 : 6
+arrived step 5 : 6
+solved sent 5 : 6
+AVG TA machine A = 625.4012104507957
+AVG TA machine B = 625.4012104507957
+AVG TA machine Diffusion Coordinator Step 1 = 8.0
+AVG TA machine Diffusion Coordinator Step 5 = 0.0
+THRUPUT machine A = 0.0031039061769346536
+THRUPUT machine B = 0.0031039061769346536
+THRUPUT Diffusion Coordinator Step 1 = 0.006207812353869307
+THRUPUT Diffusion Coordinator Step 5 = 0.006207812353869307
+--------------------------------------------------------
+----------------LITHOGRAPHY TRANSDUCER STAGE 1-----------------
+arrived step 3 : 6
+sent step 3: 6
+arrived step 6 : 6
+solved sent 6 : 3
+AVG TA machine E = 81.85181062436523
+AVG TA machine F = 122.77771593654785
+AVG TA machine G = 81.85181062436523
+AVG TA machine Lithography Coordinator Step 3 = 38.25181435728379
+AVG TA machine Lithography Coordinator Step 6 = 0.0
+THRUPUT machine E = 0.0031039061769346536
+THRUPUT machine F = 0.0020692707846231024
+THRUPUT machine G = 0.0031039061769346536
+THRUPUT Lithography Coordinator Step 3 = 0.006207812353869307
+THRUPUT Lithography Coordinator Step 6 = 0.0031039061769346536
+--------------------------------------------------------
+----------------LITHOGRAPHY TRANSDUCER STAGE 1-----------------
+arrived step 3 : 6
+sent step 3: 6
+arrived step 6 : 6
+solved sent 6 : 4
+AVG TA machine E = 81.85181062436523
+AVG TA machine F = 122.77771593654785
+AVG TA machine G = 81.85181062436523
+AVG TA machine Lithography Coordinator Step 3 = 38.25181435728379
+AVG TA machine Lithography Coordinator Step 6 = 0.0
+THRUPUT machine E = 0.0031039061769346536
+THRUPUT machine F = 0.0020692707846231024
+THRUPUT machine G = 0.0031039061769346536
+THRUPUT Lithography Coordinator Step 3 = 0.006207812353869307
+THRUPUT Lithography Coordinator Step 6 = 0.004138541569246205
+--------------------------------------------------------
+----------------LITHOGRAPHY TRANSDUCER STAGE 1-----------------
+arrived step 3 : 6
+sent step 3: 6
+arrived step 6 : 6
+solved sent 6 : 5
+AVG TA machine E = 81.85181062436523
+AVG TA machine F = 122.77771593654785
+AVG TA machine G = 81.85181062436523
+AVG TA machine Lithography Coordinator Step 3 = 38.25181435728379
+AVG TA machine Lithography Coordinator Step 6 = 0.0
+THRUPUT machine E = 0.0031039061769346536
+THRUPUT machine F = 0.0020692707846231024
+THRUPUT machine G = 0.0031039061769346536
+THRUPUT Lithography Coordinator Step 3 = 0.006207812353869307
+THRUPUT Lithography Coordinator Step 6 = 0.005173176961557756
+--------------------------------------------------------
+----------------LITHOGRAPHY TRANSDUCER STAGE 1-----------------
+arrived step 3 : 6
+sent step 3: 6
+arrived step 6 : 6
+solved sent 6 : 6
+AVG TA machine E = 81.85181062436523
+AVG TA machine F = 122.77771593654785
+AVG TA machine G = 81.85181062436523
+AVG TA machine Lithography Coordinator Step 3 = 38.25181435728379
+AVG TA machine Lithography Coordinator Step 6 = 0.0
+THRUPUT machine E = 0.0031039061769346536
+THRUPUT machine F = 0.0020692707846231024
+THRUPUT machine G = 0.0031039061769346536
+THRUPUT Lithography Coordinator Step 3 = 0.006207812353869307
+THRUPUT Lithography Coordinator Step 6 = 0.006207812353869307
+--------------------------------------------------------
+----------------DIFFUSION TRANSDUCER STAGE 2--------------------
+arrived step 1 : 6
+sent step 1 : 3
+arrived step 5 : 0
+solved sent 5 : 0
+AVG TA machine A = 0.0
+AVG TA machine B = 0.0
+AVG TA machine Diffusion Coordinator Step 1 = 0.0
+AVG TA machine Diffusion Coordinator Step 5 = 0.0
+THRUPUT machine A = 0.0
+THRUPUT machine B = 0.0
+THRUPUT Diffusion Coordinator Step 1 = 0.002976607838155736
+THRUPUT Diffusion Coordinator Step 5 = 0.0
+--------------------------------------------------------
+----------------LITHOGRAPHY TRANSDUCER STAGE 1-----------------
+arrived step 3 : 6
+sent step 3: 6
+arrived step 6 : 6
+solved sent 6 : 6
+AVG TA machine E = 71.72250905014593
+AVG TA machine F = 143.44501810029186
+AVG TA machine G = 71.72250905014593
+AVG TA machine Lithography Coordinator Step 3 = 38.25181435728379
+AVG TA machine Lithography Coordinator Step 6 = 0.0
+THRUPUT machine E = 0.003968810450874314
+THRUPUT machine F = 0.001984405225437157
+THRUPUT machine G = 0.003968810450874314
+THRUPUT Lithography Coordinator Step 3 = 0.005953215676311472
+THRUPUT Lithography Coordinator Step 6 = 0.005953215676311472
+--------------------------------------------------------
+----------------DIFFUSION TRANSDUCER STAGE 2--------------------
+arrived step 1 : 6
+sent step 1 : 6
+arrived step 5 : 0
+solved sent 5 : 0
+AVG TA machine A = 0.0
+AVG TA machine B = 0.0
+AVG TA machine Diffusion Coordinator Step 1 = 0.0
+AVG TA machine Diffusion Coordinator Step 5 = 0.0
+THRUPUT machine A = 0.0
+THRUPUT machine B = 0.0
+THRUPUT Diffusion Coordinator Step 1 = 0.005953215676311472
+THRUPUT Diffusion Coordinator Step 5 = 0.0
+--------------------------------------------------------
+----------------DIFFUSION TRANSDUCER STAGE 2--------------------
+arrived step 1 : 6
+sent step 1 : 6
+arrived step 5 : 0
+solved sent 5 : 0
+AVG TA machine A = 301.50684760150955
+AVG TA machine B = 0.0
+AVG TA machine Diffusion Coordinator Step 1 = 0.0
+AVG TA machine Diffusion Coordinator Step 5 = 0.0
+THRUPUT machine A = 0.0024484710304095957
+THRUPUT machine B = 0.0
+THRUPUT Diffusion Coordinator Step 1 = 0.004896942060819191
+THRUPUT Diffusion Coordinator Step 5 = 0.0
+--------------------------------------------------------
+----------------IMPLANTATION TRANSDUCER STAGE 2-----------------
+arrived step 2 : 3
+sent step 2: 0
+arrived step 4 : 0
+solved sent 4 : 0
+AVG TA machine C = 0.0
+AVG TA machine D = 0.0
+AVG TA machine Implantation Coordinator Step 2 = 0.0
+AVG TA machine Implantation Coordinator Step 4 = 0.0
+THRUPUT machine C = 0.0
+THRUPUT machine D = 0.0
+THRUPUT Implantation Coordinator Step 2 = 0.0
+THRUPUT Implantation Coordinator Step 4 = 0.0
+--------------------------------------------------------
+################################ 2
+################################ 2
+################################ 2
+----------------IMPLANTATION TRANSDUCER STAGE 2-----------------
+arrived step 2 : 3
+sent step 2: 3
+arrived step 4 : 0
+solved sent 4 : 0
+AVG TA machine C = 0.0
+AVG TA machine D = 0.0
+AVG TA machine Implantation Coordinator Step 2 = 0.0
+AVG TA machine Implantation Coordinator Step 4 = 0.0
+THRUPUT machine C = 0.0
+THRUPUT machine D = 0.0
+THRUPUT Implantation Coordinator Step 2 = 0.0024484710304095957
+THRUPUT Implantation Coordinator Step 4 = 0.0
+--------------------------------------------------------
+----------------LITHOGRAPHY TRANSDUCER STAGE 2-----------------
+arrived step 3 : 3
+sent step 3: 0
+arrived step 6 : 0
+solved sent 6 : 0
+AVG TA machine E = 0.0
+AVG TA machine Lithography Coordinator Step 3 = 0.0
+AVG TA machine Lithography Coordinator Step 6 = 0.0
+THRUPUT machine E = 0.0
+THRUPUT Lithography Coordinator Step 3 = 0.0
+THRUPUT Lithography Coordinator Step 6 = 0.0
+--------------------------------------------------------
+----------------IMPLANTATION TRANSDUCER STAGE 2-----------------
+arrived step 2 : 3
+sent step 2: 3
+arrived step 4 : 0
+solved sent 4 : 0
+AVG TA machine C = 64.70467539368815
+AVG TA machine D = 0.0
+AVG TA machine Implantation Coordinator Step 2 = 0.0
+AVG TA machine Implantation Coordinator Step 4 = 0.0
+THRUPUT machine C = 0.002325655104382062
+THRUPUT machine D = 0.0
+THRUPUT Implantation Coordinator Step 2 = 0.002325655104382062
+THRUPUT Implantation Coordinator Step 4 = 0.0
+--------------------------------------------------------
+----------------LITHOGRAPHY TRANSDUCER STAGE 2-----------------
+arrived step 3 : 3
+sent step 3: 1
+arrived step 6 : 0
+solved sent 6 : 0
+AVG TA machine E = 0.0
+AVG TA machine Lithography Coordinator Step 3 = 0.0
+AVG TA machine Lithography Coordinator Step 6 = 0.0
+THRUPUT machine E = 0.0
+THRUPUT Lithography Coordinator Step 3 = 7.75218368127354E-4
+THRUPUT Lithography Coordinator Step 6 = 0.0
+--------------------------------------------------------
+----------------DIFFUSION TRANSDUCER STAGE 2--------------------
+arrived step 1 : 6
+sent step 1 : 6
+arrived step 5 : 0
+solved sent 5 : 0
+AVG TA machine A = 301.50684760150955
+AVG TA machine B = 301.50684760150955
+AVG TA machine Diffusion Coordinator Step 1 = 0.0
+AVG TA machine Diffusion Coordinator Step 5 = 0.0
+THRUPUT machine A = 0.0022911860535969795
+THRUPUT machine B = 0.0022911860535969795
+THRUPUT Diffusion Coordinator Step 1 = 0.004582372107193959
+THRUPUT Diffusion Coordinator Step 5 = 0.0
+--------------------------------------------------------
+----------------IMPLANTATION TRANSDUCER STAGE 2-----------------
+arrived step 2 : 6
+sent step 2: 3
+arrived step 4 : 0
+solved sent 4 : 0
+AVG TA machine C = 64.70467539368815
+AVG TA machine D = 0.0
+AVG TA machine Implantation Coordinator Step 2 = 0.0
+AVG TA machine Implantation Coordinator Step 4 = 0.0
+THRUPUT machine C = 0.0022911860535969795
+THRUPUT machine D = 0.0
+THRUPUT Implantation Coordinator Step 2 = 0.0022911860535969795
+THRUPUT Implantation Coordinator Step 4 = 0.0
+--------------------------------------------------------
+################################ 2
+################################ 2
+################################ 2
+----------------IMPLANTATION TRANSDUCER STAGE 2-----------------
+arrived step 2 : 6
+sent step 2: 6
+arrived step 4 : 0
+solved sent 4 : 0
+AVG TA machine C = 64.70467539368815
+AVG TA machine D = 0.0
+AVG TA machine Implantation Coordinator Step 2 = 0.0
+AVG TA machine Implantation Coordinator Step 4 = 0.0
+THRUPUT machine C = 0.0022911860535969795
+THRUPUT machine D = 0.0
+THRUPUT Implantation Coordinator Step 2 = 0.004582372107193959
+THRUPUT Implantation Coordinator Step 4 = 0.0
+--------------------------------------------------------
+----------------LITHOGRAPHY TRANSDUCER STAGE 2-----------------
+arrived step 3 : 6
+sent step 3: 1
+arrived step 6 : 0
+solved sent 6 : 0
+AVG TA machine E = 0.0
+AVG TA machine Lithography Coordinator Step 3 = 0.0
+AVG TA machine Lithography Coordinator Step 6 = 0.0
+THRUPUT machine E = 0.0
+THRUPUT Lithography Coordinator Step 3 = 7.275536806632562E-4
+THRUPUT Lithography Coordinator Step 6 = 0.0
+--------------------------------------------------------
+----------------IMPLANTATION TRANSDUCER STAGE 2-----------------
+arrived step 2 : 6
+sent step 2: 6
+arrived step 4 : 0
+solved sent 4 : 0
+AVG TA machine C = 64.90409553895643
+AVG TA machine D = 0.0
+AVG TA machine Implantation Coordinator Step 2 = 0.0
+AVG TA machine Implantation Coordinator Step 4 = 0.0
+THRUPUT machine C = 0.004365322083979537
+THRUPUT machine D = 0.0
+THRUPUT Implantation Coordinator Step 2 = 0.004365322083979537
+THRUPUT Implantation Coordinator Step 4 = 0.0
+--------------------------------------------------------
+----------------LITHOGRAPHY TRANSDUCER STAGE 2-----------------
+arrived step 3 : 6
+sent step 3: 1
+arrived step 6 : 0
+solved sent 6 : 0
+AVG TA machine E = 100.50362871456764
+AVG TA machine Lithography Coordinator Step 3 = 0.0
+AVG TA machine Lithography Coordinator Step 6 = 0.0
+THRUPUT machine E = 7.191850372085248E-4
+THRUPUT Lithography Coordinator Step 3 = 7.191850372085248E-4
+THRUPUT Lithography Coordinator Step 6 = 0.0
+--------------------------------------------------------
+----------------IMPLANTATION TRANSDUCER STAGE 2-----------------
+arrived step 2 : 6
+sent step 2: 6
+arrived step 4 : 1
+solved sent 4 : 0
+AVG TA machine C = 64.90409553895643
+AVG TA machine D = 0.0
+AVG TA machine Implantation Coordinator Step 2 = 0.0
+AVG TA machine Implantation Coordinator Step 4 = 0.0
+THRUPUT machine C = 0.004315110223251149
+THRUPUT machine D = 0.0
+THRUPUT Implantation Coordinator Step 2 = 0.004315110223251149
+THRUPUT Implantation Coordinator Step 4 = 0.0
+--------------------------------------------------------
+----------------LITHOGRAPHY TRANSDUCER STAGE 2-----------------
+arrived step 3 : 6
+sent step 3: 2
+arrived step 6 : 0
+solved sent 6 : 0
+AVG TA machine E = 100.50362871456764
+AVG TA machine Lithography Coordinator Step 3 = 50.25181435728382
+AVG TA machine Lithography Coordinator Step 6 = 0.0
+THRUPUT machine E = 7.191850372085248E-4
+THRUPUT Lithography Coordinator Step 3 = 0.0014383700744170496
+THRUPUT Lithography Coordinator Step 6 = 0.0
+--------------------------------------------------------
+----------------LITHOGRAPHY TRANSDUCER STAGE 2-----------------
+arrived step 3 : 6
+sent step 3: 2
+arrived step 6 : 0
+solved sent 6 : 0
+AVG TA machine E = 102.73970980768422
+AVG TA machine Lithography Coordinator Step 3 = 50.25181435728382
+AVG TA machine Lithography Coordinator Step 6 = 0.0
+THRUPUT machine E = 0.0013374003369885572
+THRUPUT Lithography Coordinator Step 3 = 0.0013374003369885572
+THRUPUT Lithography Coordinator Step 6 = 0.0
+--------------------------------------------------------
+----------------IMPLANTATION TRANSDUCER STAGE 2-----------------
+arrived step 2 : 6
+sent step 2: 6
+arrived step 4 : 2
+solved sent 4 : 0
+AVG TA machine C = 64.90409553895643
+AVG TA machine D = 0.0
+AVG TA machine Implantation Coordinator Step 2 = 0.0
+AVG TA machine Implantation Coordinator Step 4 = 0.0
+THRUPUT machine C = 0.004012201010965672
+THRUPUT machine D = 0.0
+THRUPUT Implantation Coordinator Step 2 = 0.004012201010965672
+THRUPUT Implantation Coordinator Step 4 = 0.0
+--------------------------------------------------------
+----------------LITHOGRAPHY TRANSDUCER STAGE 2-----------------
+arrived step 3 : 6
+sent step 3: 3
+arrived step 6 : 0
+solved sent 6 : 0
+AVG TA machine E = 102.73970980768422
+AVG TA machine Lithography Coordinator Step 3 = 101.99434944331203
+AVG TA machine Lithography Coordinator Step 6 = 0.0
+THRUPUT machine E = 0.0013374003369885572
+THRUPUT Lithography Coordinator Step 3 = 0.002006100505482836
+THRUPUT Lithography Coordinator Step 6 = 0.0
+--------------------------------------------------------
+----------------LITHOGRAPHY TRANSDUCER STAGE 2-----------------
+arrived step 3 : 6
+sent step 3: 3
+arrived step 6 : 0
+solved sent 6 : 0
+AVG TA machine E = 102.31257884652314
+AVG TA machine Lithography Coordinator Step 3 = 101.99434944331203
+AVG TA machine Lithography Coordinator Step 6 = 0.0
+THRUPUT machine E = 0.001878643568809552
+THRUPUT Lithography Coordinator Step 3 = 0.001878643568809552
+THRUPUT Lithography Coordinator Step 6 = 0.0
+--------------------------------------------------------
+----------------IMPLANTATION TRANSDUCER STAGE 2-----------------
+arrived step 2 : 6
+sent step 2: 6
+arrived step 4 : 3
+solved sent 4 : 0
+AVG TA machine C = 64.90409553895643
+AVG TA machine D = 0.0
+AVG TA machine Implantation Coordinator Step 2 = 0.0
+AVG TA machine Implantation Coordinator Step 4 = 0.0
+THRUPUT machine C = 0.003757287137619104
+THRUPUT machine D = 0.0
+THRUPUT Implantation Coordinator Step 2 = 0.003757287137619104
+THRUPUT Implantation Coordinator Step 4 = 0.0
+--------------------------------------------------------
+----------------LITHOGRAPHY TRANSDUCER STAGE 2-----------------
+arrived step 3 : 6
+sent step 3: 4
+arrived step 6 : 0
+solved sent 6 : 0
+AVG TA machine E = 102.31257884652314
+AVG TA machine Lithography Coordinator Step 3 = 132.10271803704188
+AVG TA machine Lithography Coordinator Step 6 = 0.0
+THRUPUT machine E = 0.001878643568809552
+THRUPUT Lithography Coordinator Step 3 = 0.0025048580917460695
+THRUPUT Lithography Coordinator Step 6 = 0.0
+--------------------------------------------------------
+################################ 4
+################################ 4
+################################ 4
+----------------IMPLANTATION TRANSDUCER STAGE 2-----------------
+arrived step 2 : 6
+sent step 2: 6
+arrived step 4 : 3
+solved sent 4 : 3
+AVG TA machine C = 64.90409553895643
+AVG TA machine D = 0.0
+AVG TA machine Implantation Coordinator Step 2 = 0.0
+AVG TA machine Implantation Coordinator Step 4 = 102.63080824973424
+THRUPUT machine C = 0.003757287137619104
+THRUPUT machine D = 0.0
+THRUPUT Implantation Coordinator Step 2 = 0.003757287137619104
+THRUPUT Implantation Coordinator Step 4 = 0.001878643568809552
+--------------------------------------------------------
+----------------DIFFUSION TRANSDUCER STAGE 2--------------------
+arrived step 1 : 6
+sent step 1 : 6
+arrived step 5 : 3
+solved sent 5 : 0
+AVG TA machine A = 301.50684760150955
+AVG TA machine B = 301.50684760150955
+AVG TA machine Diffusion Coordinator Step 1 = 0.0
+AVG TA machine Diffusion Coordinator Step 5 = 0.0
+THRUPUT machine A = 0.001803107668280184
+THRUPUT machine B = 0.001803107668280184
+THRUPUT Diffusion Coordinator Step 1 = 0.003606215336560368
+THRUPUT Diffusion Coordinator Step 5 = 0.0
+--------------------------------------------------------
+----------------IMPLANTATION TRANSDUCER STAGE 2-----------------
+arrived step 2 : 6
+sent step 2: 6
+arrived step 4 : 3
+solved sent 4 : 3
+AVG TA machine C = 98.3527475101065
+AVG TA machine D = 0.0
+AVG TA machine Implantation Coordinator Step 2 = 0.0
+AVG TA machine Implantation Coordinator Step 4 = 102.63080824973424
+THRUPUT machine C = 0.003606215336560368
+THRUPUT machine D = 0.0
+THRUPUT Implantation Coordinator Step 2 = 0.003606215336560368
+THRUPUT Implantation Coordinator Step 4 = 0.001803107668280184
+--------------------------------------------------------
+----------------DIFFUSION TRANSDUCER STAGE 2--------------------
+arrived step 1 : 6
+sent step 1 : 6
+arrived step 5 : 3
+solved sent 5 : 3
+AVG TA machine A = 301.50684760150955
+AVG TA machine B = 301.50684760150955
+AVG TA machine Diffusion Coordinator Step 1 = 0.0
+AVG TA machine Diffusion Coordinator Step 5 = 0.0
+THRUPUT machine A = 0.001803107668280184
+THRUPUT machine B = 0.001803107668280184
+THRUPUT Diffusion Coordinator Step 1 = 0.003606215336560368
+THRUPUT Diffusion Coordinator Step 5 = 0.001803107668280184
+--------------------------------------------------------
+----------------LITHOGRAPHY TRANSDUCER STAGE 2-----------------
+arrived step 3 : 6
+sent step 3: 4
+arrived step 6 : 0
+solved sent 6 : 0
+AVG TA machine E = 101.87535057892552
+AVG TA machine Lithography Coordinator Step 3 = 132.10271803704188
+AVG TA machine Lithography Coordinator Step 6 = 0.0
+THRUPUT machine E = 0.0023564612899347973
+THRUPUT Lithography Coordinator Step 3 = 0.0023564612899347973
+THRUPUT Lithography Coordinator Step 6 = 0.0
+--------------------------------------------------------
+----------------IMPLANTATION TRANSDUCER STAGE 2-----------------
+arrived step 2 : 6
+sent step 2: 6
+arrived step 4 : 4
+solved sent 4 : 3
+AVG TA machine C = 98.3527475101065
+AVG TA machine D = 0.0
+AVG TA machine Implantation Coordinator Step 2 = 0.0
+AVG TA machine Implantation Coordinator Step 4 = 102.63080824973424
+THRUPUT machine C = 0.0035346919349021964
+THRUPUT machine D = 0.0
+THRUPUT Implantation Coordinator Step 2 = 0.0035346919349021964
+THRUPUT Implantation Coordinator Step 4 = 0.0017673459674510982
+--------------------------------------------------------
+----------------LITHOGRAPHY TRANSDUCER STAGE 2-----------------
+arrived step 3 : 6
+sent step 3: 5
+arrived step 6 : 0
+solved sent 6 : 0
+AVG TA machine E = 101.87535057892552
+AVG TA machine Lithography Coordinator Step 3 = 170.28047234850632
+AVG TA machine Lithography Coordinator Step 6 = 0.0
+THRUPUT machine E = 0.0023564612899347973
+THRUPUT Lithography Coordinator Step 3 = 0.002945576612418497
+THRUPUT Lithography Coordinator Step 6 = 0.0
+--------------------------------------------------------
+----------------LITHOGRAPHY TRANSDUCER STAGE 2-----------------
+arrived step 3 : 6
+sent step 3: 5
+arrived step 6 : 0
+solved sent 6 : 0
+AVG TA machine E = 101.75235500235485
+AVG TA machine Lithography Coordinator Step 3 = 170.28047234850632
+AVG TA machine Lithography Coordinator Step 6 = 0.0
+THRUPUT machine E = 0.002779753116815591
+THRUPUT Lithography Coordinator Step 3 = 0.002779753116815591
+THRUPUT Lithography Coordinator Step 6 = 0.0
+--------------------------------------------------------
+----------------IMPLANTATION TRANSDUCER STAGE 2-----------------
+arrived step 2 : 6
+sent step 2: 6
+arrived step 4 : 5
+solved sent 4 : 3
+AVG TA machine C = 98.3527475101065
+AVG TA machine D = 0.0
+AVG TA machine Implantation Coordinator Step 2 = 0.0
+AVG TA machine Implantation Coordinator Step 4 = 102.63080824973424
+THRUPUT machine C = 0.0033357037401787093
+THRUPUT machine D = 0.0
+THRUPUT Implantation Coordinator Step 2 = 0.0033357037401787093
+THRUPUT Implantation Coordinator Step 4 = 0.0016678518700893547
+--------------------------------------------------------
+----------------LITHOGRAPHY TRANSDUCER STAGE 2-----------------
+arrived step 3 : 6
+sent step 3: 6
+arrived step 6 : 0
+solved sent 6 : 0
+AVG TA machine E = 101.75235500235485
+AVG TA machine Lithography Coordinator Step 3 = 212.609037338828
+AVG TA machine Lithography Coordinator Step 6 = 0.0
+THRUPUT machine E = 0.002779753116815591
+THRUPUT Lithography Coordinator Step 3 = 0.0033357037401787093
+THRUPUT Lithography Coordinator Step 6 = 0.0
+--------------------------------------------------------
+----------------LITHOGRAPHY TRANSDUCER STAGE 2-----------------
+arrived step 3 : 6
+sent step 3: 6
+arrived step 6 : 0
+solved sent 6 : 0
+AVG TA machine E = 101.80012593140123
+AVG TA machine Lithography Coordinator Step 3 = 212.609037338828
+AVG TA machine Lithography Coordinator Step 6 = 0.0
+THRUPUT machine E = 0.0031566322990992466
+THRUPUT Lithography Coordinator Step 3 = 0.0031566322990992466
+THRUPUT Lithography Coordinator Step 6 = 0.0
+--------------------------------------------------------
+----------------IMPLANTATION TRANSDUCER STAGE 2-----------------
+arrived step 2 : 6
+sent step 2: 6
+arrived step 4 : 6
+solved sent 4 : 3
+AVG TA machine C = 98.3527475101065
+AVG TA machine D = 0.0
+AVG TA machine Implantation Coordinator Step 2 = 0.0
+AVG TA machine Implantation Coordinator Step 4 = 102.63080824973424
+THRUPUT machine C = 0.0031566322990992466
+THRUPUT machine D = 0.0
+THRUPUT Implantation Coordinator Step 2 = 0.0031566322990992466
+THRUPUT Implantation Coordinator Step 4 = 0.0015783161495496233
+--------------------------------------------------------
+################################ 4
+################################ 4
+################################ 4
+----------------IMPLANTATION TRANSDUCER STAGE 2-----------------
+arrived step 2 : 6
+sent step 2: 6
+arrived step 4 : 6
+solved sent 4 : 6
+AVG TA machine C = 98.3527475101065
+AVG TA machine D = 0.0
+AVG TA machine Implantation Coordinator Step 2 = 0.0
+AVG TA machine Implantation Coordinator Step 4 = 102.20512643309019
+THRUPUT machine C = 0.0031566322990992466
+THRUPUT machine D = 0.0
+THRUPUT Implantation Coordinator Step 2 = 0.0031566322990992466
+THRUPUT Implantation Coordinator Step 4 = 0.0031566322990992466
+--------------------------------------------------------
+----------------DIFFUSION TRANSDUCER STAGE 2--------------------
+arrived step 1 : 6
+sent step 1 : 6
+arrived step 5 : 6
+solved sent 5 : 3
+AVG TA machine A = 301.50684760150955
+AVG TA machine B = 301.50684760150955
+AVG TA machine Diffusion Coordinator Step 1 = 0.0
+AVG TA machine Diffusion Coordinator Step 5 = 0.0
+THRUPUT machine A = 0.0015266799032486278
+THRUPUT machine B = 0.0015266799032486278
+THRUPUT Diffusion Coordinator Step 1 = 0.0030533598064972555
+THRUPUT Diffusion Coordinator Step 5 = 0.0015266799032486278
+--------------------------------------------------------
+----------------IMPLANTATION TRANSDUCER STAGE 2-----------------
+arrived step 2 : 6
+sent step 2: 6
+arrived step 4 : 6
+solved sent 4 : 6
+AVG TA machine C = 130.4970446291312
+AVG TA machine D = 0.0
+AVG TA machine Implantation Coordinator Step 2 = 0.0
+AVG TA machine Implantation Coordinator Step 4 = 102.20512643309019
+THRUPUT machine C = 0.0030533598064972555
+THRUPUT machine D = 0.0
+THRUPUT Implantation Coordinator Step 2 = 0.0030533598064972555
+THRUPUT Implantation Coordinator Step 4 = 0.0030533598064972555
+--------------------------------------------------------
+----------------DIFFUSION TRANSDUCER STAGE 2--------------------
+arrived step 1 : 6
+sent step 1 : 6
+arrived step 5 : 6
+solved sent 5 : 6
+AVG TA machine A = 301.50684760150955
+AVG TA machine B = 301.50684760150955
+AVG TA machine Diffusion Coordinator Step 1 = 0.0
+AVG TA machine Diffusion Coordinator Step 5 = 0.0
+THRUPUT machine A = 0.0015266799032486278
+THRUPUT machine B = 0.0015266799032486278
+THRUPUT Diffusion Coordinator Step 1 = 0.0030533598064972555
+THRUPUT Diffusion Coordinator Step 5 = 0.0030533598064972555
+--------------------------------------------------------
+----------------LITHOGRAPHY TRANSDUCER STAGE 2-----------------
+arrived step 3 : 6
+sent step 3: 6
+arrived step 6 : 3
+solved sent 6 : 0
+AVG TA machine E = 101.80012593140123
+AVG TA machine Lithography Coordinator Step 3 = 212.609037338828
+AVG TA machine Lithography Coordinator Step 6 = 0.0
+THRUPUT machine E = 0.003018581606213701
+THRUPUT Lithography Coordinator Step 3 = 0.003018581606213701
+THRUPUT Lithography Coordinator Step 6 = 0.0
+--------------------------------------------------------
+----------------DIFFUSION TRANSDUCER STAGE 2--------------------
+arrived step 1 : 6
+sent step 1 : 6
+arrived step 5 : 6
+solved sent 5 : 6
+AVG TA machine A = 625.4012104507957
+AVG TA machine B = 301.50684760150955
+AVG TA machine Diffusion Coordinator Step 1 = 0.0
+AVG TA machine Diffusion Coordinator Step 5 = 0.0
+THRUPUT machine A = 0.0015092908031068505
+THRUPUT machine B = 0.0015092908031068505
+THRUPUT Diffusion Coordinator Step 1 = 0.003018581606213701
+THRUPUT Diffusion Coordinator Step 5 = 0.003018581606213701
+--------------------------------------------------------
+----------------LITHOGRAPHY TRANSDUCER STAGE 2-----------------
+arrived step 3 : 6
+sent step 3: 6
+arrived step 6 : 3
+solved sent 6 : 1
+AVG TA machine E = 101.80012593140123
+AVG TA machine Lithography Coordinator Step 3 = 212.609037338828
+AVG TA machine Lithography Coordinator Step 6 = 0.0
+THRUPUT machine E = 0.003018581606213701
+THRUPUT Lithography Coordinator Step 3 = 0.003018581606213701
+THRUPUT Lithography Coordinator Step 6 = 5.030969343689502E-4
+--------------------------------------------------------
+----------------LITHOGRAPHY TRANSDUCER STAGE 2-----------------
+arrived step 3 : 6
+sent step 3: 6
+arrived step 6 : 3
+solved sent 6 : 1
+AVG TA machine E = 110.44412820735018
+AVG TA machine Lithography Coordinator Step 3 = 212.609037338828
+AVG TA machine Lithography Coordinator Step 6 = 0.0
+THRUPUT machine E = 0.002941821750707046
+THRUPUT Lithography Coordinator Step 3 = 0.002941821750707046
+THRUPUT Lithography Coordinator Step 6 = 4.903036251178409E-4
+--------------------------------------------------------
+------------------MINIFAB TRANSDUCER--------------------
+Total Arrived Jobs:6
+Total Solved Jobs:1
+AVG TA = 2039.5525318819684
+Total THRUPUT = 4.903036251178409E-4
+--------------------------------------------------------
+----------------LITHOGRAPHY TRANSDUCER STAGE 2-----------------
+arrived step 3 : 6
+sent step 3: 6
+arrived step 6 : 3
+solved sent 6 : 2
+AVG TA machine E = 110.44412820735018
+AVG TA machine Lithography Coordinator Step 3 = 212.609037338828
+AVG TA machine Lithography Coordinator Step 6 = 25.932006827846863
+THRUPUT machine E = 0.002941821750707046
+THRUPUT Lithography Coordinator Step 3 = 0.002941821750707046
+THRUPUT Lithography Coordinator Step 6 = 9.806072502356819E-4
+--------------------------------------------------------
+----------------LITHOGRAPHY TRANSDUCER STAGE 2-----------------
+arrived step 3 : 6
+sent step 3: 6
+arrived step 6 : 3
+solved sent 6 : 2
+AVG TA machine E = 118.99212322682165
+AVG TA machine Lithography Coordinator Step 3 = 212.609037338828
+AVG TA machine Lithography Coordinator Step 6 = 25.932006827846863
+THRUPUT machine E = 0.0028696593519515873
+THRUPUT Lithography Coordinator Step 3 = 0.0028696593519515873
+THRUPUT Lithography Coordinator Step 6 = 9.565531173171957E-4
+--------------------------------------------------------
+------------------MINIFAB TRANSDUCER--------------------
+Total Arrived Jobs:6
+Total Solved Jobs:2
+AVG TA = 2061.196516940383
+Total THRUPUT = 9.565531173171957E-4
+--------------------------------------------------------
+----------------LITHOGRAPHY TRANSDUCER STAGE 2-----------------
+arrived step 3 : 6
+sent step 3: 6
+arrived step 6 : 3
+solved sent 6 : 3
+AVG TA machine E = 118.99212322682165
+AVG TA machine Lithography Coordinator Step 3 = 212.609037338828
+AVG TA machine Lithography Coordinator Step 6 = 51.67199914273874
+THRUPUT machine E = 0.0028696593519515873
+THRUPUT Lithography Coordinator Step 3 = 0.0028696593519515873
+THRUPUT Lithography Coordinator Step 6 = 0.0014348296759757937
+--------------------------------------------------------
+----------------LITHOGRAPHY TRANSDUCER STAGE 2-----------------
+arrived step 3 : 6
+sent step 3: 6
+arrived step 6 : 3
+solved sent 6 : 3
+AVG TA machine E = 127.56152375908796
+AVG TA machine Lithography Coordinator Step 3 = 212.609037338828
+AVG TA machine Lithography Coordinator Step 6 = 51.67199914273874
+THRUPUT machine E = 0.002800784530304101
+THRUPUT Lithography Coordinator Step 3 = 0.002800784530304101
+THRUPUT Lithography Coordinator Step 6 = 0.0014003922651520506
+--------------------------------------------------------
+------------------MINIFAB TRANSDUCER--------------------
+Total Arrived Jobs:6
+Total Solved Jobs:3
+AVG TA = 2082.883313024387
+Total THRUPUT = 0.0014003922651520506
+--------------------------------------------------------
+----------------LITHOGRAPHY TRANSDUCER STAGE 2-----------------
+arrived step 3 : 6
+sent step 3: 6
+arrived step 6 : 6
+solved sent 6 : 3
+AVG TA machine E = 127.56152375908796
+AVG TA machine Lithography Coordinator Step 3 = 212.609037338828
+AVG TA machine Lithography Coordinator Step 6 = 51.67199914273874
+THRUPUT machine E = 0.0026212974512637753
+THRUPUT Lithography Coordinator Step 3 = 0.0026212974512637753
+THRUPUT Lithography Coordinator Step 6 = 0.0013106487256318877
+--------------------------------------------------------
+----------------DIFFUSION TRANSDUCER STAGE 2--------------------
+arrived step 1 : 6
+sent step 1 : 6
+arrived step 5 : 6
+solved sent 5 : 6
+AVG TA machine A = 625.4012104507957
+AVG TA machine B = 625.4012104507957
+AVG TA machine Diffusion Coordinator Step 1 = 0.0
+AVG TA machine Diffusion Coordinator Step 5 = 0.0
+THRUPUT machine A = 0.0013106487256318877
+THRUPUT machine B = 0.0013106487256318877
+THRUPUT Diffusion Coordinator Step 1 = 0.0026212974512637753
+THRUPUT Diffusion Coordinator Step 5 = 0.0026212974512637753
+--------------------------------------------------------
+----------------LITHOGRAPHY TRANSDUCER STAGE 2-----------------
+arrived step 3 : 6
+sent step 3: 6
+arrived step 6 : 6
+solved sent 6 : 4
+AVG TA machine E = 127.56152375908796
+AVG TA machine Lithography Coordinator Step 3 = 212.609037338828
+AVG TA machine Lithography Coordinator Step 6 = 38.753999357054056
+THRUPUT machine E = 0.0026212974512637753
+THRUPUT Lithography Coordinator Step 3 = 0.0026212974512637753
+THRUPUT Lithography Coordinator Step 6 = 0.0017475316341758504
+--------------------------------------------------------
+----------------LITHOGRAPHY TRANSDUCER STAGE 2-----------------
+arrived step 3 : 6
+sent step 3: 6
+arrived step 6 : 6
+solved sent 6 : 4
+AVG TA machine E = 136.23481442690056
+AVG TA machine Lithography Coordinator Step 3 = 212.609037338828
+AVG TA machine Lithography Coordinator Step 6 = 38.753999357054056
+THRUPUT machine E = 0.0025630263432316874
+THRUPUT Lithography Coordinator Step 3 = 0.0025630263432316874
+THRUPUT Lithography Coordinator Step 6 = 0.0017086842288211248
+--------------------------------------------------------
+------------------MINIFAB TRANSDUCER--------------------
+Total Arrived Jobs:6
+Total Solved Jobs:4
+AVG TA = 2141.4081276627244
+Total THRUPUT = 0.0017086842288211248
+--------------------------------------------------------
+----------------LITHOGRAPHY TRANSDUCER STAGE 2-----------------
+arrived step 3 : 6
+sent step 3: 6
+arrived step 6 : 6
+solved sent 6 : 5
+AVG TA machine E = 136.23481442690056
+AVG TA machine Lithography Coordinator Step 3 = 212.609037338828
+AVG TA machine Lithography Coordinator Step 6 = 41.41114828701834
+THRUPUT machine E = 0.0025630263432316874
+THRUPUT Lithography Coordinator Step 3 = 0.0025630263432316874
+THRUPUT Lithography Coordinator Step 6 = 0.002135855286026406
+--------------------------------------------------------
+----------------LITHOGRAPHY TRANSDUCER STAGE 2-----------------
+arrived step 3 : 6
+sent step 3: 6
+arrived step 6 : 6
+solved sent 6 : 5
+AVG TA machine E = 144.99938411134966
+AVG TA machine Lithography Coordinator Step 3 = 212.609037338828
+AVG TA machine Lithography Coordinator Step 6 = 41.41114828701834
+THRUPUT machine E = 0.0025067159205112858
+THRUPUT Lithography Coordinator Step 3 = 0.0025067159205112858
+THRUPUT Lithography Coordinator Step 6 = 0.0020889299337594047
+--------------------------------------------------------
+------------------MINIFAB TRANSDUCER--------------------
+Total Arrived Jobs:6
+Total Solved Jobs:5
+AVG TA = 2185.440500067066
+Total THRUPUT = 0.0020889299337594047
+--------------------------------------------------------
+----------------LITHOGRAPHY TRANSDUCER STAGE 2-----------------
+arrived step 3 : 6
+sent step 3: 6
+arrived step 6 : 6
+solved sent 6 : 6
+AVG TA machine E = 144.99938411134966
+AVG TA machine Lithography Coordinator Step 3 = 212.609037338828
+AVG TA machine Lithography Coordinator Step 6 = 51.94715059144365
+THRUPUT machine E = 0.0025067159205112858
+THRUPUT Lithography Coordinator Step 3 = 0.0025067159205112858
+THRUPUT Lithography Coordinator Step 6 = 0.0025067159205112858
+--------------------------------------------------------
+----------------LITHOGRAPHY TRANSDUCER STAGE 2-----------------
+arrived step 3 : 6
+sent step 3: 6
+arrived step 6 : 6
+solved sent 6 : 6
+AVG TA machine E = 153.62382954911106
+AVG TA machine Lithography Coordinator Step 3 = 212.609037338828
+AVG TA machine Lithography Coordinator Step 6 = 51.94715059144365
+THRUPUT machine E = 0.0024536699448690492
+THRUPUT Lithography Coordinator Step 3 = 0.0024536699448690492
+THRUPUT Lithography Coordinator Step 6 = 0.0024536699448690492
+--------------------------------------------------------
+------------------MINIFAB TRANSDUCER--------------------
+Total Arrived Jobs:6
+Total Solved Jobs:6
+AVG TA = 2222.086527107722
+Total THRUPUT = 0.0024536699448690492
+--------------------------------------------------------
+----------------DIFFUSION TRANSDUCER STAGE 1--------------------
+arrived step 1 : 6
+sent step 1 : 6
+arrived step 5 : 6
+solved sent 5 : 6
+AVG TA machine A = 625.4012104507957
+AVG TA machine B = 625.4012104507957
+AVG TA machine Diffusion Coordinator Step 1 = 8.0
+AVG TA machine Diffusion Coordinator Step 5 = 0.0
+THRUPUT machine A = 1.3158471862801004E-4
+THRUPUT machine B = 1.3158471862801004E-4
+THRUPUT Diffusion Coordinator Step 1 = 2.631694372560201E-4
+THRUPUT Diffusion Coordinator Step 5 = 2.631694372560201E-4
+--------------------------------------------------------
+----------------IMPLANTATION TRANSDUCER STAGE 1-----------------
+arrived step 2 : 6
+sent step 2: 6
+arrived step 4 : 6
+solved sent 4 : 6
+AVG TA machine C = 98.35274751010654
+AVG TA machine D = 64.70467539368804
+AVG TA machine Implantation Coordinator Step 2 = 0.0
+AVG TA machine Implantation Coordinator Step 4 = 0.0
+THRUPUT machine C = 2.6316943725602E-4
+THRUPUT machine D = 1.3158471862801E-4
+THRUPUT Implantation Coordinator Step 2 = 2.6316943725602E-4
+THRUPUT Implantation Coordinator Step 4 = 2.6316943725602E-4
+--------------------------------------------------------
+----------------DIFFUSION TRANSDUCER STAGE 2--------------------
+arrived step 1 : 6
+sent step 1 : 6
+arrived step 5 : 6
+solved sent 5 : 6
+AVG TA machine A = 625.4012104507957
+AVG TA machine B = 625.4012104507957
+AVG TA machine Diffusion Coordinator Step 1 = 0.0
+AVG TA machine Diffusion Coordinator Step 5 = 0.0
+THRUPUT machine A = 1.3158471862801E-4
+THRUPUT machine B = 1.3158471862801E-4
+THRUPUT Diffusion Coordinator Step 1 = 2.6316943725602E-4
+THRUPUT Diffusion Coordinator Step 5 = 2.6316943725602E-4
+--------------------------------------------------------
+----------------IMPLANTATION TRANSDUCER STAGE 2-----------------
+arrived step 2 : 6
+sent step 2: 6
+arrived step 4 : 6
+solved sent 4 : 6
+AVG TA machine C = 130.4970446291312
+AVG TA machine D = 0.0
+AVG TA machine Implantation Coordinator Step 2 = 0.0
+AVG TA machine Implantation Coordinator Step 4 = 102.20512643309019
+THRUPUT machine C = 2.6316943725602E-4
+THRUPUT machine D = 0.0
+THRUPUT Implantation Coordinator Step 2 = 2.6316943725602E-4
+THRUPUT Implantation Coordinator Step 4 = 2.6316943725602E-4
+--------------------------------------------------------
+------------------MINIFAB TRANSDUCER--------------------
+Total Arrived Jobs:6
+Total Solved Jobs:6
+AVG TA = 2222.086527107722
+Total THRUPUT = 2.631694372560199E-4
+--------------------------------------------------------
+----------------LITHOGRAPHY TRANSDUCER STAGE 2-----------------
+arrived step 3 : 6
+sent step 3: 6
+arrived step 6 : 6
+solved sent 6 : 6
+AVG TA machine E = 153.62382954911106
+AVG TA machine Lithography Coordinator Step 3 = 212.609037338828
+AVG TA machine Lithography Coordinator Step 6 = 51.94715059144365
+THRUPUT machine E = 1.2000000000000006E-4
+THRUPUT Lithography Coordinator Step 3 = 1.2000000000000006E-4
+THRUPUT Lithography Coordinator Step 6 = 1.2000000000000006E-4
+--------------------------------------------------------
+----------------LITHOGRAPHY TRANSDUCER STAGE 1-----------------
+arrived step 3 : 6
+sent step 3: 6
+arrived step 6 : 6
+solved sent 6 : 6
+AVG TA machine E = 71.72250905014593
+AVG TA machine F = 143.44501810029186
+AVG TA machine G = 71.72250905014593
+AVG TA machine Lithography Coordinator Step 3 = 38.25181435728379
+AVG TA machine Lithography Coordinator Step 6 = 0.0
+THRUPUT machine E = 8.0E-5
+THRUPUT machine F = 4.0E-5
+THRUPUT machine G = 8.0E-5
+THRUPUT Lithography Coordinator Step 3 = 1.2000000000000002E-4
+THRUPUT Lithography Coordinator Step 6 = 1.2000000000000002E-4
+--------------------------------------------------------
+Terminated Normally before ITERATION 234 ,time: 49999.99999999999
+              S TIME: 690.218 sec

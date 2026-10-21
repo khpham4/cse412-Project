@@ -3,33 +3,37 @@ import glob
 import pandas as pd
 
 # Create clean destination directory
-os.makedirs('data/clean', dx_ok=True) # or exist_ok=True
+os.makedirs('data/clean', exist_ok=True)
 
-#create list as storage buckets
 experiment_data = []
 simulation_obs_data = []
 machine_obs_data = []
 coordinator_obs_data = []
 
-# Loop through all experiment folders inside Two-Stage Dataset
-exp_folders = glob.glob('Two-Stage Dataset/*/')
+# Automatically search for experiment folders by their 4-part naming pattern (e.g., 0-6-0-235)
+exp_folders = []
+for root, dirs, files in os.walk('.'):
+    for d in dirs:
+            parts = d.split('-')
+            if len(parts) == 4 and all(p.isdigit() for p in parts):
+                exp_folders.append(os.path.join(root, d))
+
+print(f"Found {len(exp_folders)} experiment folders!")
 
 for exp_folder in exp_folders:
     exp_id = os.path.basename(os.path.normpath(exp_folder))
     
-    # Parse experiment parameters from folder name (e.g., '0-6-0-235')
-    parts = exp_id.split('-')
-    if len(parts) == 4:
-        pa, pb, tw, lines = map(int, parts)
-        experiment_data.append({
-            'experiment_id': exp_id,
-            'pa_count': pa,
-            'pb_count': pb,
-            'tw_count': tw,
-            'num_lines': lines
-        })
+    # Parse experiment parameters from folder name
+    parts = list(map(int, exp_id.split('-')))
+    experiment_data.append({
+        'experiment_id': exp_id,
+        'pa_count': parts[0],
+        'pb_count': parts[1],
+        'tw_count': parts[2],
+        'num_lines': parts[3]
+    })
 
-    # Loop through the 18 component CSVs inside this experiment folder
+    # Loop through the component CSVs inside this experiment folder
     csv_files = glob.glob(os.path.join(exp_folder, '*.csv'))
     for file in csv_files:
         filename = os.path.basename(file)
@@ -39,12 +43,11 @@ for exp_folder in exp_folders:
         df['experiment_id'] = exp_id
         df['component_id'] = comp_id
         
-        # Categorize into the right observation table based on component type
-        if comp_id.startswith(('a', 'b', 'c', 'd', 'e', 'f', 'g')):
-            machine_obs_data.append(df)
-        elif comp_id.startswith('ab') or comp_id.startswith('cd') or comp_id.startswith('ee'):
+        if comp_id.startswith(('ab', 'cd', 'ee')):
             coordinator_obs_data.append(df)
-        
+        else:
+            machine_obs_data.append(df)
+            
         simulation_obs_data.append(df)
 
 # Save master clean CSVs
@@ -57,4 +60,4 @@ if machine_obs_data:
 if coordinator_obs_data:
     pd.concat(coordinator_obs_data, ignore_index=True).to_csv('data/clean/coordinator_observation.csv', index=False)
 
-print("Master clean CSV files generated successfully in data/clean/")
+print("Master clean CSV files generated successfully in data/clean/ with data!")
