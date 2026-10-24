@@ -59,9 +59,9 @@ CREATE TABLE machine_observation (
     component_id        VARCHAR(5)  REFERENCES machine(component_id) ON DELETE CASCADE,
     seq_no              INTEGER          NOT NULL,
 	machine_ready       INTEGER     CHECK (machine_ready IN (0, 1)),
-    d_in                DOUBLE PRECISION,
-    l_6_out             DOUBLE PRECISION,
-    i_2_out             DOUBLE PRECISION,
+    d_in                VARCHAR(5),
+    l_6_out             VARCHAR(5),
+    i_2_out             VARCHAR(5),
     PRIMARY KEY (simulation_time, experiment_id, component_id, seq_no)
 );
 

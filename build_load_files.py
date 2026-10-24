@@ -66,6 +66,29 @@ def first_value(header, data, column):
     values = [r[i] for r in data if r[i].strip()]
     return values[0] if values else ""
 
+def clean_string(text):
+    """Clean a string for CSV output."""
+    a_waffer = "Pa"
+    b_waffer = "Pb"
+    tw_waffer = "Tw"
+    if not text:
+        return ""
+    if a_waffer in text:
+        cleaned = a_waffer
+    elif b_waffer in text:
+        cleaned = b_waffer
+    elif tw_waffer in text:
+        cleaned = tw_waffer
+    return cleaned if cleaned.lower() not in ("inf", "-inf", "nan", "") else ""
+
+def machine_ready(text):
+    """find out if the machine is ready or not"""
+    machine = "Machine"
+    if machine in text:
+        return 1
+    else:
+        return ""
+
 
 def main(dataset_dir, out_dir):
     os.makedirs(out_dir, exist_ok=True)
@@ -146,12 +169,12 @@ def main(dataset_dir, out_dir):
                 ])
 
                 if comp in MACHINES:
-                    # 2. machine_observation
+                    # 2. machine_observation 
                     write("machine_observation", base_key + [
-                        integer(r[col["machine_ready"]]) if "machine_ready" in col else "",
-                        number(r[col["d_in"]]) if "d_in" in col else "",
-                        number(r[col["l_6_out"]]) if "l_6_out" in col else "",
-                        number(r[col["i_2_out"]]) if "i_2_out" in col else ""
+                        machine_ready(r[col["machine_ready"]]) if "machine_ready" in col else "",
+                        clean_string(r[col["d_in"]]) if "d_in" in col else "",
+                        clean_string(r[col["l_6_out"]]) if "l_6_out" in col else "",
+                        clean_string(r[col["i_2_out"]]) if "i_2_out" in col else ""
                     ])
                 elif comp in COORDINATORS:
                     # 3. coordinator_observation
