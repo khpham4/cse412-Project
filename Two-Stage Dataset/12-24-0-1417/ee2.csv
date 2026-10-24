@@ -1,0 +1,1418 @@
+,d_6_in,i_3_in,machineReadyE,l_e_out,Phase,Sigma,q_step6,q_step3,tL,tN
+ ,,,,,idle,Infinity,0,0,0.0,Infinity
+0.0,,,,,idle,Infinity,0,0,0.0,Infinity
+0.0,,,,,idle,Infinity,0,0,0.0,Infinity
+0.0,,,,,idle,Infinity,0,0,0.0,Infinity
+0.0,,,,,idle,Infinity,0,0,0.0,Infinity
+8.0,,,,,idle,Infinity,0,0,0.0,Infinity
+8.0,,,,,idle,Infinity,0,0,0.0,Infinity
+8.0,,,,,idle,Infinity,0,0,0.0,Infinity
+8.0,,,,,idle,Infinity,0,0,0.0,Infinity
+12.0,,,,,idle,Infinity,0,0,0.0,Infinity
+12.0,,,,,idle,Infinity,0,0,0.0,Infinity
+12.0,,,,,idle,Infinity,0,0,0.0,Infinity
+16.0,,,,,idle,Infinity,0,0,0.0,Infinity
+16.0,,,,,idle,Infinity,0,0,0.0,Infinity
+16.0,,,,,idle,Infinity,0,0,0.0,Infinity
+24.0,,,,,idle,Infinity,0,0,0.0,Infinity
+24.0,,,,,idle,Infinity,0,0,0.0,Infinity
+24.0,,,,,idle,Infinity,0,0,0.0,Infinity
+24.0,,,,,idle,Infinity,0,0,0.0,Infinity
+29.46175638140658,,,,,idle,Infinity,0,0,0.0,Infinity
+32.0,,,,,idle,Infinity,0,0,0.0,Infinity
+32.0,,,,,idle,Infinity,0,0,0.0,Infinity
+32.0,,,,,idle,Infinity,0,0,0.0,Infinity
+36.0,,,,,idle,Infinity,0,0,0.0,Infinity
+36.0,,,,,idle,Infinity,0,0,0.0,Infinity
+36.0,,,,,idle,Infinity,0,0,0.0,Infinity
+40.0,,,,,idle,Infinity,0,0,0.0,Infinity
+40.0,,,,,idle,Infinity,0,0,0.0,Infinity
+45.46175638140658,,,,,idle,Infinity,0,0,0.0,Infinity
+48.0,,,,,idle,Infinity,0,0,0.0,Infinity
+48.0,,,,,idle,Infinity,0,0,0.0,Infinity
+56.0,,,,,idle,Infinity,0,0,0.0,Infinity
+56.0,,,,,idle,Infinity,0,0,0.0,Infinity
+60.0,,,,,idle,Infinity,0,0,0.0,Infinity
+60.0,,,,,idle,Infinity,0,0,0.0,Infinity
+64.0,,,,,idle,Infinity,0,0,0.0,Infinity
+64.0,,,,,idle,Infinity,0,0,0.0,Infinity
+72.0,,,,,idle,Infinity,0,0,0.0,Infinity
+72.0,,,,,idle,Infinity,0,0,0.0,Infinity
+80.0,,,,,idle,Infinity,0,0,0.0,Infinity
+80.0,,,,,idle,Infinity,0,0,0.0,Infinity
+84.0,,,,,idle,Infinity,0,0,0.0,Infinity
+84.0,,,,,idle,Infinity,0,0,0.0,Infinity
+88.0,,,,,idle,Infinity,0,0,0.0,Infinity
+88.0,,,,,idle,Infinity,0,0,0.0,Infinity
+96.0,,,,,idle,Infinity,0,0,0.0,Infinity
+96.0,,,,,idle,Infinity,0,0,0.0,Infinity
+108.0,,,,,idle,Infinity,0,0,0.0,Infinity
+108.0,,,,,idle,Infinity,0,0,0.0,Infinity
+120.0,,,,,idle,Infinity,0,0,0.0,Infinity
+120.0,,,,,idle,Infinity,0,0,0.0,Infinity
+132.0,,,,,idle,Infinity,0,0,0.0,Infinity
+132.0,,,,,idle,Infinity,0,0,0.0,Infinity
+144.0,,,,,idle,Infinity,0,0,0.0,Infinity
+144.0,,,,,idle,Infinity,0,0,0.0,Infinity
+156.0,,,,,idle,Infinity,0,0,0.0,Infinity
+156.0,,,,,idle,Infinity,0,0,0.0,Infinity
+168.0,,,,,idle,Infinity,0,0,0.0,Infinity
+168.0,,,,,idle,Infinity,0,0,0.0,Infinity
+180.0,,,,,idle,Infinity,0,0,0.0,Infinity
+180.0,,,,,idle,Infinity,0,0,0.0,Infinity
+192.0,,,,,idle,Infinity,0,0,0.0,Infinity
+192.0,,,,,idle,Infinity,0,0,0.0,Infinity
+204.0,,,,,idle,Infinity,0,0,0.0,Infinity
+204.0,,,,,idle,Infinity,0,0,0.0,Infinity
+216.0,,,,,idle,Infinity,0,0,0.0,Infinity
+216.0,,,,,idle,Infinity,0,0,0.0,Infinity
+228.0,,,,,idle,Infinity,0,0,0.0,Infinity
+228.0,,,,,idle,Infinity,0,0,0.0,Infinity
+240.0,,,,,idle,Infinity,0,0,0.0,Infinity
+240.0,,,,,idle,Infinity,0,0,0.0,Infinity
+252.0,,,,,idle,Infinity,0,0,0.0,Infinity
+252.0,,,,,idle,Infinity,0,0,0.0,Infinity
+263.6885746399811,,,,,idle,Infinity,0,0,0.0,Infinity
+264.0,,,,,idle,Infinity,0,0,0.0,Infinity
+264.0,,,,,idle,Infinity,0,0,0.0,Infinity
+276.0,,,,,idle,Infinity,0,0,0.0,Infinity
+276.0,,,,,idle,Infinity,0,0,0.0,Infinity
+279.6885746399811,,,,,idle,Infinity,0,0,0.0,Infinity
+307.4480361951087,,,,,idle,Infinity,0,0,0.0,Infinity
+309.50684760150955,,,,,idle,Infinity,0,0,0.0,Infinity
+309.50684760150955,,,,,idle,Infinity,0,0,0.0,Infinity
+309.50684760150955,,,,,idle,Infinity,0,0,0.0,Infinity
+323.4480361951087,,,,,idle,Infinity,0,0,0.0,Infinity
+325.50684760150955,,,,,idle,Infinity,0,0,0.0,Infinity
+325.50684760150955,,,,,idle,Infinity,0,0,0.0,Infinity
+325.50684760150955,,,,,idle,Infinity,0,0,0.0,Infinity
+325.6031648875645,,,,,idle,Infinity,0,0,0.0,Infinity
+329.82034138264925,,,,,idle,Infinity,0,0,0.0,Infinity
+341.6031648875645,,,,,idle,Infinity,0,0,0.0,Infinity
+345.82034138264925,,,,,idle,Infinity,0,0,0.0,Infinity
+356.8334073220411,,,,,idle,Infinity,0,0,0.0,Infinity
+372.1449795840057,,,,,idle,Infinity,0,0,0.0,Infinity
+372.8334073220411,,,,,idle,Infinity,0,0,0.0,Infinity
+374.2115229951976,,,,,idle,Infinity,0,0,0.0,Infinity
+374.2115229951976,,,,,idle,Infinity,0,0,0.0,Infinity
+374.2115229951976,,,,,idle,Infinity,0,0,0.0,Infinity
+374.2115229951976,,,,,idle,Infinity,0,0,0.0,Infinity
+374.2115229951976,,,,,idle,Infinity,0,0,0.0,Infinity
+386.7036199689882,,,,,idle,Infinity,0,0,0.0,Infinity
+388.1449795840057,,,,,idle,Infinity,0,0,0.0,Infinity
+390.2115229951976,,,,,idle,Infinity,0,0,0.0,Infinity
+390.2115229951976,,,,,idle,Infinity,0,0,0.0,Infinity
+396.91133481029794,,,,,idle,Infinity,0,0,0.0,Infinity
+453.7412786180753,,,,,idle,Infinity,0,0,0.0,Infinity
+464.7090345274994,,,,,idle,Infinity,0,0,0.0,Infinity
+474.71515170976517,,,,,idle,Infinity,0,0,0.0,Infinity
+474.71515170976517,,,,,idle,Infinity,0,0,0.0,Infinity
+474.71515170976517,,,,,idle,Infinity,0,0,0.0,Infinity
+474.71515170976517,,,,,idle,Infinity,0,0,0.0,Infinity
+474.71515170976517,,,,,idle,Infinity,0,0,0.0,Infinity
+480.1850844041561,,,,,idle,Infinity,0,0,0.0,Infinity
+485.67885650678835,,,,,idle,Infinity,0,0,0.0,Infinity
+491.1322793218193,,,,,idle,Infinity,0,0,0.0,Infinity
+491.16678557390134,,,,,idle,Infinity,0,0,0.0,Infinity
+521.1851371206986,,,,,idle,Infinity,0,0,0.0,Infinity
+537.6306943162334,,,,,idle,Infinity,0,0,0.0,Infinity
+539.8186673939898,,,,,idle,Infinity,0,0,0.0,Infinity
+545.8481161450889,,,,,idle,Infinity,0,0,0.0,Infinity
+551.2862311407471,,,,,idle,Infinity,0,0,0.0,Infinity
+556.795311062752,,,,,idle,Infinity,0,0,0.0,Infinity
+561.6834054829318,,,,,idle,Infinity,0,0,0.0,Infinity
+563.3298874023731,,,,,idle,Infinity,0,0,0.0,Infinity
+567.7323932116481,,,,,idle,Infinity,0,0,0.0,Infinity
+567.7323932116481,,,,,idle,Infinity,0,0,0.0,Infinity
+572.0309235121349,,,,,idle,Infinity,0,0,0.0,Infinity
+572.0309235121349,,,,,idle,Infinity,0,0,0.0,Infinity
+572.0309235121349,,,,,idle,Infinity,0,0,0.0,Infinity
+579.3298874023731,,,,,idle,Infinity,0,0,0.0,Infinity
+588.4517158886297,,,,,idle,Infinity,0,0,0.0,Infinity
+606.3058253473223,,,,,idle,Infinity,0,0,0.0,Infinity
+608.3468080564741,,,,,idle,Infinity,0,0,0.0,Infinity
+608.3468080564741,,,,,idle,Infinity,0,0,0.0,Infinity
+608.3468080564741,,,,,idle,Infinity,0,0,0.0,Infinity
+621.2629623353176,,,,,idle,Infinity,0,0,0.0,Infinity
+622.3058253473223,,,,,idle,Infinity,0,0,0.0,Infinity
+624.3468080564741,,,,,idle,Infinity,0,0,0.0,Infinity
+624.3468080564741,,,,,idle,Infinity,0,0,0.0,Infinity
+624.3468080564741,,,,,idle,Infinity,0,0,0.0,Infinity
+624.7984419206102,,,,,idle,Infinity,0,0,0.0,Infinity
+628.7029177497484,,,,,idle,Infinity,0,0,0.0,Infinity
+636.8587238485947,,,,,idle,Infinity,0,0,0.0,Infinity
+638.9282274544353,,,,,idle,Infinity,0,0,0.0,Infinity
+638.9282274544353,,,,,idle,Infinity,0,0,0.0,Infinity
+638.9282274544353,,,,,idle,Infinity,0,0,0.0,Infinity
+644.7029177497484,,,,,idle,Infinity,0,0,0.0,Infinity
+654.3693130024413,,,,,idle,Infinity,0,0,0.0,Infinity
+654.8167934674075,,,,,idle,Infinity,0,0,0.0,Infinity
+671.2623506629423,,,,,idle,Infinity,0,0,0.0,Infinity
+673.4503237406986,,,,,idle,Infinity,0,0,0.0,Infinity
+673.4503237406986,,,,,idle,Infinity,0,0,0.0,Infinity
+673.4503237406986,,,,,idle,Infinity,0,0,0.0,Infinity
+673.4503237406986,,,,,idle,Infinity,0,0,0.0,Infinity
+673.4503237406986,,,,,idle,Infinity,0,0,0.0,Infinity
+678.6240827553002,,,,,idle,Infinity,0,0,0.0,Infinity
+683.7443807727027,,,,,idle,Infinity,0,0,0.0,Infinity
+685.8887638844201,,,,,idle,Infinity,0,0,0.0,Infinity
+688.9181397873042,,,,,idle,Infinity,0,0,0.0,Infinity
+701.0627145164691,,,,,idle,Infinity,0,0,0.0,Infinity
+703.2168216924849,,,,,idle,Infinity,0,0,0.0,Infinity
+703.2168216924849,,,,,idle,Infinity,0,0,0.0,Infinity
+741.530040722997,,,,,idle,Infinity,0,0,0.0,Infinity
+746.7037997375985,,,,,idle,Infinity,0,0,0.0,Infinity
+751.6460078110297,,,,,idle,Infinity,0,0,0.0,Infinity
+756.8197668256312,,,,,idle,Infinity,0,0,0.0,Infinity
+762.4165436911088,,,,,idle,Infinity,0,0,0.0,Infinity
+762.4165436911088,,,,,idle,Infinity,0,0,0.0,Infinity
+762.4165436911088,,,,,idle,Infinity,0,0,0.0,Infinity
+762.4165436911088,,,,,idle,Infinity,0,0,0.0,Infinity
+767.4949171363937,,,,,idle,Infinity,0,0,0.0,Infinity
+767.5903027057103,,,,,idle,Infinity,0,0,0.0,Infinity
+767.5903027057103,,,,,idle,Infinity,0,0,0.0,Infinity
+767.5903027057103,,,,,idle,Infinity,0,0,0.0,Infinity
+773.0764363998022,,,,,idle,Infinity,0,0,0.0,Infinity
+777.8731191817147,,,,,idle,Infinity,0,0,0.0,Infinity
+778.2501954144037,,,,,idle,Infinity,0,0,0.0,Infinity
+783.5801417687504,,,,,idle,Infinity,0,0,0.0,Infinity
+814.05038244046,,,,,idle,Infinity,0,0,0.0,Infinity
+828.9385442979363,,,,,idle,Infinity,0,0,0.0,Infinity
+829.6176855084416,,,,,idle,Infinity,0,0,0.0,Infinity
+831.6456380450223,,,,,idle,Infinity,0,0,0.0,Infinity
+833.6418139376854,,,,,idle,Infinity,0,0,0.0,Infinity
+834.1123033125378,,,,,idle,Infinity,0,0,0.0,Infinity
+839.3167463432574,,,,,idle,Infinity,0,0,0.0,Infinity
+844.3367619172878,,,,,idle,Infinity,0,0,0.0,Infinity
+844.4905053578589,,,,,idle,Infinity,0,0,0.0,Infinity
+849.4565090261611,,,,,idle,Infinity,0,0,0.0,Infinity
+849.4565090261611,,,,,idle,Infinity,0,0,0.0,Infinity
+854.6302680407626,,,,,idle,Infinity,0,0,0.0,Infinity
+854.6302680407626,,,,,idle,Infinity,0,0,0.0,Infinity
+855.1419896887616,,,,,idle,Infinity,0,0,0.0,Infinity
+855.1419896887616,,,,,idle,Infinity,0,0,0.0,Infinity
+855.1419896887616,,,,,idle,Infinity,0,0,0.0,Infinity
+865.8618517073838,,,,,idle,Infinity,0,0,0.0,Infinity
+871.1844116581653,,,,,idle,Infinity,0,0,0.0,Infinity
+881.8618517073838,,,,,idle,Infinity,0,0,0.0,Infinity
+903.6000949725865,,,,,idle,Infinity,0,0,0.0,Infinity
+906.7944748863891,,,,,idle,Infinity,0,0,0.0,Infinity
+908.81844269485,,,,,idle,Infinity,0,0,0.0,Infinity
+908.81844269485,,,,,idle,Infinity,0,0,0.0,Infinity
+908.81844269485,,,,,idle,Infinity,0,0,0.0,Infinity
+918.6076327365752,,,,,idle,Infinity,0,0,0.0,Infinity
+920.7122597677328,,,,,idle,Infinity,0,0,0.0,Infinity
+922.7944748863891,,,,,idle,Infinity,0,0,0.0,Infinity
+924.81844269485,,,,,idle,Infinity,0,0,0.0,Infinity
+924.81844269485,,,,,idle,Infinity,0,0,0.0,Infinity
+924.81844269485,,,,,idle,Infinity,0,0,0.0,Infinity
+925.2392350713448,,,,,idle,Infinity,0,0,0.0,Infinity
+929.745142269989,,,,,idle,Infinity,0,0,0.0,Infinity
+940.934419424206,,,,,idle,Infinity,0,0,0.0,Infinity
+945.745142269989,,,,,idle,Infinity,0,0,0.0,Infinity
+958.0504815180327,,,,,idle,Infinity,0,0,0.0,Infinity
+971.3604875338538,,,,,idle,Infinity,0,0,0.0,Infinity
+973.6462430313097,,,,,idle,Infinity,0,0,0.0,Infinity
+975.7157466371503,,,,,idle,Infinity,0,0,0.0,Infinity
+975.7157466371503,,,,,idle,Infinity,0,0,0.0,Infinity
+975.7157466371503,,,,,idle,Infinity,0,0,0.0,Infinity
+975.7157466371503,,,,,idle,Infinity,0,0,0.0,Infinity
+975.7157466371503,,,,,idle,Infinity,0,0,0.0,Infinity
+981.1183605228872,,,,,idle,Infinity,0,0,0.0,Infinity
+985.7207718131428,,,,,idle,Infinity,0,0,0.0,Infinity
+987.0830799862172,,,,,idle,Infinity,0,0,0.0,Infinity
+989.1919909479959,,,,,idle,Infinity,0,0,0.0,Infinity
+989.1919909479959,,,,,idle,Infinity,0,0,0.0,Infinity
+991.1233856988797,,,,,idle,Infinity,0,0,0.0,Infinity
+1043.5980151699787,,,,,idle,Infinity,0,0,0.0,Infinity
+1049.0006290557155,,,,,idle,Infinity,0,0,0.0,Infinity
+1054.341999656216,,,,,idle,Infinity,0,0,0.0,Infinity
+1059.744613541953,,,,,idle,Infinity,0,0,0.0,Infinity
+1064.484022359432,,,,,idle,Infinity,0,0,0.0,Infinity
+1064.484022359432,,,,,idle,Infinity,0,0,0.0,Infinity
+1064.484022359432,,,,,idle,Infinity,0,0,0.0,Infinity
+1069.8866362451688,,,,,idle,Infinity,0,0,0.0,Infinity
+1069.8866362451688,,,,,idle,Infinity,0,0,0.0,Infinity
+1069.8866362451688,,,,,idle,Infinity,0,0,0.0,Infinity
+1069.8866362451688,,,,,idle,Infinity,0,0,0.0,Infinity
+1074.9657506610076,,,,,idle,Infinity,0,0,0.0,Infinity
+1080.3683645467445,,,,,idle,Infinity,0,0,0.0,Infinity
+1085.7522866372303,,,,,idle,Infinity,0,0,0.0,Infinity
+1116.367027274506,,,,,idle,Infinity,0,0,0.0,Infinity
+1132.3020729904536,,,,,idle,Infinity,0,0,0.0,Infinity
+1132.960802109923,,,,,idle,Infinity,0,0,0.0,Infinity
+1134.3390144085092,,,,,idle,Infinity,0,0,0.0,Infinity
+1138.3634159956596,,,,,idle,Infinity,0,0,0.0,Infinity
+1143.5379023712972,,,,,idle,Infinity,0,0,0.0,Infinity
+1148.9405162570338,,,,,idle,Infinity,0,0,0.0,Infinity
+1153.7428159170556,,,,,idle,Infinity,0,0,0.0,Infinity
+1153.7428159170556,,,,,idle,Infinity,0,0,0.0,Infinity
+1159.1454298027923,,,,,idle,Infinity,0,0,0.0,Infinity
+1159.1454298027923,,,,,idle,Infinity,0,0,0.0,Infinity
+1159.1454298027923,,,,,idle,Infinity,0,0,0.0,Infinity
+1174.1614564192655,,,,,idle,Infinity,0,0,0.0,Infinity
+1196.0470597530793,,,,,idle,Infinity,0,0,0.0,Infinity
+1204.6445863893807,,,,,idle,Infinity,0,0,0.0,Infinity
+1212.0470597530793,,,,,idle,Infinity,0,0,0.0,Infinity
+1219.9116686593366,,,,,idle,Infinity,0,0,0.0,Infinity
+1222.0197480722934,,,,,idle,Infinity,0,0,0.0,Infinity
+1238.077699417359,,,,,idle,Infinity,0,0,0.0,Infinity
+1240.270182335906,,,,,idle,Infinity,0,0,0.0,Infinity
+1240.270182335906,,,,,idle,Infinity,0,0,0.0,Infinity
+1240.270182335906,,,,,idle,Infinity,0,0,0.0,Infinity
+1240.270182335906,,,,,idle,Infinity,0,0,0.0,Infinity
+1240.270182335906,,,,,idle,Infinity,0,0,0.0,Infinity
+1250.4548894261839,,,,,idle,Infinity,0,0,0.0,Infinity
+1252.4918308442395,,,,,idle,Infinity,0,0,0.0,Infinity
+1254.077699417359,,,,,idle,Infinity,0,0,0.0,Infinity
+1256.270182335906,,,,,idle,Infinity,0,0,0.0,Infinity
+1256.270182335906,,,,,idle,Infinity,0,0,0.0,Infinity
+1256.270182335906,,,,,idle,Infinity,0,0,0.0,Infinity
+1260.4655738371662,,,,,idle,Infinity,0,0,0.0,Infinity
+1261.4458139937085,,,,,idle,Infinity,0,0,0.0,Infinity
+1262.5025152552219,,,,,idle,Infinity,0,0,0.0,Infinity
+1270.626617160538,,,,,idle,Infinity,0,0,0.0,Infinity
+1272.6635585785937,,,,,idle,Infinity,0,0,0.0,Infinity
+1277.4458139937085,,,,,idle,Infinity,0,0,0.0,Infinity
+1280.8046720071752,,,,,idle,Infinity,0,0,0.0,Infinity
+1282.841613425231,,,,,idle,Infinity,0,0,0.0,Infinity
+1291.345069071959,,,,,idle,Infinity,0,0,0.0,Infinity
+1291.345069071959,,,,,idle,Infinity,0,0,0.0,Infinity
+1291.345069071959,,,,,idle,Infinity,0,0,0.0,Infinity
+1291.345069071959,,,,,idle,Infinity,0,0,0.0,Infinity
+1293.3820104900146,,,,,idle,Infinity,0,0,0.0,Infinity
+1293.3820104900146,,,,,idle,Infinity,0,0,0.0,Infinity
+1293.3820104900146,,,,,idle,Infinity,0,0,0.0,Infinity
+1296.4677823487496,,,,,idle,Infinity,0,0,0.0,Infinity
+1298.5047237668052,,,,,idle,Infinity,0,0,0.0,Infinity
+1306.8623032550438,,,,,idle,Infinity,0,0,0.0,Infinity
+1308.8992446730995,,,,,idle,Infinity,0,0,0.0,Infinity
+1314.8437668714212,,,,,idle,Infinity,0,0,0.0,Infinity
+1317.0799053799515,,,,,idle,Infinity,0,0,0.0,Infinity
+1319.1168467980071,,,,,idle,Infinity,0,0,0.0,Infinity
+1327.511912259845,,,,,idle,Infinity,0,0,0.0,Infinity
+1329.5488536779008,,,,,idle,Infinity,0,0,0.0,Infinity
+1337.7450680545965,,,,,idle,Infinity,0,0,0.0,Infinity
+1337.7450680545965,,,,,idle,Infinity,0,0,0.0,Infinity
+1339.7820094726521,,,,,idle,Infinity,0,0,0.0,Infinity
+1339.7820094726521,,,,,idle,Infinity,0,0,0.0,Infinity
+1339.7820094726521,,,,,idle,Infinity,0,0,0.0,Infinity
+1361.2437658540587,,,,,idle,Infinity,0,0,0.0,Infinity
+1534.2704828657877,,,,,idle,Infinity,0,0,0.0,Infinity
+1549.0705851299956,,,,,idle,Infinity,0,0,0.0,Infinity
+1550.2704828657877,,,,,idle,Infinity,0,0,0.0,Infinity
+1578.2028956051224,,,,,idle,Infinity,0,0,0.0,Infinity
+1580.2046476885862,,,,,idle,Infinity,0,0,0.0,Infinity
+1580.2046476885862,,,,,idle,Infinity,0,0,0.0,Infinity
+1580.2046476885862,,,,,idle,Infinity,0,0,0.0,Infinity
+1580.2046476885862,,,,,idle,Infinity,0,0,0.0,Infinity
+1580.2046476885862,,,,,idle,Infinity,0,0,0.0,Infinity
+1585.2238111352458,,,,,idle,Infinity,0,0,0.0,Infinity
+1592.8300466851233,,,,,idle,Infinity,0,0,0.0,Infinity
+1594.2028956051224,,,,,idle,Infinity,0,0,0.0,Infinity
+1594.888858091524,,,,,idle,Infinity,0,0,0.0,Infinity
+1594.888858091524,,,,,idle,Infinity,0,0,0.0,Infinity
+1594.888858091524,,,,,idle,Infinity,0,0,0.0,Infinity
+1595.470584112633,,,,,idle,Infinity,0,0,0.0,Infinity
+1595.8161903791088,,,,,idle,Infinity,0,0,0.0,Infinity
+1596.2046476885862,,,,,idle,Infinity,0,0,0.0,Infinity
+1596.2046476885862,,,,,idle,Infinity,0,0,0.0,Infinity
+1596.2046476885862,,,,,idle,Infinity,0,0,0.0,Infinity
+1601.6513909810178,,,,,idle,Infinity,0,0,0.0,Infinity
+1606.4713639822382,,,,,idle,Infinity,0,0,0.0,Infinity
+1610.985175377579,,,,,idle,Infinity,0,0,0.0,Infinity
+1616.5912030245424,,,,,idle,Infinity,0,0,0.0,Infinity
+1617.6513909810178,,,,,idle,Infinity,0,0,0.0,Infinity
+1627.2436797314383,,,,,idle,Infinity,0,0,0.0,Infinity
+1627.2436797314383,,,,,idle,Infinity,0,0,0.0,Infinity
+1627.2436797314383,,,,,idle,Infinity,0,0,0.0,Infinity
+1627.2436797314383,,,,,idle,Infinity,0,0,0.0,Infinity
+1627.2436797314383,,,,,idle,Infinity,0,0,0.0,Infinity
+1632.3470484851186,,,,,idle,Infinity,0,0,0.0,Infinity
+1639.2300456677608,,,,,idle,Infinity,0,0,0.0,Infinity
+1641.2888570741616,,,,,idle,Infinity,0,0,0.0,Infinity
+1641.2888570741616,,,,,idle,Infinity,0,0,0.0,Infinity
+1641.2888570741616,,,,,idle,Infinity,0,0,0.0,Infinity
+1642.2154178120556,,,,,idle,Infinity,0,0,0.0,Infinity
+1642.7216979854127,,,,,idle,Infinity,0,0,0.0,Infinity
+1647.557173512578,,,,,idle,Infinity,0,0,0.0,Infinity
+1653.1850477729822,,,,,idle,Infinity,0,0,0.0,Infinity
+1657.3851743602165,,,,,idle,Infinity,0,0,0.0,Infinity
+1657.5269900740202,,{Pa1} {Pa3} {Pa0} ,,,active,0.0,0,0,1659.5935334852122,1659.5935334852122
+1659.5935334852122,,,,,sending,0.0,0,2,1659.5935334852122,1659.5935334852122
+1659.5935334852122,,,,{Pa0} ,waiting,Infinity,0,2,1659.5935334852122,Infinity
+1659.5935334852122,,,,,waiting,Infinity,0,2,1659.5935334852122,Infinity
+1663.5186579841568,,,,,waiting,Infinity,0,2,1659.5935334852122,Infinity
+1672.085630459003,,,,,waiting,Infinity,0,2,1659.5935334852122,Infinity
+1673.9618704344741,,,,,waiting,Infinity,0,2,1659.5935334852122,Infinity
+1673.9618704344741,,,,,waiting,Infinity,0,2,1659.5935334852122,Infinity
+1673.9618704344741,,,,,waiting,Infinity,0,2,1659.5935334852122,Infinity
+1682.2933453003127,,,,,waiting,Infinity,0,2,1659.5935334852122,Infinity
+1688.6154167946931,,,,,waiting,Infinity,0,2,1659.5935334852122,Infinity
+1694.2753642156138,,,,,waiting,Infinity,0,2,1659.5935334852122,Infinity
+1703.9269890566577,,{Pb2} {Pb1} {Pb0} ,,,waiting,Infinity,0,2,1705.9935324678497,Infinity
+1705.9935324678497,,,,,waiting,Infinity,0,2,1705.9935324678497,Infinity
+1739.12328910809,,,,,waiting,Infinity,0,2,1705.9935324678497,Infinity
+1750.091045017514,,,{ready} ,,active,0.0,0,2,1760.0971621997799,1760.0971621997799
+1760.0971621997799,,,,,sending,0.0,0,4,1760.0971621997799,1760.0971621997799
+1760.0971621997799,,,,{Pa3} ,waiting,Infinity,0,4,1760.0971621997799,Infinity
+1760.0971621997799,,,,,waiting,Infinity,0,4,1760.0971621997799,Infinity
+1772.5892591735706,,,,,waiting,Infinity,0,4,1760.0971621997799,Infinity
+1783.5291245623525,,,,,waiting,Infinity,0,4,1760.0971621997799,Infinity
+1843.7386966095,,,,,waiting,Infinity,0,4,1760.0971621997799,Infinity
+1854.114981673601,,,,,waiting,Infinity,0,4,1760.0971621997799,Infinity
+1854.675778758396,,,{ready} ,,active,0.0,0,4,1865.0729531005807,1865.0729531005807
+1865.0729531005807,,,,,sending,0.0,0,3,1865.0729531005807,1865.0729531005807
+1865.0729531005807,,,,{Pa1} ,waiting,Infinity,0,3,1865.0729531005807,Infinity
+1865.0729531005807,,,,,waiting,Infinity,0,3,1865.0729531005807,Infinity
+1877.5650500743714,,,,,waiting,Infinity,0,3,1865.0729531005807,Infinity
+1881.0667195323017,,,,,waiting,Infinity,0,3,1865.0729531005807,Infinity
+1881.8224955024734,,,,,waiting,Infinity,0,3,1865.0729531005807,Infinity
+1887.8591071063754,,,,,waiting,Infinity,0,3,1865.0729531005807,Infinity
+1896.5827872205862,,,,,waiting,Infinity,0,3,1865.0729531005807,Infinity
+1898.7010750417771,,,,,waiting,Infinity,0,3,1865.0729531005807,Infinity
+1898.7010750417771,,,,,waiting,Infinity,0,3,1865.0729531005807,Infinity
+1898.7010750417771,,,,,waiting,Infinity,0,3,1865.0729531005807,Infinity
+1915.1618260566552,,,,,waiting,Infinity,0,3,1865.0729531005807,Infinity
+1919.9090424171443,,,,,waiting,Infinity,0,3,1865.0729531005807,Infinity
+1924.042657477251,,,,,waiting,Infinity,0,3,1865.0729531005807,Infinity
+1924.2903010494585,,,,,waiting,Infinity,0,3,1865.0729531005807,Infinity
+1926.0836401864026,,,,,waiting,Infinity,0,3,1865.0729531005807,Infinity
+1926.0836401864026,,,,,waiting,Infinity,0,3,1865.0729531005807,Infinity
+1926.0836401864026,,,,,waiting,Infinity,0,3,1865.0729531005807,Infinity
+1926.4085888706495,,,,,waiting,Infinity,0,3,1865.0729531005807,Infinity
+1926.4085888706495,,,,,waiting,Infinity,0,3,1865.0729531005807,Infinity
+1926.4085888706495,,,,,waiting,Infinity,0,3,1865.0729531005807,Infinity
+1926.4085888706495,,,,,waiting,Infinity,0,3,1865.0729531005807,Infinity
+1926.4085888706495,,,,,waiting,Infinity,0,3,1865.0729531005807,Infinity
+1927.7849102353375,,,,,waiting,Infinity,0,3,1865.0729531005807,Infinity
+1931.9080792780335,,,,,waiting,Infinity,0,3,1865.0729531005807,Infinity
+1942.5352740505389,,,,,waiting,Infinity,0,3,1865.0729531005807,Infinity
+1942.5384841419564,,,,,waiting,Infinity,0,3,1865.0729531005807,Infinity
+1945.6447670566697,,,,,waiting,Infinity,0,3,1865.0729531005807,Infinity
+1945.898105717399,,,,,waiting,Infinity,0,3,1865.0729531005807,Infinity
+1947.6165562460167,,,,,waiting,Infinity,0,3,1865.0729531005807,Infinity
+1953.4480681775453,,,,,waiting,Infinity,0,3,1865.0729531005807,Infinity
+1955.7607341447024,,,,,waiting,Infinity,0,3,1865.0729531005807,Infinity
+1961.4898870768402,,,,,waiting,Infinity,0,3,1865.0729531005807,Infinity
+1963.5334075018218,,,,,waiting,Infinity,0,3,1865.0729531005807,Infinity
+1963.5334075018218,,,,,waiting,Infinity,0,3,1865.0729531005807,Infinity
+1963.9557280936153,,,{ready} ,,active,0.0,0,3,1966.5312700247816,1966.5312700247816
+1966.5312700247816,,,,,sending,0.0,0,2,1966.5312700247816,1966.5312700247816
+1966.5312700247816,,,,{Pb0} ,waiting,Infinity,0,2,1966.5312700247816,Infinity
+1966.5312700247816,,,,,waiting,Infinity,0,2,1966.5312700247816,Infinity
+1970.7608481802868,,,,,waiting,Infinity,0,2,1966.5312700247816,Infinity
+1971.6096434700667,,,,,waiting,Infinity,0,2,1966.5312700247816,Infinity
+1972.5536255973361,,,,,waiting,Infinity,0,2,1966.5312700247816,Infinity
+1972.8018308894384,,,,,waiting,Infinity,0,2,1966.5312700247816,Infinity
+1972.8018308894384,,,,,waiting,Infinity,0,2,1966.5312700247816,Infinity
+1974.447179299177,,,,,waiting,Infinity,0,2,1966.5312700247816,Infinity
+1974.447179299177,,,,,waiting,Infinity,0,2,1966.5312700247816,Infinity
+1974.447179299177,,,,,waiting,Infinity,0,2,1966.5312700247816,Infinity
+1974.447179299177,,,,,waiting,Infinity,0,2,1966.5312700247816,Infinity
+1974.447179299177,,,,,waiting,Infinity,0,2,1966.5312700247816,Infinity
+1981.9878455153878,,,,,waiting,Infinity,0,2,1966.5312700247816,Infinity
+1982.982903888918,,,,,waiting,Infinity,0,2,1966.5312700247816,Infinity
+1984.7552722143855,,,,,waiting,Infinity,0,2,1966.5312700247816,Infinity
+1986.816890797427,,,,,waiting,Infinity,0,2,1966.5312700247816,Infinity
+1988.999182792871,,{Pa6} {Pa4} {Pa2} ,,,waiting,Infinity,0,2,1991.1871558706273,Infinity
+1991.1871558706273,,,,,waiting,Infinity,0,2,1991.1871558706273,Infinity
+1991.1871558706273,,,,,waiting,Infinity,0,2,1991.1871558706273,Infinity
+1991.1871558706273,,,,,waiting,Infinity,0,2,1991.1871558706273,Infinity
+1994.8032889924514,,,,,waiting,Infinity,0,2,1991.1871558706273,Infinity
+1995.4725946160077,,,,,waiting,Infinity,0,2,1991.1871558706273,Infinity
+1997.5342131990492,,,,,waiting,Infinity,0,2,1991.1871558706273,Infinity
+2007.607948247122,,,,,waiting,Infinity,0,2,1991.1871558706273,Infinity
+2013.0012554357152,,,,,waiting,Infinity,0,2,1991.1871558706273,Infinity
+2029.44681263125,,,,,waiting,Infinity,0,2,1991.1871558706273,Infinity
+2031.6347857090063,,,,,waiting,Infinity,0,2,1991.1871558706273,Infinity
+2031.6347857090063,,,,,waiting,Infinity,0,2,1991.1871558706273,Infinity
+2031.6347857090063,,,,,waiting,Infinity,0,2,1991.1871558706273,Infinity
+2037.7565402713585,,,,,waiting,Infinity,0,2,1991.1871558706273,Infinity
+2040.41919469381,,,,,waiting,Infinity,0,2,1991.1871558706273,Infinity
+2048.451488250961,,,,,waiting,Infinity,0,2,1991.1871558706273,Infinity
+2051.990895402281,,,,,waiting,Infinity,0,2,1991.1871558706273,Infinity
+2055.765874876043,,,,,waiting,Infinity,0,2,1991.1871558706273,Infinity
+2056.014956207087,,,,,waiting,Infinity,0,2,1991.1871558706273,Infinity
+2057.827493459085,,{Pb5} {Pb4} {Pb3} ,,,waiting,Infinity,0,2,2058.0844598129274,Infinity
+2058.0844598129274,,,{ready} ,,active,0.0,0,2,2059.256716022435,2059.256716022435
+2059.256716022435,,,,,sending,0.0,0,7,2059.256716022435,2059.256716022435
+2059.256716022435,,,,{Pb1} ,waiting,Infinity,0,7,2059.256716022435,Infinity
+2059.256716022435,,,,,waiting,Infinity,0,7,2059.256716022435,Infinity
+2064.3350894677196,,,,,waiting,Infinity,0,7,2059.256716022435,Infinity
+2065.975367609507,,,,,waiting,Infinity,0,7,2059.256716022435,Infinity
+2068.0369861925487,,,,,waiting,Infinity,0,7,2059.256716022435,Infinity
+2074.858224623508,,,,,waiting,Infinity,0,7,2059.256716022435,Infinity
+2076.148016430421,,,,,waiting,Infinity,0,7,2059.256716022435,Infinity
+2076.148016430421,,,,,waiting,Infinity,0,7,2059.256716022435,Infinity
+2078.209635013463,,,,,waiting,Infinity,0,7,2059.256716022435,Infinity
+2078.209635013463,,,,,waiting,Infinity,0,7,2059.256716022435,Infinity
+2078.209635013463,,,,,waiting,Infinity,0,7,2059.256716022435,Infinity
+2093.8576453333035,,,,,waiting,Infinity,0,7,2059.256716022435,Infinity
+2124.5571127175576,,,,,waiting,Infinity,0,7,2059.256716022435,Infinity
+2133.950139297813,,,,,waiting,Infinity,0,7,2059.256716022435,Infinity
+2140.8919758450406,,,,,waiting,Infinity,0,7,2059.256716022435,Infinity
+2142.8996412237043,,,,,waiting,Infinity,0,7,2059.256716022435,Infinity
+2144.092162001029,,,{ready} ,,active,0.0,0,7,2154.5738903026045,2154.5738903026045
+2154.5738903026045,,,,,sending,0.0,0,6,2154.5738903026045,2154.5738903026045
+2154.5738903026045,,,,{Pb2} ,waiting,Infinity,0,6,2154.5738903026045,Infinity
+2154.5738903026045,,,,,waiting,Infinity,0,6,2154.5738903026045,Infinity
+2159.6522637478893,,,,,waiting,Infinity,0,6,2154.5738903026045,Infinity
+2164.0259605749657,,,,,waiting,Infinity,0,6,2154.5738903026045,Infinity
+2170.2293640092635,,,,,waiting,Infinity,0,6,2154.5738903026045,Infinity
+2191.733474403838,,,,,waiting,Infinity,0,6,2154.5738903026045,Infinity
+2205.718891490431,,,,,waiting,Infinity,0,6,2154.5738903026045,Infinity
+2207.7276320300903,,,,,waiting,Infinity,0,6,2154.5738903026045,Infinity
+2207.7276320300903,,,,,waiting,Infinity,0,6,2154.5738903026045,Infinity
+2207.7276320300903,,,,,waiting,Infinity,0,6,2154.5738903026045,Infinity
+2223.6162008958845,,,,,waiting,Infinity,0,6,2154.5738903026045,Infinity
+2226.3563885109356,,,,,waiting,Infinity,0,6,2154.5738903026045,Infinity
+2229.2552730064394,,,,,waiting,Infinity,0,6,2154.5738903026045,Infinity
+2231.962222950087,,,,,waiting,Infinity,0,6,2154.5738903026045,Infinity
+2233.4264053193033,,,,,waiting,Infinity,0,6,2154.5738903026045,Infinity
+2235.4351458589626,,,,,waiting,Infinity,0,6,2154.5738903026045,Infinity
+2235.4351458589626,,,,,waiting,Infinity,0,6,2154.5738903026045,Infinity
+2235.4351458589626,,,,,waiting,Infinity,0,6,2154.5738903026045,Infinity
+2236.9797523215675,,,{ready} ,,active,0.0,0,6,2247.1644594118457,2247.1644594118457
+2247.1644594118457,,,,,sending,0.0,0,5,2247.1644594118457,2247.1644594118457
+2247.1644594118457,,,,{Pa2} ,waiting,Infinity,0,5,2247.1644594118457,Infinity
+2247.1644594118457,,,,,waiting,Infinity,0,5,2247.1644594118457,Infinity
+2250.8762314069686,,,,,waiting,Infinity,0,5,2247.1644594118457,Infinity
+2252.2449810735316,,,,,waiting,Infinity,0,5,2247.1644594118457,Infinity
+2255.5817217052727,,,,,waiting,Infinity,0,5,2247.1644594118457,Infinity
+2256.962786835312,,,,,waiting,Infinity,0,5,2247.1644594118457,Infinity
+2262.423035920169,,,,,waiting,Infinity,0,5,2247.1644594118457,Infinity
+2262.6055449598516,,,,,waiting,Infinity,0,5,2247.1644594118457,Infinity
+2270.761480268729,,,,,waiting,Infinity,0,5,2247.1644594118457,Infinity
+2272.891975610108,,,,,waiting,Infinity,0,5,2247.1644594118457,Infinity
+2272.891975610108,,,,,waiting,Infinity,0,5,2247.1644594118457,Infinity
+2272.891975610108,,,,,waiting,Infinity,0,5,2247.1644594118457,Infinity
+2272.891975610108,,,,,waiting,Infinity,0,5,2247.1644594118457,Infinity
+2272.891975610108,,,,,waiting,Infinity,0,5,2247.1644594118457,Infinity
+2272.8948461290925,,,,,waiting,Infinity,0,5,2247.1644594118457,Infinity
+2274.9188139375533,,,,,waiting,Infinity,0,5,2247.1644594118457,Infinity
+2274.9188139375533,,,,,waiting,Infinity,0,5,2247.1644594118457,Infinity
+2274.9188139375533,,,,,waiting,Infinity,0,5,2247.1644594118457,Infinity
+2278.1697098011523,,,,,waiting,Infinity,0,5,2247.1644594118457,Infinity
+2282.3956822889472,,,,,waiting,Infinity,0,5,2247.1644594118457,Infinity
+2283.4409281270387,,,,,waiting,Infinity,0,5,2247.1644594118457,Infinity
+2288.757525630054,,,,,waiting,Infinity,0,5,2247.1644594118457,Infinity
+2291.339606314048,,,,,waiting,Infinity,0,5,2247.1644594118457,Infinity
+2294.1249958418302,,,,,waiting,Infinity,0,5,2247.1644594118457,Infinity
+2297.5696329209964,,,,,waiting,Infinity,0,5,2247.1644594118457,Infinity
+2299.723740097012,,,,,waiting,Infinity,0,5,2247.1644594118457,Infinity
+2299.723740097012,,,,,waiting,Infinity,0,5,2247.1644594118457,Infinity
+2309.2989464738794,,,,,waiting,Infinity,0,5,2247.1644594118457,Infinity
+2311.453053649895,,,,,waiting,Infinity,0,5,2247.1644594118457,Infinity
+2311.453053649895,,,,,waiting,Infinity,0,5,2247.1644594118457,Infinity
+2311.453053649895,,,,,waiting,Infinity,0,5,2247.1644594118457,Infinity
+2320.3952197764797,,,,,waiting,Infinity,0,5,2247.1644594118457,Infinity
+2324.150852760736,,,,,waiting,Infinity,0,5,2247.1644594118457,Infinity
+2331.3690537863986,,,,,waiting,Infinity,0,5,2247.1644594118457,Infinity
+2331.8236626552075,,,,,waiting,Infinity,0,5,2247.1644594118457,Infinity
+2332.379753225034,,,,,waiting,Infinity,0,5,2247.1644594118457,Infinity
+2339.746614274013,,,,,waiting,Infinity,0,5,2247.1644594118457,Infinity
+2341.4960042285225,,,{ready} ,,active,0.0,0,5,2341.6144803399798,2341.6144803399798
+2341.6144803399798,,,,,sending,0.0,0,4,2341.6144803399798,2341.6144803399798
+2341.6144803399798,,,,{Pa4} ,waiting,Infinity,0,4,2341.6144803399798,Infinity
+2341.6144803399798,,{Pa8} {Pa7} {Pa5} ,,,waiting,Infinity,0,4,2341.8161178798537,Infinity
+2341.8161178798537,,,,,waiting,Infinity,0,4,2341.8161178798537,Infinity
+2341.8161178798537,,,,,waiting,Infinity,0,4,2341.8161178798537,Infinity
+2346.6950020016657,,,,,waiting,Infinity,0,4,2341.8161178798537,Infinity
+2348.098074248147,,,,,waiting,Infinity,0,4,2341.8161178798537,Infinity
+2352.083820057424,,,,,waiting,Infinity,0,4,2341.8161178798537,Infinity
+2356.9126041265736,,,,,waiting,Infinity,0,4,2341.8161178798537,Infinity
+2358.7970808705813,,,,,waiting,Infinity,0,4,2341.8161178798537,Infinity
+2362.873010715259,,,,,waiting,Infinity,0,4,2341.8161178798537,Infinity
+2362.873010715259,,,,,waiting,Infinity,0,4,2341.8161178798537,Infinity
+2362.873010715259,,,,,waiting,Infinity,0,4,2341.8161178798537,Infinity
+2362.873010715259,,,,,waiting,Infinity,0,4,2341.8161178798537,Infinity
+2369.001716422787,,,,,waiting,Infinity,0,4,2341.8161178798537,Infinity
+2369.001716422787,,,,,waiting,Infinity,0,4,2341.8161178798537,Infinity
+2369.001716422787,,,,,waiting,Infinity,0,4,2341.8161178798537,Infinity
+2372.756285834213,,,,,waiting,Infinity,0,4,2341.8161178798537,Infinity
+2373.5720173376935,{Pa1} {Pa3} {Pa0} ,,,,waiting,Infinity,0,4,2374.780253642674,Infinity
+2374.780253642674,,,,,waiting,Infinity,0,4,2374.780253642674,Infinity
+2379.2566258740867,,,,,waiting,Infinity,0,4,2374.780253642674,Infinity
+2385.478200623791,,,,,waiting,Infinity,0,4,2374.780253642674,Infinity
+2414.288641965988,,,,,waiting,Infinity,0,4,2374.780253642674,Infinity
+2416.0984131458727,,,,,waiting,Infinity,0,4,2374.780253642674,Infinity
+2424.5217977607394,,,,,waiting,Infinity,0,4,2374.780253642674,Infinity
+2429.697512874825,,,,,waiting,Infinity,0,4,2374.780253642674,Infinity
+2431.6603873963136,,,,,waiting,Infinity,0,4,2374.780253642674,Infinity
+2433.7530573538274,,,{ready} ,,active,0.0,0,4,2435.4117065123946,2435.4117065123946
+2435.4117065123946,,,,,sending,0.0,2,7,2435.4117065123946,2435.4117065123946
+2435.4117065123946,,,,{Pa0} ,waiting,Infinity,2,7,2435.4117065123946,Infinity
+2435.4117065123946,,,,,waiting,Infinity,2,7,2435.4117065123946,Infinity
+2438.535165851444,,,,,waiting,Infinity,2,7,2435.4117065123946,Infinity
+2439.9524223261246,,,,,waiting,Infinity,2,7,2435.4117065123946,Infinity
+2446.0040857562576,,,,,waiting,Infinity,2,7,2435.4117065123946,Infinity
+2448.7601882374524,,,,,waiting,Infinity,2,7,2435.4117065123946,Infinity
+2450.7303386856443,,,,,waiting,Infinity,2,7,2435.4117065123946,Infinity
+2450.7303386856443,,,,,waiting,Infinity,2,7,2435.4117065123946,Infinity
+2456.659259359387,,,,,waiting,Infinity,2,7,2435.4117065123946,Infinity
+2459.7432914222863,,,,,waiting,Infinity,2,7,2435.4117065123946,Infinity
+2459.7432914222863,,,,,waiting,Infinity,2,7,2435.4117065123946,Infinity
+2459.7432914222863,,,,,waiting,Infinity,2,7,2435.4117065123946,Infinity
+2466.779098401691,,,,,waiting,Infinity,2,7,2435.4117065123946,Infinity
+2475.2437067390483,,,,,waiting,Infinity,2,7,2435.4117065123946,Infinity
+2477.431575108587,,,{ready} ,,active,0.0,2,7,2488.4158979092563,2488.4158979092563
+2488.4158979092563,,,,,sending,0.0,1,7,2488.4158979092563,2488.4158979092563
+2488.4158979092563,,,,{Pa3} ,waiting,Infinity,1,7,2488.4158979092563,Infinity
+2488.4158979092563,,,,,waiting,Infinity,1,7,2488.4158979092563,Infinity
+2499.0082771531193,,,,,waiting,Infinity,1,7,2488.4158979092563,Infinity
+2506.5733440900003,,,,,waiting,Infinity,1,7,2488.4158979092563,Infinity
+2509.382926653413,,,,,waiting,Infinity,1,7,2488.4158979092563,Infinity
+2509.7344504915995,,,,,waiting,Infinity,1,7,2488.4158979092563,Infinity
+2519.8462764409824,,,,,waiting,Infinity,1,7,2488.4158979092563,Infinity
+2522.329547440057,,,,,waiting,Infinity,1,7,2488.4158979092563,Infinity
+2524.5293436030106,,,,,waiting,Infinity,1,7,2488.4158979092563,Infinity
+2530.179886652157,,,,,waiting,Infinity,1,7,2488.4158979092563,Infinity
+2537.441964320472,,,{ready} ,,active,0.0,1,7,2540.6230991024745,2540.6230991024745
+2540.6230991024745,,,,,sending,0.0,0,7,2540.6230991024745,2540.6230991024745
+2540.6230991024745,,,,{Pa1} ,waiting,Infinity,0,7,2540.6230991024745,Infinity
+2540.6230991024745,,,,,waiting,Infinity,0,7,2540.6230991024745,Infinity
+2551.2154783463375,,,,,waiting,Infinity,0,7,2540.6230991024745,Infinity
+2553.363575252072,,,,,waiting,Infinity,0,7,2540.6230991024745,Infinity
+2555.485042267864,,,,,waiting,Infinity,0,7,2540.6230991024745,Infinity
+2555.485042267864,,,,,waiting,Infinity,0,7,2540.6230991024745,Infinity
+2555.485042267864,,,,,waiting,Infinity,0,7,2540.6230991024745,Infinity
+2555.485042267864,,,,,waiting,Infinity,0,7,2540.6230991024745,Infinity
+2555.485042267864,,,,,waiting,Infinity,0,7,2540.6230991024745,Infinity
+2562.2144591611054,,,,,waiting,Infinity,0,7,2540.6230991024745,Infinity
+2568.4886202051716,,,,,waiting,Infinity,0,7,2540.6230991024745,Infinity
+2568.6647660896647,,,,,waiting,Infinity,0,7,2540.6230991024745,Infinity
+2572.844864025028,,,,,waiting,Infinity,0,7,2540.6230991024745,Infinity
+2576.4127177871837,,,,,waiting,Infinity,0,7,2540.6230991024745,Infinity
+2578.6517237325597,,,,,waiting,Infinity,0,7,2540.6230991024745,Infinity
+2579.46838469568,,,,,waiting,Infinity,0,7,2540.6230991024745,Infinity
+2581.0710890809446,,,,,waiting,Infinity,0,7,2540.6230991024745,Infinity
+2583.1925560967366,,,,,waiting,Infinity,0,7,2540.6230991024745,Infinity
+2583.1925560967366,,,,,waiting,Infinity,0,7,2540.6230991024745,Infinity
+2583.1925560967366,,,,,waiting,Infinity,0,7,2540.6230991024745,Infinity
+2583.754448060617,,,,,waiting,Infinity,0,7,2540.6230991024745,Infinity
+2589.289221162419,,,,,waiting,Infinity,0,7,2540.6230991024745,Infinity
+2590.3046996434364,,,{ready} ,,active,0.0,0,7,2594.262107976687,2594.262107976687
+2594.262107976687,,,,,sending,0.0,0,6,2594.262107976687,2594.262107976687
+2594.262107976687,,,,{Pa6} ,waiting,Infinity,0,6,2594.262107976687,Infinity
+2594.262107976687,,,,,waiting,Infinity,0,6,2594.262107976687,Infinity
+2598.6816707081243,,,,,waiting,Infinity,0,6,2594.262107976687,Infinity
+2599.2979815797376,,,,,waiting,Infinity,0,6,2594.262107976687,Infinity
+2600.4678031708245,,,,,waiting,Infinity,0,6,2594.262107976687,Infinity
+2604.120231616056,,,,,waiting,Infinity,0,6,2594.262107976687,Infinity
+2604.690892155433,,,,,waiting,Infinity,0,6,2594.262107976687,Infinity
+2609.929171468049,,,,,waiting,Infinity,0,6,2594.262107976687,Infinity
+2609.929171468049,,,,,waiting,Infinity,0,6,2594.262107976687,Infinity
+2609.929171468049,,,,,waiting,Infinity,0,6,2594.262107976687,Infinity
+2611.1053006006837,,,,,waiting,Infinity,0,6,2594.262107976687,Infinity
+2611.1053006006837,,,,,waiting,Infinity,0,6,2594.262107976687,Infinity
+2611.1053006006837,,,,,waiting,Infinity,0,6,2594.262107976687,Infinity
+2611.1053006006837,,,,,waiting,Infinity,0,6,2594.262107976687,Infinity
+2614.9989850706415,,,,,waiting,Infinity,0,6,2594.262107976687,Infinity
+2615.3693501105026,,,,,waiting,Infinity,0,6,2594.262107976687,Infinity
+2616.4208955448394,,,,,waiting,Infinity,0,6,2594.262107976687,Infinity
+2626.0763943365564,,,,,waiting,Infinity,0,6,2594.262107976687,Infinity
+2626.628873523882,,,,,waiting,Infinity,0,6,2594.262107976687,Infinity
+2632.0320001758228,,,,,waiting,Infinity,0,6,2594.262107976687,Infinity
+2636.799765982772,,,,,waiting,Infinity,0,6,2594.262107976687,Infinity
+2637.5092308087887,,,,,waiting,Infinity,0,6,2594.262107976687,Infinity
+2640.7123103724043,{Pb2} {Pb1} {Pb0} ,,,,waiting,Infinity,0,6,2642.904793290951,Infinity
+2642.904793290951,,,,,waiting,Infinity,0,6,2642.904793290951,Infinity
+2647.3092589024423,,,,,waiting,Infinity,0,6,2642.904793290951,Infinity
+2648.2162750348425,,,,,waiting,Infinity,0,6,2642.904793290951,Infinity
+2658.2963610405386,,,,,waiting,Infinity,0,6,2642.904793290951,Infinity
+2658.2963610405386,,,,,waiting,Infinity,0,6,2642.904793290951,Infinity
+2658.939646681058,,,,,waiting,Infinity,0,6,2642.904793290951,Infinity
+2658.939646681058,,,,,waiting,Infinity,0,6,2642.904793290951,Infinity
+2658.939646681058,,,,,waiting,Infinity,0,6,2642.904793290951,Infinity
+2673.9442582795637,,,,,waiting,Infinity,0,6,2642.904793290951,Infinity
+2680.1152783388607,,,,,waiting,Infinity,0,6,2642.904793290951,Infinity
+2684.9066728722973,,,{ready} ,,active,0.0,0,6,2695.116165605761,2695.116165605761
+2695.116165605761,,,,,sending,0.0,2,6,2695.116165605761,2695.116165605761
+2695.116165605761,,,,{Pb0} ,waiting,Infinity,2,6,2695.116165605761,Infinity
+2695.116165605761,,,,,waiting,Infinity,2,6,2695.116165605761,Infinity
+2707.774908626078,,,,,waiting,Infinity,2,6,2695.116165605761,Infinity
+2711.1060046688012,,,,,waiting,Infinity,2,6,2695.116165605761,Infinity
+2718.3303770081657,,,,,waiting,Infinity,2,6,2695.116165605761,Infinity
+2728.918192837067,,,,,waiting,Infinity,2,6,2695.116165605761,Infinity
+2739.7073834949024,,,,,waiting,Infinity,2,6,2695.116165605761,Infinity
+2741.576245340511,,,{ready} ,,active,0.0,2,6,2750.4063901173367,2750.4063901173367
+2750.4063901173367,,,,,sending,0.0,1,6,2750.4063901173367,2750.4063901173367
+2750.4063901173367,,,,{Pb1} ,waiting,Infinity,1,6,2750.4063901173367,Infinity
+2750.4063901173367,,,,,waiting,Infinity,1,6,2750.4063901173367,Infinity
+2757.1435484084923,,,,,waiting,Infinity,1,6,2750.4063901173367,Infinity
+2759.171500945073,,,,,waiting,Infinity,1,6,2750.4063901173367,Infinity
+2759.171500945073,,,,,waiting,Infinity,1,6,2750.4063901173367,Infinity
+2763.0651331376534,,,,,waiting,Infinity,1,6,2750.4063901173367,Infinity
+2773.320042588953,,,,,waiting,Infinity,1,6,2750.4063901173367,Infinity
+2784.0979589484728,,,,,waiting,Infinity,1,6,2750.4063901173367,Infinity
+2794.322981334481,,,{ready} ,,active,0.0,1,6,2805.306084519315,2805.306084519315
+2805.306084519315,,,,,sending,0.0,0,6,2805.306084519315,2805.306084519315
+2805.306084519315,,,,{Pb2} ,waiting,Infinity,0,6,2805.306084519315,Infinity
+2805.306084519315,,,,,waiting,Infinity,0,6,2805.306084519315,Infinity
+2817.9648275396316,,,,,waiting,Infinity,0,6,2805.306084519315,Infinity
+2828.801142487388,,,,,waiting,Infinity,0,6,2805.306084519315,Infinity
+2838.964246014776,,,,,waiting,Infinity,0,6,2805.306084519315,Infinity
+2848.6538582275807,,,,,waiting,Infinity,0,6,2805.306084519315,Infinity
+2849.6017434446353,,,{ready} ,,active,0.0,0,6,2859.610503861954,2859.610503861954
+2859.610503861954,,,,,sending,0.0,0,5,2859.610503861954,2859.610503861954
+2859.610503861954,,,,{Pb3} ,waiting,Infinity,0,5,2859.610503861954,Infinity
+2859.610503861954,,,,,waiting,Infinity,0,5,2859.610503861954,Infinity
+2864.538229927253,,,,,waiting,Infinity,0,5,2859.610503861954,Infinity
+2869.8184818409964,,,,,waiting,Infinity,0,5,2859.610503861954,Infinity
+2876.361372056453,,,,,waiting,Infinity,0,5,2859.610503861954,Infinity
+2880.6988391259033,,,,,waiting,Infinity,0,5,2859.610503861954,Infinity
+2891.229907377115,,,,,waiting,Infinity,0,5,2859.610503861954,Infinity
+2893.355987665272,,,,,waiting,Infinity,0,5,2859.610503861954,Infinity
+2893.355987665272,,,,,waiting,Infinity,0,5,2859.610503861954,Infinity
+2893.355987665272,,,,,waiting,Infinity,0,5,2859.610503861954,Infinity
+2893.355987665272,,,,,waiting,Infinity,0,5,2859.610503861954,Infinity
+2893.355987665272,,,,,waiting,Infinity,0,5,2859.610503861954,Infinity
+2903.5092338980885,,,,,waiting,Infinity,0,5,2859.610503861954,Infinity
+2903.8654805849424,,,,,waiting,Infinity,0,5,2859.610503861954,Infinity
+2906.568869591533,,,,,waiting,Infinity,0,5,2859.610503861954,Infinity
+2908.7613525100796,,,,,waiting,Infinity,0,5,2859.610503861954,Infinity
+2908.7613525100796,,,,,waiting,Infinity,0,5,2859.610503861954,Infinity
+2908.7613525100796,,,,,waiting,Infinity,0,5,2859.610503861954,Infinity
+2913.4403450331756,,,,,waiting,Infinity,0,5,2859.610503861954,Infinity
+2914.219808673237,,,,,waiting,Infinity,0,5,2859.610503861954,Infinity
+2914.8525827230387,,,,,waiting,Infinity,0,5,2859.610503861954,Infinity
+2918.9374212059874,,,,,waiting,Infinity,0,5,2859.610503861954,Infinity
+2921.0635014941445,,,,,waiting,Infinity,0,5,2859.610503861954,Infinity
+2921.0635014941445,,,,,waiting,Infinity,0,5,2859.610503861954,Infinity
+2921.0635014941445,,,,,waiting,Infinity,0,5,2859.610503861954,Infinity
+2922.87206814015,,,,,waiting,Infinity,0,5,2859.610503861954,Infinity
+2924.8037744794833,,,,,waiting,Infinity,0,5,2859.610503861954,Infinity
+2925.005828955855,,,,,waiting,Infinity,0,5,2859.610503861954,Infinity
+2925.0437895486903,,,,,waiting,Infinity,0,5,2859.610503861954,Infinity
+2929.936984167882,,,,,waiting,Infinity,0,5,2859.610503861954,Infinity
+2935.1674607771934,,,,,waiting,Infinity,0,5,2859.610503861954,Infinity
+2935.1674607771934,,,,,waiting,Infinity,0,5,2859.610503861954,Infinity
+2935.1674607771934,,,,,waiting,Infinity,0,5,2859.610503861954,Infinity
+2935.7164037310035,,,,,waiting,Infinity,0,5,2859.610503861954,Infinity
+2935.7164037310035,,,,,waiting,Infinity,0,5,2859.610503861954,Infinity
+2935.7164037310035,,,,,waiting,Infinity,0,5,2859.610503861954,Infinity
+2935.7164037310035,,,,,waiting,Infinity,0,5,2859.610503861954,Infinity
+2939.5875823692,,,,,waiting,Infinity,0,5,2859.610503861954,Infinity
+2941.147858862048,,,,,waiting,Infinity,0,5,2859.610503861954,Infinity
+2945.7844121639396,,,,,waiting,Infinity,0,5,2859.610503861954,Infinity
+2946.540384606457,,,,,waiting,Infinity,0,5,2859.610503861954,Infinity
+2950.3109540154155,,,,,waiting,Infinity,0,5,2859.610503861954,Infinity
+2956.2662745192,,,,,waiting,Infinity,0,5,2859.610503861954,Infinity
+2956.66405583496,,,,,waiting,Infinity,0,5,2859.610503861954,Infinity
+2957.2194577939044,,,{ready} ,,active,0.0,0,5,2960.820446935086,2960.820446935086
+2960.820446935086,,,,,sending,0.0,0,4,2960.820446935086,2960.820446935086
+2960.820446935086,,,,{Pb4} ,waiting,Infinity,0,4,2960.820446935086,Infinity
+2960.820446935086,,,,,waiting,Infinity,0,4,2960.820446935086,Infinity
+2966.366024800526,,,,,waiting,Infinity,0,4,2960.820446935086,Infinity
+2966.804480879485,,,,,waiting,Infinity,0,4,2960.820446935086,Infinity
+2967.281007221706,,,,,waiting,Infinity,0,4,2960.820446935086,Infinity
+2968.8062329629483,,,,,waiting,Infinity,0,4,2960.820446935086,Infinity
+2968.8062329629483,,,,,waiting,Infinity,0,4,2960.820446935086,Infinity
+2968.8062329629483,,,,,waiting,Infinity,0,4,2960.820446935086,Infinity
+2971.028424914128,,,,,waiting,Infinity,0,4,2960.820446935086,Infinity
+2972.226995557893,,{Pa11} {Pa9} {Pa10} ,,,waiting,Infinity,0,4,2974.3316225890508,Infinity
+2974.3316225890508,,,,,waiting,Infinity,0,4,2974.3316225890508,Infinity
+2974.3316225890508,,,,,waiting,Infinity,0,4,2974.3316225890508,Infinity
+2976.9831706903874,,,,,waiting,Infinity,0,4,2974.3316225890508,Infinity
+2976.9831706903874,,,,,waiting,Infinity,0,4,2974.3316225890508,Infinity
+2977.7628695769668,,,,,waiting,Infinity,0,4,2974.3316225890508,Infinity
+2977.7628695769668,,,,,waiting,Infinity,0,4,2974.3316225890508,Infinity
+2981.1816711469446,,,,,waiting,Infinity,0,4,2974.3316225890508,Infinity
+2984.2473185109543,,,,,waiting,Infinity,0,4,2974.3316225890508,Infinity
+2990.25297625538,,,,,waiting,Infinity,0,4,2974.3316225890508,Infinity
+3015.766769392933,,,,,waiting,Infinity,0,4,2974.3316225890508,Infinity
+3030.940720024982,,{Pb8} {Pb7} {Pb6} ,,,waiting,Infinity,0,4,3033.0948272009978,Infinity
+3033.0948272009978,,,,,waiting,Infinity,0,4,3033.0948272009978,Infinity
+3033.0948272009978,,,,,waiting,Infinity,0,4,3033.0948272009978,Infinity
+3040.0898324102604,,,,,waiting,Infinity,0,4,3033.0948272009978,Infinity
+3050.913813285714,,,{ready} ,,active,0.0,0,4,3061.037484514217,3061.037484514217
+3061.037484514217,,,,,sending,0.0,0,9,3061.037484514217,3061.037484514217
+3061.037484514217,,,,{Pb5} ,waiting,Infinity,0,9,3061.037484514217,Infinity
+3061.037484514217,,,,,waiting,Infinity,0,9,3061.037484514217,Infinity
+3071.2454624932593,,,,,waiting,Infinity,0,9,3061.037484514217,Infinity
+3081.72732484852,,,,,waiting,Infinity,0,9,3061.037484514217,Infinity
+3137.2759513958113,,,,,waiting,Infinity,0,9,3061.037484514217,Infinity
+3146.9593597287894,,,,,waiting,Infinity,0,9,3061.037484514217,Infinity
+3147.893097285673,,,{ready} ,,active,0.0,0,9,3157.921217658624,3157.921217658624
+3157.921217658624,,,,,sending,0.0,0,8,3157.921217658624,3157.921217658624
+3157.921217658624,,,,{Pa5} ,waiting,Infinity,0,8,3157.921217658624,Infinity
+3157.921217658624,,,,,waiting,Infinity,0,8,3157.921217658624,Infinity
+3162.9577306687306,,,,,waiting,Infinity,0,8,3157.921217658624,Infinity
+3173.031778596004,,,,,waiting,Infinity,0,8,3157.921217658624,Infinity
+3174.03719438798,,,,,waiting,Infinity,0,8,3157.921217658624,Infinity
+3174.666873557662,,,,,waiting,Infinity,0,8,3157.921217658624,Infinity
+3188.22588564468,,,,,waiting,Infinity,0,8,3157.921217658624,Infinity
+3190.298946792237,,,,,waiting,Infinity,0,8,3157.921217658624,Infinity
+3190.298946792237,,,,,waiting,Infinity,0,8,3157.921217658624,Infinity
+3190.298946792237,,,,,waiting,Infinity,0,8,3157.921217658624,Infinity
+3202.7616530399614,,,,,waiting,Infinity,0,8,3157.921217658624,Infinity
+3204.463262497628,,,,,waiting,Infinity,0,8,3157.921217658624,Infinity
+3206.2445540881213,,,,,waiting,Infinity,0,8,3157.921217658624,Infinity
+3210.561284418487,,,,,waiting,Infinity,0,8,3157.921217658624,Infinity
+3215.9333994735525,,,,,waiting,Infinity,0,8,3157.921217658624,Infinity
+3218.0064606211095,,,,,waiting,Infinity,0,8,3157.921217658624,Infinity
+3218.0064606211095,,,,,waiting,Infinity,0,8,3157.921217658624,Infinity
+3218.0064606211095,,,,,waiting,Infinity,0,8,3157.921217658624,Infinity
+3220.185854949991,,,,,waiting,Infinity,0,8,3157.921217658624,Infinity
+3222.29476591177,,,,,waiting,Infinity,0,8,3157.921217658624,Infinity
+3226.716566947963,,,,,waiting,Infinity,0,8,3157.921217658624,Infinity
+3231.771423407055,,,,,waiting,Infinity,0,8,3157.921217658624,Infinity
+3233.9962996841496,,,,,waiting,Infinity,0,8,3157.921217658624,Infinity
+3238.973306194888,,,,,waiting,Infinity,0,8,3157.921217658624,Infinity
+3242.0514250228375,,,,,waiting,Infinity,0,8,3157.921217658624,Infinity
+3246.694065779296,{Pa6} {Pa4} {Pa2} ,,,,waiting,Infinity,0,8,3248.6958178627597,Infinity
+3248.6958178627597,,,,,waiting,Infinity,0,8,3248.6958178627597,Infinity
+3248.6958178627597,,,,,waiting,Infinity,0,8,3248.6958178627597,Infinity
+3248.6958178627597,,,{ready} ,,active,0.0,0,8,3252.655408710521,3252.655408710521
+3252.655408710521,,,,,sending,0.0,2,8,3252.655408710521,3252.655408710521
+3252.655408710521,,,,{Pa2} ,waiting,Infinity,2,8,3252.655408710521,Infinity
+3252.655408710521,,,,,waiting,Infinity,2,8,3252.655408710521,Infinity
+3254.734796068993,,,,,waiting,Infinity,2,8,3252.655408710521,Infinity
+3256.8330863101055,,,,,waiting,Infinity,2,8,3252.655408710521,Infinity
+3256.8330863101055,,,,,waiting,Infinity,2,8,3252.655408710521,Infinity
+3256.8330863101055,,,,,waiting,Infinity,2,8,3252.655408710521,Infinity
+3256.8330863101055,,,,,waiting,Infinity,2,8,3252.655408710521,Infinity
+3256.8330863101055,,,,,waiting,Infinity,2,8,3252.655408710521,Infinity
+3263.0092319932915,,,,,waiting,Infinity,2,8,3252.655408710521,Infinity
+3264.4665403558593,,,,,waiting,Infinity,2,8,3252.655408710521,Infinity
+3267.42452541606,,,,,waiting,Infinity,2,8,3252.655408710521,Infinity
+3267.450232199967,,,,,waiting,Infinity,2,8,3252.655408710521,Infinity
+3269.1843724949485,,,,,waiting,Infinity,2,8,3252.655408710521,Infinity
+3270.1425611551913,,,,,waiting,Infinity,2,8,3252.655408710521,Infinity
+3271.3026603161393,,,,,waiting,Infinity,2,8,3252.655408710521,Infinity
+3271.3026603161393,,,,,waiting,Infinity,2,8,3252.655408710521,Infinity
+3271.3026603161393,,,,,waiting,Infinity,2,8,3252.655408710521,Infinity
+3273.607864481566,,,,,waiting,Infinity,2,8,3252.655408710521,Infinity
+3277.478352572918,,,,,waiting,Infinity,2,8,3252.655408710521,Infinity
+3277.497551436274,,,,,waiting,Infinity,2,8,3252.655408710521,Infinity
+3280.033843423841,,,,,waiting,Infinity,2,8,3252.655408710521,Infinity
+3282.061795960422,,,,,waiting,Infinity,2,8,3252.655408710521,Infinity
+3282.061795960422,,,,,waiting,Infinity,2,8,3252.655408710521,Infinity
+3283.8999578929224,,,,,waiting,Infinity,2,8,3252.655408710521,Infinity
+3287.168310708201,,,,,waiting,Infinity,2,8,3252.655408710521,Infinity
+3292.510627691506,,,,,waiting,Infinity,2,8,3252.655408710521,Infinity
+3294.776400546247,,,{ready} ,,active,0.0,2,8,3305.520650166383,3305.520650166383
+3305.520650166383,,,,,sending,0.0,1,8,3305.520650166383,3305.520650166383
+3305.520650166383,,,,{Pa4} ,waiting,Infinity,1,8,3305.520650166383,Infinity
+3305.520650166383,,,,,waiting,Infinity,1,8,3305.520650166383,Infinity
+3315.8744734491534,,,,,waiting,Infinity,1,8,3305.520650166383,Infinity
+3317.7830513454765,,,,,waiting,Infinity,1,8,3305.520650166383,Infinity
+3326.2502816578963,,,,,waiting,Infinity,1,8,3305.520650166383,Infinity
+3332.9048150362773,,,,,waiting,Infinity,1,8,3305.520650166383,Infinity
+3333.718097061424,,,,,waiting,Infinity,1,8,3305.520650166383,Infinity
+3335.7312676556685,,{Pb10} {Pb9} {Pb11} ,,,waiting,Infinity,1,8,3335.7550384794795,Infinity
+3335.7550384794795,,,,,waiting,Infinity,1,8,3335.7550384794795,Infinity
+3335.7550384794795,,,,,waiting,Infinity,1,8,3335.7550384794795,Infinity
+3336.521574983071,,,,,waiting,Infinity,1,8,3335.7550384794795,Infinity
+3343.5847504564686,,,,,waiting,Infinity,1,8,3335.7550384794795,Infinity
+3345.8042936758825,,,,,waiting,Infinity,1,8,3335.7550384794795,Infinity
+3347.251398912006,,,,,waiting,Infinity,1,8,3335.7550384794795,Infinity
+3353.864752072251,,,,,waiting,Infinity,1,8,3335.7550384794795,Infinity
+3353.864752072251,,,,,waiting,Infinity,1,8,3335.7550384794795,Infinity
+3353.864752072251,,,,,waiting,Infinity,1,8,3335.7550384794795,Infinity
+3355.878341603156,,,,,waiting,Infinity,1,8,3335.7550384794795,Infinity
+3355.878341603156,,,,,waiting,Infinity,1,8,3335.7550384794795,Infinity
+3355.878341603156,,,,,waiting,Infinity,1,8,3335.7550384794795,Infinity
+3355.878341603156,,,{ready} ,,active,0.0,1,8,3358.1381433343777,3358.1381433343777
+3358.1381433343777,,,,,sending,0.0,0,11,3358.1381433343777,3358.1381433343777
+3358.1381433343777,,,,{Pa6} ,waiting,Infinity,0,11,3358.1381433343777,Infinity
+3358.1381433343777,,,,,waiting,Infinity,0,11,3358.1381433343777,Infinity
+3364.4687357599346,,,,,waiting,Infinity,0,11,3358.1381433343777,Infinity
+3366.5582770233473,,,,,waiting,Infinity,0,11,3358.1381433343777,Infinity
+3368.491966617148,,,,,waiting,Infinity,0,11,3358.1381433343777,Infinity
+3371.521517871275,,,,,waiting,Infinity,0,11,3358.1381433343777,Infinity
+3378.9496668002216,,,,,waiting,Infinity,0,11,3358.1381433343777,Infinity
+3389.8121165549833,,,,,waiting,Infinity,0,11,3358.1381433343777,Infinity
+3400.7140405107257,,,,,waiting,Infinity,0,11,3358.1381433343777,Infinity
+3402.4457966169007,,,{ready} ,,active,0.0,0,11,3410.7765289706385,3410.7765289706385
+3410.7765289706385,,,,,sending,0.0,0,10,3410.7765289706385,3410.7765289706385
+3410.7765289706385,,,,{Pa7} ,waiting,Infinity,0,10,3410.7765289706385,Infinity
+3410.7765289706385,,,,,waiting,Infinity,0,10,3410.7765289706385,Infinity
+3418.5217802193342,,,,,waiting,Infinity,0,10,3410.7765289706385,Infinity
+3420.714263137881,,,,,waiting,Infinity,0,10,3410.7765289706385,Infinity
+3420.714263137881,,,,,waiting,Infinity,0,10,3410.7765289706385,Infinity
+3420.714263137881,,,,,waiting,Infinity,0,10,3410.7765289706385,Infinity
+3421.2042290520567,,,,,waiting,Infinity,0,10,3410.7765289706385,Infinity
+3423.098285910152,,,,,waiting,Infinity,0,10,3410.7765289706385,Infinity
+3424.141760198513,,,,,waiting,Infinity,0,10,3410.7765289706385,Infinity
+3432.2034124828474,,,,,waiting,Infinity,0,10,3410.7765289706385,Infinity
+3433.7022695978353,,,,,waiting,Infinity,0,10,3410.7765289706385,Infinity
+3434.4955834812836,,,,,waiting,Infinity,0,10,3410.7765289706385,Infinity
+3436.276705150656,,,,,waiting,Infinity,0,10,3410.7765289706385,Infinity
+3440.976600764131,,,,,waiting,Infinity,0,10,3410.7765289706385,Infinity
+3444.5519104048494,,,,,waiting,Infinity,0,10,3410.7765289706385,Infinity
+3444.5519104048494,,,,,waiting,Infinity,0,10,3410.7765289706385,Infinity
+3445.0942159695583,,,,,waiting,Infinity,0,10,3410.7765289706385,Infinity
+3445.0942159695583,,,,,waiting,Infinity,0,10,3410.7765289706385,Infinity
+3445.0942159695583,,,,,waiting,Infinity,0,10,3410.7765289706385,Infinity
+3460.4084550697535,,,,,waiting,Infinity,0,10,3410.7765289706385,Infinity
+3479.402124085174,,,,,waiting,Infinity,0,10,3410.7765289706385,Infinity
+3481.428168470776,,,,,waiting,Infinity,0,10,3410.7765289706385,Infinity
+3481.428168470776,,,,,waiting,Infinity,0,10,3410.7765289706385,Infinity
+3481.428168470776,,,,,waiting,Infinity,0,10,3410.7765289706385,Infinity
+3487.54387239538,,,,,waiting,Infinity,0,10,3410.7765289706385,Infinity
+3490.9264015324957,,,,,waiting,Infinity,0,10,3410.7765289706385,Infinity
+3497.47059044018,,,,,waiting,Infinity,0,10,3410.7765289706385,Infinity
+3498.1301930273726,,,,,waiting,Infinity,0,10,3410.7765289706385,Infinity
+3506.7498303078914,,,{ready} ,,active,0.0,0,10,3508.6974860982764,3508.6974860982764
+3508.6974860982764,,,,,sending,0.0,0,9,3508.6974860982764,3508.6974860982764
+3508.6974860982764,,,,{Pa8} ,waiting,Infinity,0,9,3508.6974860982764,Infinity
+3508.6974860982764,,,,,waiting,Infinity,0,9,3508.6974860982764,Infinity
+3508.860923984309,,,,,waiting,Infinity,0,9,3508.6974860982764,Infinity
+3508.860923984309,,,,,waiting,Infinity,0,9,3508.6974860982764,Infinity
+3508.860923984309,,,,,waiting,Infinity,0,9,3508.6974860982764,Infinity
+3519.1251861796945,,,,,waiting,Infinity,0,9,3508.6974860982764,Infinity
+3529.3615164954986,,,,,waiting,Infinity,0,9,3508.6974860982764,Infinity
+3529.886273754601,,,,,waiting,Infinity,0,9,3508.6974860982764,Infinity
+3530.032467369813,,,,,waiting,Infinity,0,9,3508.6974860982764,Infinity
+3536.6275458493274,,,,,waiting,Infinity,0,9,3508.6974860982764,Infinity
+3544.8938115185897,,,,,waiting,Infinity,0,9,3508.6974860982764,Infinity
+3546.9984385497473,,,,,waiting,Infinity,0,9,3508.6974860982764,Infinity
+3546.9984385497473,,,,,waiting,Infinity,0,9,3508.6974860982764,Infinity
+3546.9984385497473,,,,,waiting,Infinity,0,9,3508.6974860982764,Infinity
+3546.9984385497473,,,,,waiting,Infinity,0,9,3508.6974860982764,Infinity
+3546.9984385497473,,,,,waiting,Infinity,0,9,3508.6974860982764,Infinity
+3550.313665676647,,,,,waiting,Infinity,0,9,3508.6974860982764,Infinity
+3557.2905319611036,,,,,waiting,Infinity,0,9,3508.6974860982764,Infinity
+3557.352261832518,,,,,waiting,Infinity,0,9,3508.6974860982764,Infinity
+3578.3204767647926,,,,,waiting,Infinity,0,9,3508.6974860982764,Infinity
+3580.329217304452,,,,,waiting,Infinity,0,9,3508.6974860982764,Infinity
+3580.329217304452,,,,,waiting,Infinity,0,9,3508.6974860982764,Infinity
+3580.329217304452,,,,,waiting,Infinity,0,9,3508.6974860982764,Infinity
+3586.3881383419757,,,,,waiting,Infinity,0,9,3508.6974860982764,Infinity
+3592.7814712236323,{Pb5} {Pb4} {Pb3} ,,,,waiting,Infinity,0,9,3594.899759044823,Infinity
+3594.899759044823,,,,,waiting,Infinity,0,9,3594.899759044823,Infinity
+3595.3452439209254,,,,,waiting,Infinity,0,9,3594.899759044823,Infinity
+3596.636627109063,,,{ready} ,,active,0.0,0,9,3607.3434854438137,3607.3434854438137
+3607.3434854438137,,,,,sending,0.0,2,9,3607.3434854438137,3607.3434854438137
+3607.3434854438137,,,,{Pb3} ,waiting,Infinity,2,9,3607.3434854438137,Infinity
+3607.3434854438137,,,,,waiting,Infinity,2,9,3607.3434854438137,Infinity
+3615.6447405180284,,,,,waiting,Infinity,2,9,3607.3434854438137,Infinity
+3617.110966554388,,,,,waiting,Infinity,2,9,3607.3434854438137,Infinity
+3620.072287538567,,,,,waiting,Infinity,2,9,3607.3434854438137,Infinity
+3623.333324506854,,,,,waiting,Infinity,2,9,3607.3434854438137,Infinity
+3625.8283738910404,,,,,waiting,Infinity,2,9,3607.3434854438137,Infinity
+3625.9368339293846,,,,,waiting,Infinity,2,9,3607.3434854438137,Infinity
+3627.8552161745242,,,,,waiting,Infinity,2,9,3607.3434854438137,Infinity
+3630.3877103250243,,,,,waiting,Infinity,2,9,3607.3434854438137,Infinity
+3636.813276582709,,,,,waiting,Infinity,2,9,3607.3434854438137,Infinity
+3636.813276582709,,,,,waiting,Infinity,2,9,3607.3434854438137,Infinity
+3638.2784489033907,,,,,waiting,Infinity,2,9,3607.3434854438137,Infinity
+3638.2784489033907,,,,,waiting,Infinity,2,9,3607.3434854438137,Infinity
+3638.2784489033907,,,,,waiting,Infinity,2,9,3607.3434854438137,Infinity
+3640.4121824548597,,,,,waiting,Infinity,2,9,3607.3434854438137,Infinity
+3641.095456160996,,{Pb14} {Pb13} {Pb12} ,,,waiting,Infinity,2,9,3643.2035355739526,Infinity
+3643.2035355739526,,,,,waiting,Infinity,2,9,3643.2035355739526,Infinity
+3650.863190957475,,,,,waiting,Infinity,2,9,3643.2035355739526,Infinity
+3653.8035651785635,,,,,waiting,Infinity,2,9,3643.2035355739526,Infinity
+3654.1601726467425,,,{ready} ,,active,0.0,2,9,3661.2323252729766,3661.2323252729766
+3661.2323252729766,,,,,sending,0.0,1,12,3661.2323252729766,3661.2323252729766
+3661.2323252729766,,,,{Pb4} ,waiting,Infinity,1,12,3661.2323252729766,Infinity
+3661.2323252729766,,,,,waiting,Infinity,1,12,3661.2323252729766,Infinity
+3669.370868246545,,,,,waiting,Infinity,1,12,3661.2323252729766,Infinity
+3671.3988207831258,,,,,waiting,Infinity,1,12,3661.2323252729766,Infinity
+3671.3988207831258,,,,,waiting,Infinity,1,12,3661.2323252729766,Infinity
+3671.3988207831258,,,,,waiting,Infinity,1,12,3661.2323252729766,Infinity
+3673.9611273677297,,,,,waiting,Infinity,1,12,3661.2323252729766,Infinity
+3684.1383700795427,,,,,waiting,Infinity,1,12,3661.2323252729766,Infinity
+3686.5277446202476,,,,,waiting,Infinity,1,12,3661.2323252729766,Infinity
+3692.926461759475,,,,,waiting,Infinity,1,12,3661.2323252729766,Infinity
+3694.814493234068,,,,,waiting,Infinity,1,12,3661.2323252729766,Infinity
+3702.576254553899,,,,,waiting,Infinity,1,12,3661.2323252729766,Infinity
+3704.6171816643405,,,,,waiting,Infinity,1,12,3661.2323252729766,Infinity
+3704.6171816643405,,,,,waiting,Infinity,1,12,3661.2323252729766,Infinity
+3705.530065719059,,,,,waiting,Infinity,1,12,3661.2323252729766,Infinity
+3707.310244347062,,,{ready} ,,active,0.0,1,12,3716.2734353418246,3716.2734353418246
+3716.2734353418246,,,,,sending,0.0,0,12,3716.2734353418246,3716.2734353418246
+3716.2734353418246,,,,{Pb5} ,waiting,Infinity,0,12,3716.2734353418246,Infinity
+3716.2734353418246,,,,,waiting,Infinity,0,12,3716.2734353418246,Infinity
+3729.0022374365776,,,,,waiting,Infinity,0,12,3716.2734353418246,Infinity
+3739.592130966048,,,,,waiting,Infinity,0,12,3716.2734353418246,Infinity
+3750.2361432534317,,,,,waiting,Infinity,0,12,3716.2734353418246,Infinity
+3750.4356632815798,,,,,waiting,Infinity,0,12,3716.2734353418246,Infinity
+3752.461707667182,,,,,waiting,Infinity,0,12,3716.2734353418246,Infinity
+3752.461707667182,,,,,waiting,Infinity,0,12,3716.2734353418246,Infinity
+3752.461707667182,,,,,waiting,Infinity,0,12,3716.2734353418246,Infinity
+3752.461707667182,,,,,waiting,Infinity,0,12,3716.2734353418246,Infinity
+3752.461707667182,,,,,waiting,Infinity,0,12,3716.2734353418246,Infinity
+3760.3466331068494,,,,,waiting,Infinity,0,12,3716.2734353418246,Infinity
+3762.7330009923567,,,,,waiting,Infinity,0,12,3716.2734353418246,Infinity
+3762.8849403960485,,,{ready} ,,active,0.0,0,12,3771.121237216308,3771.121237216308
+3771.121237216308,,,,,sending,0.0,0,11,3771.121237216308,3771.121237216308
+3771.121237216308,,,,{Pa10} ,waiting,Infinity,0,11,3771.121237216308,Infinity
+3771.121237216308,,,,,waiting,Infinity,0,11,3771.121237216308,Infinity
+3772.9623001783716,,,,,waiting,Infinity,0,11,3771.121237216308,Infinity
+3773.2607486047914,,,,,waiting,Infinity,0,11,3771.121237216308,Infinity
+3773.462824921292,,,,,waiting,Infinity,0,11,3771.121237216308,Infinity
+3783.532041929966,,,,,waiting,Infinity,0,11,3771.121237216308,Infinity
+3784.1779556200554,,,,,waiting,Infinity,0,11,3771.121237216308,Infinity
+3784.3495693436635,,,,,waiting,Infinity,0,11,3771.121237216308,Infinity
+3794.2618658589013,,,,,waiting,Infinity,0,11,3771.121237216308,Infinity
+3794.3932720419602,,,,,waiting,Infinity,0,11,3771.121237216308,Infinity
+3794.8083570608405,,,,,waiting,Infinity,0,11,3771.121237216308,Infinity
+3802.8171723105206,,,,,waiting,Infinity,0,11,3771.121237216308,Infinity
+3804.8509722250337,,,,,waiting,Infinity,0,11,3771.121237216308,Infinity
+3804.8509722250337,,,,,waiting,Infinity,0,11,3771.121237216308,Infinity
+3805.148610281273,,,,,waiting,Infinity,0,11,3771.121237216308,Infinity
+3805.148610281273,,,,,waiting,Infinity,0,11,3771.121237216308,Infinity
+3805.148610281273,,,,,waiting,Infinity,0,11,3771.121237216308,Infinity
+3826.3565776566397,,,,,waiting,Infinity,0,11,3771.121237216308,Infinity
+3846.1359372039174,,,,,waiting,Infinity,0,11,3771.121237216308,Infinity
+3848.323543304164,,,,,waiting,Infinity,0,11,3771.121237216308,Infinity
+3848.323543304164,,,,,waiting,Infinity,0,11,3771.121237216308,Infinity
+3848.323543304164,,,,,waiting,Infinity,0,11,3771.121237216308,Infinity
+3848.323543304164,,,,,waiting,Infinity,0,11,3771.121237216308,Infinity
+3848.323543304164,,,,,waiting,Infinity,0,11,3771.121237216308,Infinity
+3854.9172724841255,,,,,waiting,Infinity,0,11,3771.121237216308,Infinity
+3858.367246002461,,,,,waiting,Infinity,0,11,3771.121237216308,Infinity
+3859.1859930589258,,,,,waiting,Infinity,0,11,3771.121237216308,Infinity
+3865.113961885036,,,,,waiting,Infinity,0,11,3771.121237216308,Infinity
+3868.8249461855344,,,,,waiting,Infinity,0,11,3771.121237216308,Infinity
+3870.087917014668,,,{ready} ,,active,0.0,0,11,3875.868608130297,3875.868608130297
+3875.868608130297,,,,,sending,0.0,0,10,3875.868608130297,3875.868608130297
+3875.868608130297,,,,{Pa9} ,waiting,Infinity,0,10,3875.868608130297,Infinity
+3875.868608130297,,,,,waiting,Infinity,0,10,3875.868608130297,Infinity
+3879.687395940296,,,,,waiting,Infinity,0,10,3875.868608130297,Infinity
+3880.150405474581,,,,,waiting,Infinity,0,10,3875.868608130297,Infinity
+3888.9253265340444,,,,,waiting,Infinity,0,10,3875.868608130297,Infinity
+3890.5893198960384,,,,,waiting,Infinity,0,10,3875.868608130297,Infinity
+3890.5893198960384,,,,,waiting,Infinity,0,10,3875.868608130297,Infinity
+3890.9142259627556,,,,,waiting,Infinity,0,10,3875.868608130297,Infinity
+3890.9142259627556,,,,,waiting,Infinity,0,10,3875.868608130297,Infinity
+3898.967505217996,,,,,waiting,Infinity,0,10,3875.868608130297,Infinity
+3956.0499310324794,,,,,waiting,Infinity,0,10,3875.868608130297,Infinity
+3966.836540278261,,,,,waiting,Infinity,0,10,3875.868608130297,Infinity
+3973.405639244635,,,{ready} ,,active,0.0,0,10,3977.5492924460273,3977.5492924460273
+3977.5492924460273,,,,,sending,0.0,0,9,3977.5492924460273,3977.5492924460273
+3977.5492924460273,,,,{Pa11} ,waiting,Infinity,0,9,3977.5492924460273,Infinity
+3977.5492924460273,,,,,waiting,Infinity,0,9,3977.5492924460273,Infinity
+3990.6060108497745,,,,,waiting,Infinity,0,9,3977.5492924460273,Infinity
+4001.368143919514,,,,,waiting,Infinity,0,9,3977.5492924460273,Infinity
+4017.0347640051077,{Pa8} {Pa7} {Pa5} ,,,,waiting,Infinity,0,9,4019.1562310208997,Infinity
+4019.1562310208997,,,,,waiting,Infinity,0,9,4019.1562310208997,Infinity
+4019.1562310208997,,,,,waiting,Infinity,0,9,4019.1562310208997,Infinity
+4019.1562310208997,,,,,waiting,Infinity,0,9,4019.1562310208997,Infinity
+4040.0839065402192,,,,,waiting,Infinity,0,9,4019.1562310208997,Infinity
+4046.4179559933937,,,,,waiting,Infinity,0,9,4019.1562310208997,Infinity
+4056.533522516848,,,,,waiting,Infinity,0,9,4019.1562310208997,Infinity
+4066.8501539958206,,,,,waiting,Infinity,0,9,4019.1562310208997,Infinity
+4070.473495814461,,,{ready} ,,active,0.0,0,9,4077.517227349017,4077.517227349017
+4077.517227349017,,,,,sending,0.0,2,9,4077.517227349017,4077.517227349017
+4077.517227349017,,,,{Pa5} ,waiting,Infinity,2,9,4077.517227349017,Infinity
+4077.517227349017,,,,,waiting,Infinity,2,9,4077.517227349017,Infinity
+4087.91778451033,,,,,waiting,Infinity,2,9,4077.517227349017,Infinity
+4089.7367208867904,,,,,waiting,Infinity,2,9,4077.517227349017,Infinity
+4091.924326987037,,,,,waiting,Infinity,2,9,4077.517227349017,Infinity
+4091.924326987037,,,,,waiting,Infinity,2,9,4077.517227349017,Infinity
+4091.924326987037,,,,,waiting,Infinity,2,9,4077.517227349017,Infinity
+4091.924326987037,,,,,waiting,Infinity,2,9,4077.517227349017,Infinity
+4091.924326987037,,,,,waiting,Infinity,2,9,4077.517227349017,Infinity
+4093.977978363895,,,,,waiting,Infinity,2,9,4077.517227349017,Infinity
+4098.661546057943,,,,,waiting,Infinity,2,9,4077.517227349017,Infinity
+4101.98681544695,,,,,waiting,Infinity,2,9,4077.517227349017,Infinity
+4102.352027068456,,,,,waiting,Infinity,2,9,4077.517227349017,Infinity
+4109.026851795727,,,,,waiting,Infinity,2,9,4077.517227349017,Infinity
+4112.166426729926,,,,,waiting,Infinity,2,9,4077.517227349017,Infinity
+4112.750635935125,,,,,waiting,Infinity,2,9,4077.517227349017,Infinity
+4113.351210499246,,,,,waiting,Infinity,2,9,4077.517227349017,Infinity
+4114.1751672695855,,,,,waiting,Infinity,2,9,4077.517227349017,Infinity
+4114.1751672695855,,,,,waiting,Infinity,2,9,4077.517227349017,Infinity
+4114.1751672695855,,,,,waiting,Infinity,2,9,4077.517227349017,Infinity
+4119.790606694799,,,,,waiting,Infinity,2,9,4077.517227349017,Infinity
+4123.178336016543,,,,,waiting,Infinity,2,9,4077.517227349017,Infinity
+4123.413112301525,,,,,waiting,Infinity,2,9,4077.517227349017,Infinity
+4124.714258024639,,,{ready} ,,active,0.0,2,9,4130.113275885845,4130.113275885845
+4130.113275885845,,,,,sending,0.0,1,9,4130.113275885845,4130.113275885845
+4130.113275885845,,,,{Pa7} ,waiting,Infinity,1,9,4130.113275885845,Infinity
+4130.113275885845,,,,,waiting,Infinity,1,9,4130.113275885845,Infinity
+4130.21758923899,,,,,waiting,Infinity,1,9,4130.113275885845,Infinity
+4133.999432933518,,,,,waiting,Infinity,1,9,4130.113275885845,Infinity
+4133.999432933518,,,,,waiting,Infinity,1,9,4130.113275885845,Infinity
+4134.177519447333,,,,,waiting,Infinity,1,9,4130.113275885845,Infinity
+4134.177519447333,,,,,waiting,Infinity,1,9,4130.113275885845,Infinity
+4134.177519447333,,,,,waiting,Infinity,1,9,4130.113275885845,Infinity
+4140.306039384081,,,,,waiting,Infinity,1,9,4130.113275885845,Infinity
+4140.513833047158,,,,,waiting,Infinity,1,9,4130.113275885845,Infinity
+4142.349559809062,,,,,waiting,Infinity,1,9,4130.113275885845,Infinity
+4142.349559809062,,,,,waiting,Infinity,1,9,4130.113275885845,Infinity
+4150.992508919365,,,,,waiting,Infinity,1,9,4130.113275885845,Infinity
+4155.705160423682,,,,,waiting,Infinity,1,9,4130.113275885845,Infinity
+4161.123677732489,,,,,waiting,Infinity,1,9,4130.113275885845,Infinity
+4162.633272553411,,,,,waiting,Infinity,1,9,4130.113275885845,Infinity
+4171.155474209475,,,,,waiting,Infinity,1,9,4130.113275885845,Infinity
+4177.6408103174,,{Pb17} {Pb16} {Pb15} ,,,waiting,Infinity,1,9,4179.745437348558,Infinity
+4179.745437348558,,,{ready} ,,active,0.0,1,9,4181.59993082057,4181.59993082057
+4181.59993082057,,,,,sending,0.0,0,12,4181.59993082057,4181.59993082057
+4181.59993082057,,,,{Pa8} ,waiting,Infinity,0,12,4181.59993082057,Infinity
+4181.59993082057,,,,,waiting,Infinity,0,12,4181.59993082057,Infinity
+4192.000487981883,,,,,waiting,Infinity,0,12,4181.59993082057,Infinity
+4202.71956366723,,,,,waiting,Infinity,0,12,4181.59993082057,Infinity
+4213.497513939611,,,,,waiting,Infinity,0,12,4181.59993082057,Infinity
+4223.7856146556605,,,{ready} ,,active,0.0,0,12,4234.56696938929,4234.56696938929
+4234.56696938929,,,,,sending,0.0,0,11,4234.56696938929,4234.56696938929
+4234.56696938929,,,,{Pb6} ,waiting,Infinity,0,11,4234.56696938929,Infinity
+4234.56696938929,,,,,waiting,Infinity,0,11,4234.56696938929,Infinity
+4247.762797531104,,,,,waiting,Infinity,0,11,4234.56696938929,Infinity
+4258.001903967432,,,,,waiting,Infinity,0,11,4234.56696938929,Infinity
+4269.071867556011,,,,,waiting,Infinity,0,11,4234.56696938929,Infinity
+4311.647916705545,,,,,waiting,Infinity,0,11,4234.56696938929,Infinity
+4313.773996993702,,,,,waiting,Infinity,0,11,4234.56696938929,Infinity
+4313.773996993702,,,,,waiting,Infinity,0,11,4234.56696938929,Infinity
+4313.773996993702,,,,,waiting,Infinity,0,11,4234.56696938929,Infinity
+4315.450400906968,,,,,waiting,Infinity,0,11,4234.56696938929,Infinity
+4325.580622834979,,,,,waiting,Infinity,0,11,4234.56696938929,Infinity
+4329.422007313542,,,,,waiting,Infinity,0,11,4234.56696938929,Infinity
+4333.858354361605,,,{ready} ,,active,0.0,0,11,4335.815096922484,4335.815096922484
+4335.815096922484,,,,,sending,0.0,0,10,4335.815096922484,4335.815096922484
+4335.815096922484,,,,{Pb7} ,waiting,Infinity,0,10,4335.815096922484,Infinity
+4335.815096922484,,,,,waiting,Infinity,0,10,4335.815096922484,Infinity
+4349.010925064299,,,,,waiting,Infinity,0,10,4335.815096922484,Infinity
+4359.583154656805,,,,,waiting,Infinity,0,10,4335.815096922484,Infinity
+4360.121474697796,,,,,waiting,Infinity,0,10,4335.815096922484,Infinity
+4376.456337825279,,{Pb20} {Pb18} {Pb19} ,,,waiting,Infinity,0,10,4378.464003203942,Infinity
+4378.464003203942,,,,,waiting,Infinity,0,10,4378.464003203942,Infinity
+4378.464003203942,,,,,waiting,Infinity,0,10,4378.464003203942,Infinity
+4390.328412255593,,,,,waiting,Infinity,0,10,4378.464003203942,Infinity
+4417.640971127927,,,,,waiting,Infinity,0,10,4378.464003203942,Infinity
+4427.891267383521,,,,,waiting,Infinity,0,10,4378.464003203942,Infinity
+4433.957537016066,,,,,waiting,Infinity,0,10,4378.464003203942,Infinity
+4436.079004031859,,,,,waiting,Infinity,0,10,4378.464003203942,Infinity
+4436.079004031859,,,,,waiting,Infinity,0,10,4378.464003203942,Infinity
+4436.079004031859,,,{ready} ,,active,0.0,0,10,4438.811548576069,4438.811548576069
+4438.811548576069,,,,,sending,0.0,0,12,4438.811548576069,4438.811548576069
+4438.811548576069,,,,{Pb8} ,waiting,Infinity,0,12,4438.811548576069,Infinity
+4438.811548576069,,,,,waiting,Infinity,0,12,4438.811548576069,Infinity
+4451.967572897654,,,,,waiting,Infinity,0,12,4438.811548576069,Infinity
+4452.007376717884,,,,,waiting,Infinity,0,12,4438.811548576069,Infinity
+4462.784367683563,,,,,waiting,Infinity,0,12,4438.811548576069,Infinity
+4483.933093707042,,,,,waiting,Infinity,0,12,4438.811548576069,Infinity
+4499.112852270498,,{Pb22} {Pb21} {Pb23} ,,,waiting,Infinity,0,12,4501.243347611877,Infinity
+4501.243347611877,,,,,waiting,Infinity,0,12,4501.243347611877,Infinity
+4501.243347611877,,,,,waiting,Infinity,0,12,4501.243347611877,Infinity
+4519.116886468735,,,,,waiting,Infinity,0,12,4501.243347611877,Infinity
+4529.292588423235,,,{ready} ,,active,0.0,0,12,4539.737382429196,4539.737382429196
+4539.737382429196,,,,,sending,0.0,0,14,4539.737382429196,4539.737382429196
+4539.737382429196,,,,{Pb11} ,waiting,Infinity,0,14,4539.737382429196,Infinity
+4539.737382429196,,,,,waiting,Infinity,0,14,4539.737382429196,Infinity
+4552.933210571011,,,,,waiting,Infinity,0,14,4539.737382429196,Infinity
+4556.2138666302,,,,,waiting,Infinity,0,14,4539.737382429196,Infinity
+4563.535125207071,,,,,waiting,Infinity,0,14,4539.737382429196,Infinity
+4586.834079152281,,,,,waiting,Infinity,0,14,4539.737382429196,Infinity
+4602.396053402723,,,,,waiting,Infinity,0,14,4539.737382429196,Infinity
+4604.488723360237,,,,,waiting,Infinity,0,14,4539.737382429196,Infinity
+4604.488723360237,,,,,waiting,Infinity,0,14,4539.737382429196,Infinity
+4604.488723360237,,,,,waiting,Infinity,0,14,4539.737382429196,Infinity
+4608.916890129041,,,,,waiting,Infinity,0,14,4539.737382429196,Infinity
+4622.043833135373,,,,,waiting,Infinity,0,14,4539.737382429196,Infinity
+4625.416398879556,,,,,waiting,Infinity,0,14,4539.737382429196,Infinity
+4632.347200280132,,,{ready} ,,active,0.0,0,14,4642.412597301261,4642.412597301261
+4642.412597301261,,,,,sending,0.0,0,13,4642.412597301261,4642.412597301261
+4642.412597301261,,,,{Pb9} ,waiting,Infinity,0,13,4642.412597301261,Infinity
+4642.412597301261,,,,,waiting,Infinity,0,13,4642.412597301261,Infinity
+4650.1834160449325,{Pa11} {Pa9} {Pa10} ,,,,waiting,Infinity,0,13,4652.256477192489,Infinity
+4652.256477192489,,,,,waiting,Infinity,0,13,4652.256477192489,Infinity
+4655.608425443075,,,,,waiting,Infinity,0,13,4652.256477192489,Infinity
+4665.874842150402,,,,,waiting,Infinity,0,13,4652.256477192489,Infinity
+4722.135284621425,,,,,waiting,Infinity,0,13,4652.256477192489,Infinity
+4732.4392610589875,,,{ready} ,,active,0.0,0,13,4742.811201572474,4742.811201572474
+4742.811201572474,,,,,sending,0.0,2,13,4742.811201572474,4742.811201572474
+4742.811201572474,,,,{Pa10} ,waiting,Infinity,2,13,4742.811201572474,Infinity
+4742.811201572474,,,,,waiting,Infinity,2,13,4742.811201572474,Infinity
+4755.779693211102,,,,,waiting,Infinity,2,13,4742.811201572474,Infinity
+4766.168422486855,,,,,waiting,Infinity,2,13,4742.811201572474,Infinity
+4776.433668947886,,,,,waiting,Infinity,2,13,4742.811201572474,Infinity
+4786.466041801287,,,{ready} ,,active,0.0,2,13,4797.13582706477,4797.13582706477
+4797.13582706477,,,,,sending,0.0,1,13,4797.13582706477,4797.13582706477
+4797.13582706477,,,,{Pa9} ,waiting,Infinity,1,13,4797.13582706477,Infinity
+4797.13582706477,,,,,waiting,Infinity,1,13,4797.13582706477,Infinity
+4810.104318703398,,,,,waiting,Infinity,1,13,4797.13582706477,Infinity
+4820.713459784832,,,,,waiting,Infinity,1,13,4797.13582706477,Infinity
+4830.8921221442415,,,,,waiting,Infinity,1,13,4797.13582706477,Infinity
+4840.921755355639,,,{ready} ,,active,0.0,1,13,4851.62990918358,4851.62990918358
+4851.62990918358,,,,,sending,0.0,0,13,4851.62990918358,4851.62990918358
+4851.62990918358,,,,{Pa11} ,waiting,Infinity,0,13,4851.62990918358,Infinity
+4851.62990918358,,,,,waiting,Infinity,0,13,4851.62990918358,Infinity
+4864.5984008222085,,,,,waiting,Infinity,0,13,4851.62990918358,Infinity
+4874.714189264984,,,,,waiting,Infinity,0,13,4851.62990918358,Infinity
+4885.405415197484,,,,,waiting,Infinity,0,13,4851.62990918358,Infinity
+4895.754425921394,,,,,waiting,Infinity,0,13,4851.62990918358,Infinity
+4897.657539319953,,,{ready} ,,active,0.0,0,13,4905.982561423653,4905.982561423653
+4905.982561423653,,,,,sending,0.0,0,12,4905.982561423653,4905.982561423653
+4905.982561423653,,,,{Pb10} ,waiting,Infinity,0,12,4905.982561423653,Infinity
+4905.982561423653,,,,,waiting,Infinity,0,12,4905.982561423653,Infinity
+4918.696118783238,,,,,waiting,Infinity,0,12,4905.982561423653,Infinity
+4929.506008612221,,,,,waiting,Infinity,0,12,4905.982561423653,Infinity
+4940.233588469487,{Pb8} {Pb7} {Pb6} ,,,,waiting,Infinity,0,12,4942.359668757644,Infinity
+4942.359668757644,,,,,waiting,Infinity,0,12,4942.359668757644,Infinity
+4987.338118886888,,,,,waiting,Infinity,0,12,4942.359668757644,Infinity
+4997.687100274609,,,{ready} ,,active,0.0,0,12,5007.740193738865,5007.740193738865
+5007.740193738865,,,,,sending,0.0,2,12,5007.740193738865,5007.740193738865
+5007.740193738865,,,,{Pb6} ,waiting,Infinity,2,12,5007.740193738865,Infinity
+5007.740193738865,,,,,waiting,Infinity,2,12,5007.740193738865,Infinity
+5018.421720201026,,,,,waiting,Infinity,2,12,5007.740193738865,Infinity
+5023.240609055627,,,,,waiting,Infinity,2,12,5007.740193738865,Infinity
+5029.005463518231,,,,,waiting,Infinity,2,12,5007.740193738865,Infinity
+5039.375216017531,,,,,waiting,Infinity,2,12,5007.740193738865,Infinity
+5050.321208048506,,,,,waiting,Infinity,2,12,5007.740193738865,Infinity
+5054.570246406579,,,{ready} ,,active,0.0,2,12,5061.007638631787,5061.007638631787
+5061.007638631787,,,,,sending,0.0,1,12,5061.007638631787,5061.007638631787
+5061.007638631787,,,,{Pb7} ,waiting,Infinity,1,12,5061.007638631787,Infinity
+5061.007638631787,,,,,waiting,Infinity,1,12,5061.007638631787,Infinity
+5070.326449756636,,,,,waiting,Infinity,1,12,5061.007638631787,Infinity
+5071.689165093948,,,,,waiting,Infinity,1,12,5061.007638631787,Infinity
+5072.526245919589,,,,,waiting,Infinity,1,12,5061.007638631787,Infinity
+5072.526245919589,,,,,waiting,Infinity,1,12,5061.007638631787,Infinity
+5072.526245919589,,,,,waiting,Infinity,1,12,5061.007638631787,Infinity
+5082.133764528693,,,,,waiting,Infinity,1,12,5061.007638631787,Infinity
+5092.788583545839,,,,,waiting,Infinity,1,12,5061.007638631787,Infinity
+5092.841378072948,,,,,waiting,Infinity,1,12,5061.007638631787,Infinity
+5102.87117579063,,,{ready} ,,active,0.0,1,12,5113.5300694145935,5113.5300694145935
+5113.5300694145935,,,,,sending,0.0,0,12,5113.5300694145935,5113.5300694145935
+5113.5300694145935,,,,{Pb8} ,waiting,Infinity,0,12,5113.5300694145935,Infinity
+5113.5300694145935,,,,,waiting,Infinity,0,12,5113.5300694145935,Infinity
+5124.2115958767545,,,,,waiting,Infinity,0,12,5113.5300694145935,Infinity
+5135.0273661182055,,,,,waiting,Infinity,0,12,5113.5300694145935,Infinity
+5145.18294475334,,,,,waiting,Infinity,0,12,5113.5300694145935,Infinity
+5155.63634898919,,,{ready} ,,active,0.0,0,12,5165.956057156077,5165.956057156077
+5165.956057156077,,,,,sending,0.0,0,11,5165.956057156077,5165.956057156077
+5165.956057156077,,,,{Pb12} ,waiting,Infinity,0,11,5165.956057156077,Infinity
+5165.956057156077,,,,,waiting,Infinity,0,11,5165.956057156077,Infinity
+5176.4783164025785,,,,,waiting,Infinity,0,11,5165.956057156077,Infinity
+5186.79363141886,,,,,waiting,Infinity,0,11,5165.956057156077,Infinity
+5245.62225227124,,,,,waiting,Infinity,0,11,5165.956057156077,Infinity
+5255.717129676397,,,{ready} ,,active,0.0,0,11,5266.675937731413,5266.675937731413
+5266.675937731413,,,,,sending,0.0,0,10,5266.675937731413,5266.675937731413
+5266.675937731413,,,,{Pb13} ,waiting,Infinity,0,10,5266.675937731413,Infinity
+5266.675937731413,,,,,waiting,Infinity,0,10,5266.675937731413,Infinity
+5277.198196977914,,,,,waiting,Infinity,0,10,5266.675937731413,Infinity
+5287.221795596036,,,,,waiting,Infinity,0,10,5266.675937731413,Infinity
+5342.687760129576,,,,,waiting,Infinity,0,10,5266.675937731413,Infinity
+5352.740080914134,,,,,waiting,Infinity,0,10,5266.675937731413,Infinity
+5359.122227128771,,,{ready} ,,active,0.0,0,10,5363.210034513638,5363.210034513638
+5363.210034513638,,,,,sending,0.0,0,9,5363.210034513638,5363.210034513638
+5363.210034513638,,,,{Pb14} ,waiting,Infinity,0,9,5363.210034513638,Infinity
+5363.210034513638,,,,,waiting,Infinity,0,9,5363.210034513638,Infinity
+5373.732293760139,,,,,waiting,Infinity,0,9,5363.210034513638,Infinity
+5384.7013910074165,,,,,waiting,Infinity,0,9,5363.210034513638,Infinity
+5402.247646063289,{Pb10} {Pb9} {Pb11} ,,,,waiting,Infinity,0,9,5404.273690448891,Infinity
+5404.273690448891,,,,,waiting,Infinity,0,9,5404.273690448891,Infinity
+5441.6263122859955,,,,,waiting,Infinity,0,9,5404.273690448891,Infinity
+5451.899198726925,,,{ready} ,,active,0.0,0,9,5461.910427254444,5461.910427254444
+5461.910427254444,,,,,sending,0.0,2,9,5461.910427254444,5461.910427254444
+5461.910427254444,,,,{Pb11} ,waiting,Infinity,2,9,5461.910427254444,Infinity
+5461.910427254444,,,,,waiting,Infinity,2,9,5461.910427254444,Infinity
+5472.010802624229,,,,,waiting,Infinity,2,9,5461.910427254444,Infinity
+5477.856034550328,,,,,waiting,Infinity,2,9,5461.910427254444,Infinity
+5482.8297450274285,,,,,waiting,Infinity,2,9,5461.910427254444,Infinity
+5493.577604834702,,,,,waiting,Infinity,2,9,5461.910427254444,Infinity
+5503.957467921438,,,,,waiting,Infinity,2,9,5461.910427254444,Infinity
+5510.584786657096,,,{ready} ,,active,0.0,2,9,5514.065172284626,5514.065172284626
+5514.065172284626,,,,,sending,0.0,1,9,5514.065172284626,5514.065172284626
+5514.065172284626,,,,{Pb9} ,waiting,Infinity,1,9,5514.065172284626,Infinity
+5514.065172284626,,,,,waiting,Infinity,1,9,5514.065172284626,Infinity
+5524.165547654411,,,,,waiting,Infinity,1,9,5514.065172284626,Infinity
+5526.346276531201,,,,,waiting,Infinity,1,9,5514.065172284626,Infinity
+5528.444566772313,,,,,waiting,Infinity,1,9,5514.065172284626,Infinity
+5528.444566772313,,,,,waiting,Infinity,1,9,5514.065172284626,Infinity
+5528.444566772313,,,,,waiting,Infinity,1,9,5514.065172284626,Infinity
+5534.374329272859,,,,,waiting,Infinity,1,9,5514.065172284626,Infinity
+5545.319431363052,,,,,waiting,Infinity,1,9,5514.065172284626,Infinity
+5548.945159283503,,,,,waiting,Infinity,1,9,5514.065172284626,Infinity
+5555.347005253645,,,{ready} ,,active,0.0,1,9,5566.093928430698,5566.093928430698
+5566.093928430698,,,,,sending,0.0,0,9,5566.093928430698,5566.093928430698
+5566.093928430698,,,,{Pb10} ,waiting,Infinity,0,9,5566.093928430698,Infinity
+5566.093928430698,,,,,waiting,Infinity,0,9,5566.093928430698,Infinity
+5576.194303800483,,,,,waiting,Infinity,0,9,5566.093928430698,Infinity
+5587.132842412857,,,,,waiting,Infinity,0,9,5566.093928430698,Infinity
+5597.226700940165,,,,,waiting,Infinity,0,9,5566.093928430698,Infinity
+5608.1863831893015,,,{ready} ,,active,0.0,0,9,5619.005162799528,5619.005162799528
+5619.005162799528,,,,,sending,0.0,0,8,5619.005162799528,5619.005162799528
+5619.005162799528,,,,{Pb15} ,waiting,Infinity,0,8,5619.005162799528,Infinity
+5619.005162799528,,,,,waiting,Infinity,0,8,5619.005162799528,Infinity
+5629.838934902393,,,,,waiting,Infinity,0,8,5619.005162799528,Infinity
+5640.094651193856,,,,,waiting,Infinity,0,8,5619.005162799528,Infinity
+5698.617788839874,,,,,waiting,Infinity,0,8,5619.005162799528,Infinity
+5709.334281122606,,,{ready} ,,active,0.0,0,8,5720.136064004233,5720.136064004233
+5720.136064004233,,,,,sending,0.0,0,7,5720.136064004233,5720.136064004233
+5720.136064004233,,,,{Pb16} ,waiting,Infinity,0,7,5720.136064004233,Infinity
+5720.136064004233,,,,,waiting,Infinity,0,7,5720.136064004233,Infinity
+5730.969836107098,,,,,waiting,Infinity,0,7,5720.136064004233,Infinity
+5741.089475919558,,,,,waiting,Infinity,0,7,5720.136064004233,Infinity
+5798.897684218707,,,,,waiting,Infinity,0,7,5720.136064004233,Infinity
+5809.64061542921,,,{ready} ,,active,0.0,0,7,5819.697485478016,5819.697485478016
+5819.697485478016,,,,,sending,0.0,0,6,5819.697485478016,5819.697485478016
+5819.697485478016,,,,{Pb17} ,waiting,Infinity,0,6,5819.697485478016,Infinity
+5819.697485478016,,,,,waiting,Infinity,0,6,5819.697485478016,Infinity
+5822.400815098525,,,,,waiting,Infinity,0,6,5819.697485478016,Infinity
+5830.53125758088,,,,,waiting,Infinity,0,6,5819.697485478016,Infinity
+5840.899253954107,,,,,waiting,Infinity,0,6,5819.697485478016,Infinity
+5865.719579991922,{Pb14} {Pb13} {Pb12} ,,,,waiting,Infinity,0,6,5867.907186092169,Infinity
+5867.907186092169,,,,,waiting,Infinity,0,6,5867.907186092169,Infinity
+5900.751547544329,,,,,waiting,Infinity,0,6,5867.907186092169,Infinity
+5911.631524751208,,,{ready} ,,active,0.0,0,6,5921.691984635336,5921.691984635336
+5921.691984635336,,,,,sending,0.0,2,6,5921.691984635336,5921.691984635336
+5921.691984635336,,,,{Pb12} ,waiting,Infinity,2,6,5921.691984635336,Infinity
+5921.691984635336,,,,,waiting,Infinity,2,6,5921.691984635336,Infinity
+5931.921237892566,,,,,waiting,Infinity,2,6,5921.691984635336,Infinity
+5937.335160903455,,,,,waiting,Infinity,2,6,5921.691984635336,Infinity
+5942.143858622452,,,,,waiting,Infinity,2,6,5921.691984635336,Infinity
+5952.789317733543,,,,,waiting,Infinity,2,6,5921.691984635336,Infinity
+5963.082299729744,,,,,waiting,Infinity,2,6,5921.691984635336,Infinity
+5968.25943964908,,,{ready} ,,active,0.0,2,6,5973.967804408357,5973.967804408357
+5973.967804408357,,,,,sending,0.0,1,6,5973.967804408357,5973.967804408357
+5973.967804408357,,,,{Pb13} ,waiting,Infinity,1,6,5973.967804408357,Infinity
+5973.967804408357,,,,,waiting,Infinity,1,6,5973.967804408357,Infinity
+5984.197057665587,,,,,waiting,Infinity,1,6,5973.967804408357,Infinity
+5984.335423251514,,,,,waiting,Infinity,1,6,5973.967804408357,Infinity
+5986.52790617006,,,,,waiting,Infinity,1,6,5973.967804408357,Infinity
+5986.52790617006,,,,,waiting,Infinity,1,6,5973.967804408357,Infinity
+5986.52790617006,,,,,waiting,Infinity,1,6,5973.967804408357,Infinity
+5994.898868591574,,,,,waiting,Infinity,1,6,5973.967804408357,Infinity
+6005.081919789487,,,,,waiting,Infinity,1,6,5973.967804408357,Infinity
+6008.242160255419,,,,,waiting,Infinity,1,6,5973.967804408357,Infinity
+6015.429252549392,,,{ready} ,,active,0.0,1,6,6025.469046925479,6025.469046925479
+6025.469046925479,,,,,sending,0.0,0,6,6025.469046925479,6025.469046925479
+6025.469046925479,,,,{Pb14} ,waiting,Infinity,0,6,6025.469046925479,Infinity
+6025.469046925479,,,,,waiting,Infinity,0,6,6025.469046925479,Infinity
+6035.698300182709,,,,,waiting,Infinity,0,6,6025.469046925479,Infinity
+6046.4949814865495,,,,,waiting,Infinity,0,6,6025.469046925479,Infinity
+6057.202908586636,,,,,waiting,Infinity,0,6,6025.469046925479,Infinity
+6067.669000140773,,,{ready} ,,active,0.0,0,6,6078.4723200852595,6078.4723200852595
+6078.4723200852595,,,,,sending,0.0,0,5,6078.4723200852595,6078.4723200852595
+6078.4723200852595,,,,{Pb19} ,waiting,Infinity,0,5,6078.4723200852595,Infinity
+6078.4723200852595,,,,,waiting,Infinity,0,5,6078.4723200852595,Infinity
+6088.951925655605,,,,,waiting,Infinity,0,5,6078.4723200852595,Infinity
+6099.913107503416,,,,,waiting,Infinity,0,5,6078.4723200852595,Infinity
+6156.22273170551,,,,,waiting,Infinity,0,5,6078.4723200852595,Infinity
+6166.675919897545,,,{ready} ,,active,0.0,0,5,6177.157007679778,6177.157007679778
+6177.157007679778,,,,,sending,0.0,0,4,6177.157007679778,6177.157007679778
+6177.157007679778,,,,{Pb18} ,waiting,Infinity,0,4,6177.157007679778,Infinity
+6177.157007679778,,,,,waiting,Infinity,0,4,6177.157007679778,Infinity
+6187.636613250123,,,,,waiting,Infinity,0,4,6177.157007679778,Infinity
+6197.745436649759,,,,,waiting,Infinity,0,4,6177.157007679778,Infinity
+6257.65824722896,,,,,waiting,Infinity,0,4,6177.157007679778,Infinity
+6268.522623662107,,,,,waiting,Infinity,0,4,6177.157007679778,Infinity
+6273.1547567871185,,,{ready} ,,active,0.0,0,4,6279.321541814357,6279.321541814357
+6279.321541814357,,,,,sending,0.0,0,3,6279.321541814357,6279.321541814357
+6279.321541814357,,,,{Pb20} ,waiting,Infinity,0,3,6279.321541814357,Infinity
+6279.321541814357,,,,,waiting,Infinity,0,3,6279.321541814357,Infinity
+6289.801147384703,,,,,waiting,Infinity,0,3,6279.321541814357,Infinity
+6299.931116017919,,,,,waiting,Infinity,0,3,6279.321541814357,Infinity
+6315.591321112854,{Pb17} {Pb16} {Pb15} ,,,,waiting,Infinity,0,3,6317.614478801409,Infinity
+6317.614478801409,,,,,waiting,Infinity,0,3,6317.614478801409,Infinity
+6359.837082810605,,,,,waiting,Infinity,0,3,6317.614478801409,Infinity
+6370.269047642622,,,{ready} ,,active,0.0,0,3,6380.398920182367,6380.398920182367
+6380.398920182367,,,,,sending,0.0,2,3,6380.398920182367,6380.398920182367
+6380.398920182367,,,,{Pb15} ,waiting,Infinity,2,3,6380.398920182367,Infinity
+6380.398920182367,,,,,waiting,Infinity,2,3,6380.398920182367,Infinity
+6390.916626565308,,,,,waiting,Infinity,2,3,6380.398920182367,Infinity
+6395.713159282563,,,,,waiting,Infinity,2,3,6380.398920182367,Infinity
+6401.4710241687635,,,,,waiting,Infinity,2,3,6380.398920182367,Infinity
+6412.38778703513,,,,,waiting,Infinity,2,3,6380.398920182367,Infinity
+6422.768139118009,,,,,waiting,Infinity,2,3,6380.398920182367,Infinity
+6426.231105745304,,,{ready} ,,active,0.0,2,3,6432.940636708579,6432.940636708579
+6432.940636708579,,,,,sending,0.0,1,3,6432.940636708579,6432.940636708579
+6432.940636708579,,,,{Pb16} ,waiting,Infinity,1,3,6432.940636708579,Infinity
+6432.940636708579,,,,,waiting,Infinity,1,3,6432.940636708579,Infinity
+6442.0545345207,,,,,waiting,Infinity,1,3,6432.940636708579,Infinity
+6443.458343091521,,,,,waiting,Infinity,1,3,6432.940636708579,Infinity
+6444.165628197118,,,,,waiting,Infinity,1,3,6432.940636708579,Infinity
+6444.165628197118,,,,,waiting,Infinity,1,3,6432.940636708579,Infinity
+6444.165628197118,,,,,waiting,Infinity,1,3,6432.940636708579,Infinity
+6453.936715230163,,,,,waiting,Infinity,1,3,6432.940636708579,Infinity
+6464.812005203762,,,,,waiting,Infinity,1,3,6432.940636708579,Infinity
+6465.3548904630925,,,,,waiting,Infinity,1,3,6432.940636708579,Infinity
+6475.2244464959,,,{ready} ,,active,0.0,1,3,6485.753702162065,6485.753702162065
+6485.753702162065,,,,,sending,0.0,0,3,6485.753702162065,6485.753702162065
+6485.753702162065,,,,{Pb17} ,waiting,Infinity,0,3,6485.753702162065,Infinity
+6485.753702162065,,,,,waiting,Infinity,0,3,6485.753702162065,Infinity
+6496.271408545006,,,,,waiting,Infinity,0,3,6485.753702162065,Infinity
+6506.432443536005,,,,,waiting,Infinity,0,3,6485.753702162065,Infinity
+6516.67869337966,,,,,waiting,Infinity,0,3,6485.753702162065,Infinity
+6527.530615195921,,,{ready} ,,active,0.0,0,3,6537.5797490482655,6537.5797490482655
+6537.5797490482655,,,,,sending,0.0,0,2,6537.5797490482655,6537.5797490482655
+6537.5797490482655,,,,{Pb23} ,waiting,Infinity,0,2,6537.5797490482655,Infinity
+6537.5797490482655,,,,,waiting,Infinity,0,2,6537.5797490482655,Infinity
+6547.6074116789005,,,,,waiting,Infinity,0,2,6537.5797490482655,Infinity
+6558.219360762512,,,,,waiting,Infinity,0,2,6537.5797490482655,Infinity
+6614.814784052842,,,,,waiting,Infinity,0,2,6537.5797490482655,Infinity
+6624.896411848813,,,{ready} ,,active,0.0,0,2,6635.6678805064885,6635.6678805064885
+6635.6678805064885,,,,,sending,0.0,0,1,6635.6678805064885,6635.6678805064885
+6635.6678805064885,,,,{Pb21} ,waiting,Infinity,0,1,6635.6678805064885,Infinity
+6635.6678805064885,,,,,waiting,Infinity,0,1,6635.6678805064885,Infinity
+6645.695543137123,,,,,waiting,Infinity,0,1,6635.6678805064885,Infinity
+6656.298668389141,,,,,waiting,Infinity,0,1,6635.6678805064885,Infinity
+6713.317784964881,,,,,waiting,Infinity,0,1,6635.6678805064885,Infinity
+6723.949627033785,,,,,waiting,Infinity,0,1,6635.6678805064885,Infinity
+6733.4855835547305,,,{ready} ,,active,0.0,0,1,6734.834092390644,6734.834092390644
+6734.834092390644,,,,,sending,0.0,0,0,6734.834092390644,6734.834092390644
+6734.834092390644,,,,{Pb22} ,active,Infinity,0,0,6734.834092390644,Infinity
+6734.834092390644,,,,,active,Infinity,0,0,6734.834092390644,Infinity
+6744.861755021279,,,,,active,Infinity,0,0,6734.834092390644,Infinity
+6755.505031639832,,,,,active,Infinity,0,0,6734.834092390644,Infinity
+6775.820556823554,{Pb20} {Pb18} {Pb19} ,,,,active,0.0,0,0,6777.909476710503,6777.909476710503
+6777.909476710503,,,,,waiting,Infinity,3,0,6777.909476710503,Infinity
+6777.909476710503,,,,,waiting,Infinity,3,0,6777.909476710503,Infinity
+6810.877934538174,,,,,waiting,Infinity,3,0,6777.909476710503,Infinity
+6821.480654039224,,,{ready} ,,active,0.0,3,0,6832.032850035296,6832.032850035296
+6832.032850035296,,,,,sending,0.0,2,0,6832.032850035296,6832.032850035296
+6832.032850035296,,,,{Pb19} ,waiting,Infinity,2,0,6832.032850035296,Infinity
+6832.032850035296,,,,,waiting,Infinity,2,0,6832.032850035296,Infinity
+6842.945830849883,,,,,waiting,Infinity,2,0,6832.032850035296,Infinity
+6847.914573778648,,,,,waiting,Infinity,2,0,6832.032850035296,Infinity
+6853.8895237351735,,,,,waiting,Infinity,2,0,6832.032850035296,Infinity
+6864.824020042576,,,,,waiting,Infinity,2,0,6832.032850035296,Infinity
+6874.997411113281,,,,,waiting,Infinity,2,0,6832.032850035296,Infinity
+6880.282145752154,,,{ready} ,,active,0.0,2,0,6885.162968767435,6885.162968767435
+6885.162968767435,,,,,sending,0.0,1,0,6885.162968767435,6885.162968767435
+6885.162968767435,,,,{Pb18} ,waiting,Infinity,1,0,6885.162968767435,Infinity
+6885.162968767435,,,,,waiting,Infinity,1,0,6885.162968767435,Infinity
+6896.075949582022,,,,,waiting,Infinity,1,0,6885.162968767435,Infinity
+6896.330655685806,,,,,waiting,Infinity,1,0,6885.162968767435,Infinity
+6898.371582796247,,,,,waiting,Infinity,1,0,6885.162968767435,Infinity
+6898.371582796247,,,,,waiting,Infinity,1,0,6885.162968767435,Infinity
+6898.371582796247,,,,,waiting,Infinity,1,0,6885.162968767435,Infinity
+6907.0720118621875,,,,,waiting,Infinity,1,0,6885.162968767435,Infinity
+6917.808512220897,,,,,waiting,Infinity,1,0,6885.162968767435,Infinity
+6920.00312327915,,,,,waiting,Infinity,1,0,6885.162968767435,Infinity
+6928.6275272592375,,,{ready} ,,active,0.0,1,0,6939.209510191894,6939.209510191894
+6939.209510191894,,,,,sending,0.0,0,0,6939.209510191894,6939.209510191894
+6939.209510191894,,,,{Pb20} ,active,Infinity,0,0,6939.209510191894,Infinity
+6939.209510191894,,,,,active,Infinity,0,0,6939.209510191894,Infinity
+6950.122491006481,,,,,active,Infinity,0,0,6939.209510191894,Infinity
+6960.535999889183,,,,,active,Infinity,0,0,6939.209510191894,Infinity
+6971.001611996292,,,,,active,Infinity,0,0,6939.209510191894,Infinity
+6981.670487628576,,,{ready} ,,active,Infinity,0,0,6991.98281842558,Infinity
+6991.98281842558,,,,,active,Infinity,0,0,6991.98281842558,Infinity
+7186.564931293333,,,,,active,Infinity,0,0,6991.98281842558,Infinity
+7229.349382822336,{Pb22} {Pb21} {Pb23} ,,,,active,0.0,0,0,7231.366326987192,7231.366326987192
+7231.366326987192,,,,,sending,0.0,2,0,7231.366326987192,7231.366326987192
+7231.366326987192,,,,{Pb23} ,waiting,Infinity,2,0,7231.366326987192,Infinity
+7231.366326987192,,,,,waiting,Infinity,2,0,7231.366326987192,Infinity
+7242.279307801779,,,,,waiting,Infinity,2,0,7231.366326987192,Infinity
+7253.001076475696,,,,,waiting,Infinity,2,0,7231.366326987192,Infinity
+7263.72251130089,,,,,waiting,Infinity,2,0,7231.366326987192,Infinity
+7274.24360514601,,,{ready} ,,active,0.0,2,0,7285.210934632131,7285.210934632131
+7285.210934632131,,,,,sending,0.0,1,0,7285.210934632131,7285.210934632131
+7285.210934632131,,,,{Pb21} ,waiting,Infinity,1,0,7285.210934632131,Infinity
+7285.210934632131,,,,,waiting,Infinity,1,0,7285.210934632131,Infinity
+7296.1239154467185,,,,,waiting,Infinity,1,0,7285.210934632131,Infinity
+7306.864860354265,,,,,waiting,Infinity,1,0,7285.210934632131,Infinity
+7317.715203885257,,,,,waiting,Infinity,1,0,7285.210934632131,Infinity
+7328.248254339069,,,{ready} ,,active,0.0,1,0,7338.515989279874,7338.515989279874
+7338.515989279874,,,,,sending,0.0,0,0,7338.515989279874,7338.515989279874
+7338.515989279874,,,,{Pb22} ,active,Infinity,0,0,7338.515989279874,Infinity
+7338.515989279874,,,,,active,Infinity,0,0,7338.515989279874,Infinity
+7349.428970094461,,,,,active,Infinity,0,0,7338.515989279874,Infinity
+7360.122774470574,,,,,active,Infinity,0,0,7338.515989279874,Infinity
+7370.188721361576,,,,,active,Infinity,0,0,7338.515989279874,Infinity
+7380.707832230571,,,{ready} ,,active,Infinity,0,0,7391.519110402506,Infinity
+7391.519110402506,,,,,active,Infinity,0,0,7391.519110402506,Infinity
+22798.99999999999,,,,,active,Infinity,0,0,7391.519110402506,Infinity
+22798.999999999993,,,,,active,Infinity,0,0,7391.519110402506,Infinity
+22799.0,,,,,active,Infinity,0,0,7391.519110402506,Infinity
+22799.000000000007,,,,,active,Infinity,0,0,7391.519110402506,Infinity
+22799.00000000001,,,,,active,Infinity,0,0,7391.519110402506,Infinity
+49999.99999999998,,,,,active,Infinity,0,0,7391.519110402506,Infinity
+49999.99999999999
