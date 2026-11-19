@@ -34,6 +34,15 @@ def number(text):
     return text
 
 
+def lot(row, ports):
+    """Wafer lot passing through a port at this step, e.g. '{Pa6} {Pa4}' -> 'Pa6 Pa4'."""
+    for i in ports:
+        wafers = re.findall(r"\{\s*([^{}]+?)\s*\}", row[i])
+        if wafers:
+            return " ".join(wafers)
+    return ""
+
+
 def integer(text):
     text = text.strip().strip("{}").strip()
     if text == "":
@@ -68,7 +77,8 @@ def main(dataset_dir, out_dir):
         "machine_observation": ["experiment_id", "component_id", "seq_no", "load_time",
                                 "unload_time", "transport_time", "setup_time",
                                 "processing_time_a", "processing_time_b",
-                                "step_a_count", "step_b_count"],
+                                "step_a_count", "step_b_count",
+                                "machine_ready", "wafer_in", "wafer_out"],
         "coordinator_observation": ["experiment_id", "component_id", "seq_no",
                                     "queue_a", "queue_b"],
         "transducer_measurement": ["experiment_id", "transducer_id", "machine_id",
@@ -115,12 +125,17 @@ def main(dataset_dir, out_dir):
 
                 if comp in MACHINES:
                     a, b = MACHINE_STEPS[comp[0]]
+                    # Port names differ per machine (d_in, i_in, l_6_out, ...).
+                    in_ports = [i for name, i in col.items() if name.endswith("_in")]
+                    out_ports = [i for name, i in col.items() if name.endswith("_out")]
                     write("machine_observation", key + [
                         number(r[col["loadTime"]]), number(r[col["unloadTime"]]),
                         number(r[col["transportTime"]]),
                         number(r[col["setup"]]) if "setup" in col else "",
                         number(r[col[f"processingTime{a}"]]), number(r[col[f"processingTime{b}"]]),
-                        integer(r[col[f"step{a}"]]), integer(r[col[f"step{b}"]])])
+                        integer(r[col[f"step{a}"]]), integer(r[col[f"step{b}"]]),
+                        "1" if r[col["machineReady"]].strip() else "0",
+                        lot(r, in_ports), lot(r, out_ports)])
                 elif comp in COORDINATORS:
                     a, b = COORDINATOR_STEPS[comp[:2]]
                     write("coordinator_observation", key + [

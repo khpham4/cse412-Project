@@ -13,3 +13,11 @@ PLAN.md
 __pycache__/
 *.pyc
 .venv/
+
+# Final-phase app
+app/backend/.env
+app/backend/bin/
+app/backend/obj/
+app/backend/wwwroot/
+app/frontend/node_modules/
+app/frontend/dist/

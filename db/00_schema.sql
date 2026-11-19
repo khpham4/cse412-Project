@@ -11,6 +11,7 @@
 
 SET client_min_messages = warning;
 
+DROP VIEW IF EXISTS part_of CASCADE;
 DROP TABLE IF EXISTS transducer_measurement, coordinator_observation, machine_observation,
                      simulation_observation, transducer, coordinator, machine,
                      component, experiment, segment CASCADE;
@@ -120,6 +121,9 @@ CREATE TABLE machine_observation (
     processing_time_b DOUBLE PRECISION CHECK (processing_time_b >= 0),
     step_a_count      INTEGER          CHECK (step_a_count >= 0),
     step_b_count      INTEGER          CHECK (step_b_count >= 0),
+    machine_ready     SMALLINT         NOT NULL CHECK (machine_ready IN (0, 1)),  -- 1 = signalled ready for work
+    wafer_in          VARCHAR(60),     -- wafer lot arriving at this step, e.g. 'Pb2 Pb1 Pb0'
+    wafer_out         VARCHAR(60),     -- wafer lot leaving at this step
     PRIMARY KEY (experiment_id, component_id, seq_no),
     FOREIGN KEY (experiment_id, component_id, seq_no)
         REFERENCES simulation_observation ON DELETE CASCADE
@@ -149,3 +153,13 @@ CREATE TABLE transducer_measurement (
     turnaround    DOUBLE PRECISION NOT NULL CHECK (turnaround >= 0),
     PRIMARY KEY (experiment_id, transducer_id, machine_id)
 );
+
+-- ---------------------------------------------------------------------
+-- Part of (Component N:1 Segment) as named in the midterm ER diagram.
+-- Stored once as component.segment_name; exposed under its ER name here
+-- so the relationship is queryable without duplicating the data.
+-- ---------------------------------------------------------------------
+CREATE VIEW part_of AS
+SELECT component_id, segment_name
+FROM component
+WHERE segment_name IS NOT NULL;

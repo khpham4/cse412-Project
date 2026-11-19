@@ -15,10 +15,11 @@ VALUES ('3-3-3-999', 'a1', 0, NULL, 'idle',    'Infinity', 0.0,  'Infinity'),
 
 INSERT INTO machine_observation
     (experiment_id, component_id, seq_no, load_time, unload_time, transport_time,
-     processing_time_a, processing_time_b, step_a_count, step_b_count)
-VALUES ('3-3-3-999', 'a1', 0, 0.0,  0.0, 0.0, 0.0,   0.0, 0, 0),
-       ('3-3-3-999', 'a1', 1, 20.5, 0.0, 0.0, 0.0,   0.0, 0, 0),
-       ('3-3-3-999', 'a1', 2, 20.5, 0.0, 0.0, 225.0, 0.0, 0, 0);
+     processing_time_a, processing_time_b, step_a_count, step_b_count,
+     machine_ready, wafer_in, wafer_out)
+VALUES ('3-3-3-999', 'a1', 0, 0.0,  0.0, 0.0, 0.0,   0.0, 0, 0, 0, NULL,          NULL),
+       ('3-3-3-999', 'a1', 1, 20.5, 0.0, 0.0, 0.0,   0.0, 0, 0, 0, 'Pa2 Pa1 Pa0', NULL),
+       ('3-3-3-999', 'a1', 2, 20.5, 0.0, 0.0, 225.0, 0.0, 0, 0, 1, NULL,          NULL);
 
 SELECT * FROM experiment WHERE experiment_id = '3-3-3-999';
 SELECT * FROM simulation_observation WHERE experiment_id = '3-3-3-999' ORDER BY seq_no;
