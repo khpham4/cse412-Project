@@ -1,7 +1,8 @@
 import { useEffect, useRef, useState } from "react";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
-import { askAgent, getHealth, type AgentReply, type ChatTurn, type Health } from "./api";
+import { askAgent, getHealth, type AgentReply, type ChatTurn, type Health, type LlmSettings } from "./api";
+import { initialSettings, ModelPicker } from "./ModelPicker";
 import { Steps } from "./Steps";
 
 // The five questions from the proposal, plus two that exercise the other tools.
@@ -28,11 +29,18 @@ export default function App() {
   const [busy, setBusy] = useState(false);
   const [health, setHealth] = useState<Health | null>(null);
   const [healthError, setHealthError] = useState<string | null>(null);
+  const [settings, setSettings] = useState<LlmSettings | null>(null);
   const bottom = useRef<HTMLDivElement>(null);
   const abort = useRef<AbortController | null>(null);
 
   useEffect(() => {
-    getHealth().then(setHealth, (e: Error) => setHealthError(e.message));
+    getHealth().then(
+      (h) => {
+        setHealth(h);
+        setSettings(initialSettings(h));
+      },
+      (e: Error) => setHealthError(e.message),
+    );
   }, []);
 
   useEffect(() => {
@@ -41,7 +49,7 @@ export default function App() {
 
   async function send(text: string) {
     const question = text.trim();
-    if (!question || busy) return;
+    if (!question || busy || !settings) return;
     const next: Message[] = [...messages, { role: "user", content: question }];
     setMessages(next);
     setInput("");
@@ -53,7 +61,7 @@ export default function App() {
       .filter((m) => !m.error)
       .map((m) => ({ role: m.role, content: m.content }));
     try {
-      const reply = await askAgent(history, abort.current.signal);
+      const reply = await askAgent(history, settings, abort.current.signal);
       setMessages([...next, { role: "assistant", content: reply.answer, reply }]);
     } catch (e) {
       const message = (e as Error).name === "AbortError" ? "Stopped." : (e as Error).message;
@@ -64,7 +72,8 @@ export default function App() {
     }
   }
 
-  const ready = health?.apiKeyConfigured && health.database.startsWith("ok");
+  const provider = health?.providers.find((p) => p.name === settings?.provider);
+  const dbOk = health?.database.startsWith("ok") ?? false;
 
   return (
     <div className="app">
@@ -85,9 +94,6 @@ export default function App() {
               <span className={`badge ${health.database.startsWith("ok") ? "good" : "bad"}`} title={health.database}>
                 DB {health.database.startsWith("ok") ? "connected" : "error"}
               </span>
-              <span className={`badge ${health.apiKeyConfigured ? "good" : "bad"}`} title={health.model}>
-                {health.apiKeyConfigured ? health.model.split("/").pop() : "No API key"}
-              </span>
             </>
           )}
           {messages.length > 0 && (
@@ -98,6 +104,12 @@ export default function App() {
         </div>
       </header>
 
+      {health && settings && (
+        <div className="toolbar">
+          <ModelPicker health={health} settings={settings} onChange={setSettings} disabled={busy} />
+        </div>
+      )}
+
       <main className="chat">
         {messages.length === 0 && (
           <section className="welcome">
@@ -106,11 +118,11 @@ export default function App() {
               The agent picks a tool, queries PostgreSQL, verifies the result against the source records, and explains
               it. Open “How I got this” under any answer to see every query it ran.
             </p>
-            {health && !ready && (
+            {health && !dbOk && <p className="warning">Database problem: {health.database}</p>}
+            {provider && !provider.apiKeyConfigured && (
               <p className="warning">
-                {!health.apiKeyConfigured
-                  ? "The backend can't see OPENROUTER_API_KEY. In its terminal run `source ~/.bashrc`, then restart `dotnet run`."
-                  : `Database problem: ${health.database}`}
+                The backend can't see {provider.apiKeyVariable}, so {provider.label} won't work. Pick another provider, or
+                in the backend's terminal run "source ~/.bashrc" and restart "dotnet run".
               </p>
             )}
             <div className="suggestions">
@@ -143,6 +155,10 @@ export default function App() {
                   <div className="meta">
                     <span className={`badge ${m.reply.verified ? "good" : "warn"}`}>
                       {m.reply.verified ? "✓ Verified against source records" : "Not verified"}
+                    </span>
+                    <span className="muted small">
+                      {m.reply.provider} · {m.reply.model}
+                      {m.reply.reasoningEffort ? ` · reasoning ${m.reply.reasoningEffort}` : ""}
                     </span>
                   </div>
                   <Steps steps={m.reply.steps} />

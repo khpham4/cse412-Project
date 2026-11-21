@@ -13,20 +13,21 @@ public sealed record ChatTurn(string Role, string Content);
 public sealed record AgentStep(
     string Tool, JsonNode? Arguments, string? Summary, string? Sql, TableResult? Table, string? Error, long ElapsedMs);
 
-public sealed record AgentReply(string Answer, IReadOnlyList<AgentStep> Steps, bool Verified, string Model);
+public sealed record AgentReply(
+    string Answer, IReadOnlyList<AgentStep> Steps, bool Verified, string Provider, string Model, string? ReasoningEffort);
 
 /// <summary>
 /// The agent loop from the proposal:
 /// request → LLM → tool selection → tool execution (PostgreSQL) → result verification → LLM → user.
 /// </summary>
-public sealed class AgentRunner(OpenRouterClient llm, IEnumerable<Tool> tools, OpenRouterOptions options, ILogger<AgentRunner> log)
+public sealed class AgentRunner(LlmClient llm, IEnumerable<Tool> tools, LlmOptions options, ILogger<AgentRunner> log)
 {
     private const int MaxRowsForModel = 60;
     private static readonly JsonSerializerOptions Json = new(JsonSerializerDefaults.Web);
 
     private readonly Dictionary<string, Tool> _tools = tools.ToDictionary(t => t.Name);
 
-    public async Task<AgentReply> RunAsync(IReadOnlyList<ChatTurn> history, CancellationToken ct)
+    public async Task<AgentReply> RunAsync(IReadOnlyList<ChatTurn> history, LlmSelection selection, CancellationToken ct)
     {
         var messages = new JsonArray { Message("system", Prompts.System) };
         foreach (var turn in history)
@@ -39,7 +40,7 @@ public sealed class AgentRunner(OpenRouterClient llm, IEnumerable<Tool> tools, O
 
         for (var round = 0; round < options.MaxToolRounds; round++)
         {
-            var reply = await llm.CompleteAsync(messages, toolDefs, ct);
+            var reply = await llm.CompleteAsync(selection, messages, toolDefs, ct);
             var calls = reply["tool_calls"] as JsonArray;
 
             if (calls is null || calls.Count == 0)
@@ -54,7 +55,7 @@ public sealed class AgentRunner(OpenRouterClient llm, IEnumerable<Tool> tools, O
                     messages.Add(Message("user", Prompts.VerifyNudge));
                     continue;
                 }
-                return new AgentReply(answer, steps, verified, llm.Model);
+                return Reply(answer);
             }
 
             // Echo the assistant turn (with its tool calls) back, as the API requires.
@@ -82,9 +83,10 @@ public sealed class AgentRunner(OpenRouterClient llm, IEnumerable<Tool> tools, O
             }
         }
 
-        return new AgentReply(
-            "I could not finish within the tool-call limit. Try a narrower question (one experiment or one machine).",
-            steps, verified, llm.Model);
+        return Reply("I could not finish within the tool-call limit. Try a narrower question (one experiment or one machine).");
+
+        AgentReply Reply(string answer) =>
+            new(answer, steps, verified, selection.ProviderLabel, selection.Model, selection.ReasoningEffort);
     }
 
     private async Task<(AgentStep Step, string ForModel)> ExecuteAsync(JsonObject call, CancellationToken ct)

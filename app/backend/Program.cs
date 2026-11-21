@@ -3,17 +3,15 @@ using MiniFab.Api.Data;
 using MiniFab.Api.Tools;
 using Npgsql;
 
-// Secrets live in app/backend/.env (gitignored); load it before configuration is built.
+// Keys normally come from the environment (~/.bashrc). app/backend/.env (gitignored) is an optional fallback.
 DotEnv.Load(Path.Combine(Directory.GetCurrentDirectory(), ".env"));
 
 var builder = WebApplication.CreateBuilder(args);
 
-var openRouter = builder.Configuration.GetSection("OpenRouter").Get<OpenRouterOptions>() ?? new OpenRouterOptions();
-openRouter.ApiKey = Environment.GetEnvironmentVariable("OPENROUTER_API_KEY") ?? openRouter.ApiKey;
-if (openRouter.ApiKey is { } key && (key.EndsWith("...") || key.Length < 20))
-    openRouter.ApiKey = null;   // still the placeholder from .env.example
-openRouter.Model = Environment.GetEnvironmentVariable("OPENROUTER_MODEL") ?? openRouter.Model;
-builder.Services.AddSingleton(openRouter);
+// LLM providers (ASU Voyager by default, OpenRouter optional); keys come from environment variables, e.g. ~/.bashrc.
+var llm = builder.Configuration.GetSection("Llm").Get<LlmOptions>() ?? new LlmOptions();
+llm.Resolve();
+builder.Services.AddSingleton(llm);
 
 var connectionString = Environment.GetEnvironmentVariable("MINIFAB_DB")
     ?? builder.Configuration.GetConnectionString("MiniFab")
@@ -21,7 +19,7 @@ var connectionString = Environment.GetEnvironmentVariable("MINIFAB_DB")
 builder.Services.AddSingleton(NpgsqlDataSource.Create(connectionString));
 builder.Services.AddSingleton<Db>();
 
-builder.Services.AddHttpClient<OpenRouterClient>(c => c.Timeout = TimeSpan.FromSeconds(120));
+builder.Services.AddHttpClient<LlmClient>(c => c.Timeout = TimeSpan.FromSeconds(180));
 
 // The five tools from the proposal.
 builder.Services.AddSingleton<Tool, GetDatabaseSchemaTool>();
@@ -36,7 +34,7 @@ var app = builder.Build();
 app.UseDefaultFiles();
 app.UseStaticFiles();
 
-app.MapGet("/api/health", async (Db db, OpenRouterOptions options, CancellationToken ct) =>
+app.MapGet("/api/health", async (Db db, LlmOptions options, CancellationToken ct) =>
 {
     string database;
     try
@@ -48,10 +46,24 @@ app.MapGet("/api/health", async (Db db, OpenRouterOptions options, CancellationT
     {
         database = "error: " + e.Message;
     }
-    return Results.Ok(new { database, model = options.Model, apiKeyConfigured = !string.IsNullOrWhiteSpace(options.ApiKey) });
+    return Results.Ok(new
+    {
+        database,
+        defaultProvider = options.DefaultProvider,
+        providers = options.Providers.Select(p => new
+        {
+            name = p.Key,
+            label = p.Value.Label,
+            apiKeyVariable = p.Value.ApiKeyVariable,
+            apiKeyConfigured = p.Value.ApiKey is not null,
+            defaultModel = p.Value.DefaultModel,
+            reasoningEffort = p.Value.ReasoningEffort,
+            models = p.Value.Models,
+        }),
+    });
 });
 
-app.MapPost("/api/chat", async (ChatRequest request, AgentRunner agent, CancellationToken ct) =>
+app.MapPost("/api/chat", async (ChatRequest request, AgentRunner agent, LlmOptions llmOptions, CancellationToken ct) =>
 {
     var turns = request.Messages?
         .Where(m => m.Role is "user" or "assistant" && !string.IsNullOrWhiteSpace(m.Content))
@@ -60,11 +72,21 @@ app.MapPost("/api/chat", async (ChatRequest request, AgentRunner agent, Cancella
     if (turns.Count == 0 || turns[^1].Role != "user")
         return Results.BadRequest(new { error = "The last message must be from the user." });
 
+    LlmSelection selection;
     try
     {
-        return Results.Ok(await agent.RunAsync(turns, ct));
+        selection = llmOptions.Select(request.Provider, request.Model, request.ReasoningEffort);
     }
-    catch (OpenRouterException e)
+    catch (LlmSelectionException e)
+    {
+        return Results.BadRequest(new { error = e.Message });
+    }
+
+    try
+    {
+        return Results.Ok(await agent.RunAsync(turns, selection, ct));
+    }
+    catch (LlmException e)
     {
         return Results.Json(new { error = e.Message }, statusCode: StatusCodes.Status502BadGateway);
     }
@@ -94,7 +116,8 @@ app.MapFallbackToFile("index.html");
 
 app.Run();
 
-public sealed record ChatRequest(List<ChatTurn>? Messages);
+/// <summary>Provider, Model and ReasoningEffort are optional; omitted values use appsettings.json.</summary>
+public sealed record ChatRequest(List<ChatTurn>? Messages, string? Provider, string? Model, string? ReasoningEffort);
 
 /// <summary>Reads KEY=VALUE lines into environment variables (existing variables win).</summary>
 internal static class DotEnv

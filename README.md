@@ -7,7 +7,7 @@ factory, by querying a PostgreSQL database built from the Two-Stage Cascade Mini
 ```
 React chat UI  →  ASP.NET Core 8 (agent loop + 5 tools)  →  PostgreSQL (minifab)
                           ↕
-                OpenRouter (deepseek/deepseek-v4.1-flash-1017)
+            ASU Voyager LLM (deepseek-v4-1-flash, OpenAI-compatible API)
 ```
 
 > This data is provided by the Arizona Center for Integrative Modeling & Simulation for research
@@ -19,7 +19,7 @@ React chat UI  →  ASP.NET Core 8 (agent loop + 5 tools)  →  PostgreSQL (mini
 ## Setup (about 15 minutes, once per machine)
 
 You need four things: **PostgreSQL**, **Python 3**, **.NET 8 SDK** and **Node.js 18+**, plus the
-raw dataset and an OpenRouter API key.
+raw dataset and the team's ASU Voyager API key (shared privately — ask Bach).
 
 ### 1. Install the tools
 
@@ -65,7 +65,6 @@ psql --version && python3 --version && dotnet --version && node --version
 ```bash
 git clone git@github.com:khpham4/cse412-Project.git
 cd cse412-Project
-git switch final
 ```
 
 Put the raw dataset folder **next to** the repo (not inside it), named `Two-Stage Dataset`:
@@ -114,20 +113,21 @@ psql -U postgres -d minifab -v ON_ERROR_STOP=1 -f db/00_schema.sql -f db/01_seed
 ```
 </details>
 
-### 4. Add your OpenRouter key
+### 4. Add the Voyager API key
 
-Get a key at <https://openrouter.ai/keys>, then add it to your shell profile, so it never sits in
-the repo:
+The agent calls the free ASU Voyager server (`https://openai.rc.asu.edu/v1`, model `deepseek-v4-1-flash`).
+Get the team key from Bach **privately** (never in a group chat, issue or commit), then add it to
+your shell profile:
 
 ```bash
-echo 'export OPENROUTER_API_KEY=sk-or-v1-your-key' >> ~/.bashrc     # zsh/macOS: ~/.zshrc
+echo 'export VOYAGER_API_KEY=your-key-here' >> ~/.bashrc     # zsh/macOS: ~/.zshrc
 source ~/.bashrc
-echo ${OPENROUTER_API_KEY:0:6}                                       # should print: sk-or-
+echo ${#VOYAGER_API_KEY}                                     # prints the key length, not 0
 ```
 
-That's it — the backend reads `OPENROUTER_API_KEY` from the environment. Always start
-`dotnet run` from a terminal that has the key (any terminal opened after this step).
-**Never commit a key or paste it in chat.**
+No spaces around `=` — `export VOYAGER_API_KEY = key` silently leaves it empty.
+The backend reads `VOYAGER_API_KEY` from the environment, so always start `dotnet run` from a
+terminal that has it (any terminal opened after this step, or run `source ~/.bashrc` first).
 
 <details>
 <summary><b>Windows</b> (no <code>~/.bashrc</code>)</summary>
@@ -136,7 +136,7 @@ In Git Bash, `~/.bashrc` works the same way as above. Or set it once for your us
 then open a new terminal:
 
 ```powershell
-setx OPENROUTER_API_KEY "sk-or-v1-your-key"
+setx VOYAGER_API_KEY "your-key-here"
 setx MINIFAB_DB "Host=localhost;Database=minifab;Username=postgres;Password=your_postgres_password"
 ```
 
@@ -145,6 +145,22 @@ macOS the app connects through the local socket as your login user.)
 
 Alternative for any OS: `cp app/backend/.env.example app/backend/.env` and put the same
 `KEY=value` lines in it. `.env` is gitignored; environment variables win if both are set.
+</details>
+
+<details>
+<summary>Optional: other models or providers (OpenRouter)</summary>
+
+The toolbar above the chat switches **provider** (ASU Voyager / OpenRouter), **model** (DeepSeek V4.1 Flash,
+Qwen 3.8 27B, or any custom model id) and **reasoning effort**. Your choice is remembered in
+the browser, and each answer shows which model produced it.
+
+OpenRouter is much faster (~2 s per model call vs 5–20 s on Voyager) but needs your **own** key:
+`export OPENROUTER_API_KEY=sk-or-v1-...` in `~/.bashrc`. Providers without a key show "(no key)".
+
+Server-side defaults live in `app/backend/appsettings.json` under `Llm`; these environment variables
+override them: `LLM_PROVIDER`, `LLM_MODEL`, `LLM_REASONING_EFFORT` (`low`/`medium`/`high`/`none`).
+List every Voyager model with
+`curl -s -H "Authorization: Bearer $VOYAGER_API_KEY" https://openai.rc.asu.edu/v1/models`.
 </details>
 
 ### 5. Build the UI and start the app
@@ -160,7 +176,7 @@ dotnet run             # first run downloads packages (~1 min)
 
 When you see `Now listening on: http://localhost:5080`, open **<http://localhost:5080>**.
 
-The top-right badges should read **DB connected** and **deepseek-v4.1-flash-1017** (both green).
+The top-right badge should read **DB connected**, and the toolbar should show **ASU Voyager · DeepSeek V4.1 Flash**.
 Click one of the Q1–Q5 buttons; the answer should end with **✓ Verified against source records**.
 
 ---
@@ -181,12 +197,13 @@ Click one of the Q1–Q5 buttons; the answer should end with **✓ Verified agai
 
 | Symptom | Fix |
 |---|---|
-| Badge says **No API key** | This terminal does not have the key: `echo ${OPENROUTER_API_KEY:0:6}` should print `sk-or-`. Run `source ~/.bashrc` (or open a new terminal), then restart `dotnet run`. |
+| Badge says **No VOYAGER_API_KEY** | This terminal does not have the key: `echo ${#VOYAGER_API_KEY}` prints `0`. Check the `~/.bashrc` line has no spaces around `=`, run `source ~/.bashrc`, then restart `dotnet run`. |
 | Badge says **DB error** | Database not built (step 3), or on Windows `MINIFAB_DB` is not set (step 4). |
 | `role "<you>" does not exist` | Ubuntu: `sudo -u postgres createuser -s $USER`. Windows: set `PGUSER=postgres` (step 3). |
 | `dotnet: command not found` | Install the .NET 8 SDK (step 1) and open a new terminal. |
 | Page is blank / 404 at localhost:5080 | Run `npm run build` in `app/frontend` (step 5). |
-| `OpenRouter returned 401` | Key is wrong or revoked; create a new one. `402` = no credits left on the account. |
+| `voyager returned 401` | Key is wrong or expired; ask Bach for the current one. |
+| Answers are slow (30–60 s) | Voyager is a shared university server (~25 tokens/s). Switch to OpenRouter in the toolbar if you have a key, or try another Voyager model. |
 | Port 5080 already in use | Another `dotnet run` is still open; close it (Ctrl+C). |
 
 ---
@@ -234,7 +251,7 @@ not the full 22,799-minute transducer window, so the idle tail after production 
 
 | Path | What it is |
 |---|---|
-| `app/backend/` | ASP.NET Core 8 API: `Program.cs`, `Agent/` (OpenRouter client, agent loop, prompt), `Tools/` (the 5 tools), `Data/Db.cs` (read-only query runner) |
+| `app/backend/` | ASP.NET Core 8 API: `Program.cs`, `Agent/` (OpenAI-compatible LLM client, agent loop, prompt), `Tools/` (the 5 tools), `Data/Db.cs` (read-only query runner) |
 | `app/frontend/` | React + Vite + TypeScript chat UI (`src/App.tsx`, `src/Steps.tsx`) |
 | `db/` | `00_schema.sql` DDL · `01_seed.sql` factory layout · `02_load.sql` bulk `\copy` · `03_views.sql` · `04_validate.sql` |
 | `etl/build_load_files.py` | Raw CSVs → cleaned CSVs in `data/clean/` (gitignored) |

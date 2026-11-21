@@ -52,7 +52,7 @@ h2 { font-size: 22px; }
 .muted { color: var(--muted); }
 .small { font-size: 12.5px; margin: 0; }
 
-.app { display: grid; grid-template-rows: auto 1fr auto; height: 100%; max-width: 980px; margin: 0 auto; }
+.app { display: grid; grid-template-rows: auto auto 1fr auto; height: 100%; max-width: 980px; margin: 0 auto; }
 
 /* ---- top bar ---- */
 .topbar {
@@ -102,7 +102,19 @@ h2 { font-size: 22px; }
 .msg.assistant { align-self: stretch; background: var(--panel); border: 1px solid var(--line); border-bottom-left-radius: 4px; }
 .msg.error { border-color: var(--bad); color: var(--bad); }
 .msg.error p { margin: 0; }
-.meta { margin-top: 10px; }
+.meta { margin-top: 10px; display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+
+/* ---- model picker ---- */
+.toolbar { padding: 10px 16px; border-bottom: 1px solid var(--line); }
+.picker { display: flex; flex-wrap: wrap; gap: 10px 14px; align-items: flex-end; }
+.picker label { display: grid; gap: 3px; font-size: 12px; color: var(--muted); }
+.picker select, .picker input {
+  font: inherit; font-size: 13.5px; color: var(--ink); background: var(--panel);
+  border: 1px solid var(--line); border-radius: 8px; padding: 5px 8px; min-width: 0;
+}
+.picker select:focus, .picker input:focus { outline: 2px solid var(--accent); outline-offset: -1px; }
+.picker .custom input { width: 220px; font-family: var(--mono); font-size: 12.5px; }
+.picker .badge { align-self: center; }
 
 .thinking { display: flex; align-items: center; gap: 10px; color: var(--muted); }
 .dots { display: inline-flex; gap: 4px; }

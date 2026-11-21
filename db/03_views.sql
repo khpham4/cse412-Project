@@ -33,3 +33,10 @@ SELECT experiment_id,
        COALESCE(SUM(duration) FILTER (WHERE phase = 'idle'), 0) / SUM(duration) AS idle_fraction
 FROM machine_phase_interval
 GROUP BY experiment_id, machine_id;
+
+-- ROUND(x, n) is only defined for numeric in PostgreSQL, so ROUND(AVG(float_col), 2) fails.
+-- Accept double precision too (the simulation columns are double precision) so ad-hoc
+-- queries, including the ones the LLM agent writes, do not trip over it.
+CREATE OR REPLACE FUNCTION round(double precision, integer) RETURNS numeric
+    LANGUAGE sql IMMUTABLE STRICT PARALLEL SAFE
+    AS $$ SELECT round($1::numeric, $2) $$;

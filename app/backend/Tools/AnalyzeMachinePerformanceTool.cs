@@ -17,6 +17,7 @@ public sealed class AnalyzeMachinePerformanceTool(Db db) : Tool
 
     public override string Description =>
         "Ranks machines by a performance metric. idle_time = minutes spent idle (and idle %), utilization = % of time not idle, "
+        + "runs_over_90pct_idle = in how many runs the machine was idle for more than 90% of the time (\"consistently idle\"), "
         + "processing_time = minutes in busy_<step> phases, throughput = wafers per minute (transducer), turnaround = minutes per wafer (transducer). "
         + "Time metrics are measured from the start of each run to its makespan (when the last wafer left), and can be limited to a "
         + "simulation-time window. Results are aggregated over the selected runs unless per_experiment is true.";
@@ -94,6 +95,7 @@ public sealed class AnalyzeMachinePerformanceTool(Db db) : Tool
                    ROUND(SUM(observed)::numeric, 1)                        AS observed_time,
                    ROUND(SUM(idle)::numeric, 1)                            AS idle_time,
                    ROUND(AVG(idle / observed)::numeric * 100, 1)           AS avg_idle_pct,
+                   COUNT(*) FILTER (WHERE idle / observed > 0.90)          AS runs_over_90pct_idle,
                    ROUND(AVG(1 - idle / observed)::numeric * 100, 1)       AS avg_utilization_pct,
                    ROUND(SUM(processing)::numeric, 1)                      AS processing_time,
                    ROUND(AVG(processing / observed)::numeric * 100, 1)     AS avg_processing_pct,

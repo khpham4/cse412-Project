@@ -22,13 +22,37 @@ export interface AgentReply {
   answer: string;
   steps: AgentStep[];
   verified: boolean;
+  provider: string;
   model: string;
+  reasoningEffort: string | null;
+}
+
+export interface ModelOption {
+  id: string;
+  label: string;
+}
+
+export interface ProviderInfo {
+  name: string;
+  label: string;
+  apiKeyVariable: string;
+  apiKeyConfigured: boolean;
+  defaultModel: string;
+  reasoningEffort: string | null;
+  models: ModelOption[];
 }
 
 export interface Health {
   database: string;
+  defaultProvider: string;
+  providers: ProviderInfo[];
+}
+
+/** What the engineer picked in the model menu; sent with every question. */
+export interface LlmSettings {
+  provider: string;
   model: string;
-  apiKeyConfigured: boolean;
+  reasoningEffort: string; // "" = provider default
 }
 
 export interface ChatTurn {
@@ -36,11 +60,16 @@ export interface ChatTurn {
   content: string;
 }
 
-export async function askAgent(messages: ChatTurn[], signal?: AbortSignal): Promise<AgentReply> {
+export async function askAgent(messages: ChatTurn[], settings: LlmSettings, signal?: AbortSignal): Promise<AgentReply> {
   const res = await fetch("/api/chat", {
     method: "POST",
     headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({ messages }),
+    body: JSON.stringify({
+      messages,
+      provider: settings.provider,
+      model: settings.model,
+      reasoningEffort: settings.reasoningEffort || undefined,
+    }),
     signal,
   });
   const body = await res.json().catch(() => null);
